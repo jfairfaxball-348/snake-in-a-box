@@ -137,3 +137,12 @@ Bounded run [49649149558](https://github.com/jfairfaxball-348/snake-in-a-box/act
 
 ## S025 final acceptance (15 December 2026, 21:53 UTC)
 **Unconditional theorem internally certified:** `Snake240.snake_9_upper`, every induced path in Q9 has at most 240 edges (241 vertices). Accepted immutable proof-source SHA: `4456495bf6092115304f8c36b7d942a6a57548c3`. [Full certification run 49649149566](https://github.com/jfairfaxball-348/snake-in-a-box/actions/runs/49649149566), job 152916808343, completed SUCCESS. Complete 139,833-character log (1554 lines) retrieved; exact checkout SHA, Lean 4.36.0 and Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842 confirmed. Full Lake build: 2801 jobs, success at 21:27:19 UTC. Independent headline audit at 21:27:27: exactly propext, Classical.choice, Quot.sound, no other axiom. Comparator: con-ron accepted 14868 declarations (--verified) at 21:37:29; NanoDa accepted at 21:42:26; Lean default kernel accepted at 21:53:02; final message “Your solution is okay!”. [Certification log artifact 16932384882](https://github.com/jfairfaxball-348/snake-in-a-box/actions/runs/49649149566/artifacts/16932384882), SHA256 13842315b6158ce92d61695ea8da5567e97425a48fed5a8ffdbbdcdc6af89767. Bounded run 49649149558 also passed at same SHA. No further mathematical repairs required. This is successful internal multi-kernel certification, not external registry or human acceptance. Repository remains private; release, licence, submission and updated novelty claims require owner review. S009/S005/S014 preserved.
+
+
+## S027 — lower-bound workstream (17 December 2026, branch `s027-lower-bound`)
+Owner-authorized lower-bound research. No new lower bound: s(9) >= 191 unchanged (Orland et al. 2026). [Report](research/S027_OPERATION_PROJECTION_LIFT.md):
+- Projection Theorem: Q9 snakes are equivalent to simple Q8 paths with a doubled set that every chord crosses an odd number of times.
+- Exact symmetric-class values for low dimensions: snake ansaetze lose by Q7; coil doubling is lossless for Q4-Q7.
+- Exact local-optimality certificates for the record 191, the 192-coil and all 100 Beam-Anchor 190s.
+
+Code and logs are in [research/verification/s027](research/verification/s027/). The upper-bound result above is unchanged.

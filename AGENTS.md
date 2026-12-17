@@ -17,3 +17,6 @@ The owner explicitly authorizes continued upper-bound reduction towards <=239 an
 
 ## Superseding owner instruction (S012)
 Owner decision, 15 December 2026: S012 is the final dedicated attempt at <=239. If no complete proof is obtained, freeze S009 <=240 for formal verification and publication preparation (S005 <=241 fallback if audit fails). If <=239 is proved, freeze that candidate instead, keeping S009 as fallback. From S013 onward, no exploratory bound reductions or lower-bound construction without explicit owner authorization. Preserve all existing evidence and handover; no external contact or submission without approval. This supersedes S010's continuation instruction.
+
+## Superseding owner instruction (S027)
+Owner decision, 17 December 2026 (chat): the upper bound (S009 <=240, certified S025) is complete and pending Palomar registration; the next goal is to raise the lower bound for s(9), then the exact value, then general theory. Lower-bound construction research is explicitly authorized, superseding the S012/S026 restriction for this workstream only. Do not alter the frozen upper-bound proof, metadata or Palomar package; keep lower-bound work off `main` until the owner approves a merge. Compute rules above still apply (mathematics first, bounded deterministic checks); downloads of external data banks and any larger compute need owner approval.

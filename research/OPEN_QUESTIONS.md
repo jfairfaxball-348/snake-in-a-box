@@ -82,3 +82,11 @@ Bulk compiler repairs at `67bffcad2923ad9b3b376d95b32ee3e63655143c`. Prior geome
 
 ## S024 — Acceptance Gate (15 December 2026)
 Recovered S023 exact CI: arithmetic succeeded; geometry 49646707957 and full certification 49646707761 failed at the same three Profile sites (3548, 3844, 4400); independent headline audit and Comparator skipped. Owner packing and G1–G5 report permitted axioms, but module certification failed; downstream closure recovery sorryAx is not permitted. S024 source commit `4456495bf6092115304f8c36b7d942a6a57548c3` patches all three direct errors without altering mathematical bounds or assumptions. Exact new bounded run 49649149558 and full certification run 49649149566 in progress at inspection. Unconditional 240-edge theorem is NOT yet kernel-certified. Preserve S009, S005 and verified S014 arithmetic. See [S024 report](https://github.com/jfairfaxball-348/snake-in-a-box/blob/main/research/S024_OPERATION_ACCEPTANCE_GATE.md) and NEXT.md.
+
+## S027 lower-bound priorities (owner-authorized 17 December 2026)
+1. Construct a 192-edge Q9 snake. All published 190/191/192-coil witnesses are exact local optima for windows of 44-50 vertices, so a new global structure is needed.
+2. Using the Projection Theorem, design structured (P,D) families in Q8 and find the maximum of N+|D| within each exactly.
+3. c=1 problem: two Q8 snakes sharing an endpoint, otherwise disjoint, with 193 total vertices (best known 96+95=191). Compute the exact P1(n) for n<=6 and compare with s(n+1).
+4. Is coil doubling lossless in Q8, i.e. is some 96-coil doubled? Is a 194-coil in Q9 possible, given that a doubled one needs defect 2 with even-weight x1?
+5. Explain the Q9 record anomaly (snake 191 < coil 192, while s-c>=+2 for n=7,8,10-13).
+6. Owner decisions pending: downloading the full Caltech bank (record_snakes.csv.zip, 16.7 MB, no licence file) for exact certificates on all 131 191s and 1042 190s, and whether any compute beyond bounded checks is authorized.

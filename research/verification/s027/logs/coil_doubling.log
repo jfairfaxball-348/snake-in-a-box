@@ -1,0 +1,109 @@
+coild n=3 w=1 [1]|[2] none aborted false
+coild n=3 w=1 [1]|[1, 1] none aborted false
+coild n=3 w=2 [2]|[1] none aborted false
+coild n=3 w=2 [1, 1]|[1] |F|=3 coil 6 valid true aborted false nodes 8 seq 013013
+coild n=3 w=3 [3]|[] none aborted false
+coild n=3 w=3 [2, 1]|[] |F|=4 coil 8 valid true aborted false nodes 5 seq 01231023
+coild n=3 w=3 [1, 1, 1]|[] |F|=4 coil 8 valid true aborted false nodes 6 seq 01230123
+coild n=3 best coil 8
+coild n=4 w=1 [1]|[3] none aborted false
+coild n=4 w=1 [1]|[2, 1] none aborted false
+coild n=4 w=1 [1]|[1, 1, 1] none aborted false
+coild n=4 w=2 [2]|[2] |F|=5 coil 10 valid true aborted false nodes 17 seq 2012431034
+coild n=4 w=2 [2]|[1, 1] none aborted false
+coild n=4 w=2 [1, 1]|[2] |F|=5 coil 10 valid true aborted false nodes 47 seq 2012430134
+coild n=4 w=2 [1, 1]|[1, 1] |F|=7 coil 14 valid true aborted false nodes 55 seq 20312342031234
+coild n=4 w=3 [3]|[1] none aborted false
+coild n=4 w=3 [2, 1]|[1] |F|=6 coil 12 valid true aborted false nodes 39 seq 031234130234
+coild n=4 w=3 [1, 1, 1]|[1] |F|=6 coil 12 valid true aborted false nodes 51 seq 031234031234
+coild n=4 w=4 [4]|[] |F|=5 coil 10 valid true aborted false nodes 14 seq 0132412034
+coild n=4 w=4 [3, 1]|[] |F|=5 coil 10 valid true aborted false nodes 35 seq 0123412034
+coild n=4 w=4 [2, 2]|[] |F|=5 coil 10 valid true aborted false nodes 8 seq 0123410324
+coild n=4 w=4 [2, 1, 1]|[] |F|=5 coil 10 valid true aborted false nodes 61 seq 0123410234
+coild n=4 w=4 [1, 1, 1, 1]|[] |F|=5 coil 10 valid true aborted false nodes 65 seq 0123401234
+coild n=4 best coil 14
+coild n=5 w=1 [1]|[4] none aborted false
+coild n=5 w=1 [1]|[3, 1] none aborted false
+coild n=5 w=1 [1]|[2, 2] none aborted false
+coild n=5 w=1 [1]|[2, 1, 1] none aborted false
+coild n=5 w=1 [1]|[1, 1, 1, 1] none aborted false
+coild n=5 w=2 [2]|[3] |F|=7 coil 14 valid true aborted false nodes 90 seq 23013253410435
+coild n=5 w=2 [2]|[2, 1] |F|=9 coil 18 valid true aborted false nodes 185 seq 234201345324310245
+coild n=5 w=2 [2]|[1, 1, 1] none aborted false
+coild n=5 w=2 [1, 1]|[3] |F|=7 coil 14 valid true aborted false nodes 606 seq 23013253401435
+coild n=5 w=2 [1, 1]|[2, 1] |F|=13 coil 26 valid true aborted false nodes 2340 seq 20314021031453021403102145
+coild n=5 w=2 [1, 1]|[1, 1, 1] |F|=13 coil 26 valid true aborted false nodes 2885 seq 20324021302452032402130245
+coild n=5 w=3 [3]|[2] |F|=10 coil 20 valid true aborted false nodes 642 seq 03102403451421031435
+coild n=5 w=3 [3]|[1, 1] none aborted false
+coild n=5 w=3 [2, 1]|[2] |F|=12 coil 24 valid true aborted false nodes 1771 seq 031021401345140120310435
+coild n=5 w=3 [2, 1]|[1, 1] |F|=12 coil 24 valid true aborted false nodes 1220 seq 031041203145130140213045
+coild n=5 w=3 [1, 1, 1]|[2] |F|=12 coil 24 valid true aborted false nodes 1907 seq 031021401345041021301435
+coild n=5 w=3 [1, 1, 1]|[1, 1] |F|=12 coil 24 valid true aborted false nodes 1451 seq 031041230145031041230145
+coild n=5 w=4 [4]|[1] |F|=7 coil 14 valid true aborted false nodes 375 seq 01423451243045
+coild n=5 w=4 [3, 1]|[1] |F|=9 coil 18 valid true aborted false nodes 1189 seq 014024305124104315
+coild n=5 w=4 [2, 2]|[1] |F|=7 coil 14 valid true aborted false nodes 154 seq 01423451043245
+coild n=5 w=4 [2, 1, 1]|[1] |F|=11 coil 22 valid true aborted false nodes 2454 seq 0140210314510412013045
+coild n=5 w=4 [1, 1, 1, 1]|[1] |F|=9 coil 18 valid true aborted false nodes 2218 seq 014023045014023045
+coild n=5 w=5 [5]|[] |F|=8 coil 16 valid true aborted false nodes 506 seq 0120430512310415
+coild n=5 w=5 [4, 1]|[] |F|=12 coil 24 valid true aborted false nodes 878 seq 014031240145124102341245
+coild n=5 w=5 [3, 2]|[] |F|=8 coil 16 valid true aborted false nodes 447 seq 0120340512014315
+coild n=5 w=5 [3, 1, 1]|[] |F|=10 coil 20 valid true aborted false nodes 1025 seq 03102304351321031435
+coild n=5 w=5 [2, 2, 1]|[] |F|=12 coil 24 valid true aborted false nodes 1528 seq 021031420125130120431035
+coild n=5 w=5 [2, 1, 1, 1]|[] |F|=12 coil 24 valid true aborted false nodes 1925 seq 023042132035123142032135
+coild n=5 w=5 [1, 1, 1, 1, 1]|[] |F|=10 coil 20 valid true aborted false nodes 2066 seq 01203104150120310415
+coild n=5 best coil 26
+coild n=6 w=1 [1]|[5] none aborted false
+coild n=6 w=1 [1]|[4, 1] none aborted false
+coild n=6 w=1 [1]|[3, 2] none aborted false
+coild n=6 w=1 [1]|[3, 1, 1] none aborted false
+coild n=6 w=1 [1]|[2, 2, 1] none aborted false
+coild n=6 w=1 [1]|[2, 1, 1, 1] none aborted false
+coild n=6 w=1 [1]|[1, 1, 1, 1, 1] none aborted false
+coild n=6 w=2 [2]|[4] |F|=21 coil 42 valid true aborted false nodes 193326 seq 203104153124301435146314015024035410542056
+coild n=6 w=2 [2]|[3, 1] |F|=19 coil 38 valid true aborted false nodes 37107 seq 20314203521320413563140231453043120456
+coild n=6 w=2 [2]|[2, 2] |F|=21 coil 42 valid true aborted false nodes 224620 seq 204231023512342012356315320132403253103246
+coild n=6 w=2 [2]|[2, 1, 1] |F|=17 coil 34 valid true aborted false nodes 29570 seq 2045023140245234631451320413453246
+coild n=6 w=2 [2]|[1, 1, 1, 1] none aborted false
+coild n=6 w=2 [1, 1]|[4] |F|=21 coil 42 valid true aborted false nodes 795532 seq 203104153123401345146304105124134501452156
+coild n=6 w=2 [1, 1]|[3, 1] |F|=21 coil 42 valid true aborted false nodes 722953 seq 230140513052354013056340120514053452014056
+coild n=6 w=2 [1, 1]|[2, 2] |F|=23 coil 46 valid true aborted false nodes 4547952 seq 2031402152314230134154630215031432153201251456
+coild n=6 w=2 [1, 1]|[2, 1, 1] |F|=23 coil 46 valid true aborted false nodes 4954001 seq 2031402105410214301254630214031054103142013546
+coild n=6 w=2 [1, 1]|[1, 1, 1, 1] |F|=23 coil 46 valid true aborted false nodes 7396563 seq 2031402351203240213025620314023512032402130256
+coild n=6 w=3 [3]|[3] |F|=22 coil 44 valid true aborted false nodes 395862 seq 03105240510312501241561421305132142031205236
+coild n=6 w=3 [3]|[2, 1] |F|=20 coil 40 valid true aborted false nodes 387514 seq 0310240154024130425614210312531032413056
+coild n=6 w=3 [3]|[1, 1, 1] none aborted false
+coild n=6 w=3 [2, 1]|[3] |F|=20 coil 40 valid true aborted false nodes 614901 seq 0320421052132014205614215201320421052136
+coild n=6 w=3 [2, 1]|[2, 1] |F|=24 coil 48 valid true aborted false nodes 1740693 seq 032045104205435012401506142135013215345102310516
+coild n=6 w=3 [2, 1]|[1, 1, 1] |F|=22 coil 44 valid true aborted false nodes 2266317 seq 03104123520312041031561301402352130214013056
+coild n=6 w=3 [1, 1, 1]|[3] |F|=20 coil 40 valid true aborted false nodes 562377 seq 0310241250230124025604102512302401250236
+coild n=6 w=3 [1, 1, 1]|[2, 1] |F|=22 coil 44 valid true aborted false nodes 3388091 seq 03102140150230120410560410213015024012031056
+coild n=6 w=3 [1, 1, 1]|[1, 1, 1] |F|=22 coil 44 valid true aborted false nodes 2942182 seq 03140231052032412302560314023105203241230256
+coild n=6 w=4 [4]|[2] |F|=21 coil 42 valid true aborted false nodes 207293 seq 041250213025045120526152341320134154231436
+coild n=6 w=4 [4]|[1, 1] |F|=21 coil 42 valid true aborted false nodes 75110 seq 014054204314204524106124154314024314534216
+coild n=6 w=4 [3, 1]|[2] |F|=21 coil 42 valid true aborted false nodes 695246 seq 014312352031253450356125320340132043541346
+coild n=6 w=4 [3, 1]|[1, 1] |F|=21 coil 42 valid true aborted false nodes 1033906 seq 014021051302401205106124102152310412015216
+coild n=6 w=4 [2, 2]|[2] |F|=21 coil 42 valid true aborted false nodes 185813 seq 014054214532540241546105145305423451350456
+coild n=6 w=4 [2, 2]|[1, 1] |F|=15 coil 30 valid true aborted false nodes 19837 seq 014051243045146104150342145046
+coild n=6 w=4 [2, 1, 1]|[2] |F|=23 coil 46 valid true aborted false nodes 2978292 seq 0140524103412401452140610514250135025105420516
+coild n=6 w=4 [2, 1, 1]|[1, 1] |F|=23 coil 46 valid true aborted false nodes 3202781 seq 0140245310214013025314610412453012041031253046
+coild n=6 w=4 [1, 1, 1, 1]|[2] |F|=23 coil 46 valid true aborted false nodes 2687852 seq 0142045142032502145025601520541520324021540246
+coild n=6 w=4 [1, 1, 1, 1]|[1, 1] |F|=21 coil 42 valid true aborted false nodes 2749518 seq 014021054103142012546014021054103142012546
+coild n=6 w=5 [5]|[1] |F|=20 coil 40 valid true aborted false nodes 288755 seq 0125420431042052102612350310421031532136
+coild n=6 w=5 [4, 1]|[1] |F|=22 coil 44 valid true aborted false nodes 592942 seq 01403123051042310215461241023015214302132546
+coild n=6 w=5 [3, 2]|[1] |F|=20 coil 40 valid true aborted false nodes 270215 seq 0125023125435203215612051042053450140256
+coild n=6 w=5 [3, 1, 1]|[1] |F|=20 coil 40 valid true aborted false nodes 857997 seq 0125023125435203215612051032054350130256
+coild n=6 w=5 [2, 2, 1]|[1] |F|=24 coil 48 valid true aborted false nodes 1523894 seq 015402510534501251450126105413501524510350451036
+coild n=6 w=5 [2, 1, 1, 1]|[1] |F|=24 coil 48 valid true aborted false nodes 1757714 seq 023043541024053451042156123143540124153450142056
+coild n=6 w=5 [1, 1, 1, 1, 1]|[1] |F|=22 coil 44 valid true aborted false nodes 3419959 seq 01251302154321520312560125130215432152031256
+coild n=6 w=6 [6]|[] |F|=19 coil 38 valid true aborted false nodes 427624 seq 01302510540312502361241302105142301346
+coild n=6 w=6 [5, 1]|[] |F|=21 coil 42 valid true aborted false nodes 531978 seq 012052301234023502156123153412340134513256
+coild n=6 w=6 [4, 2]|[] |F|=19 coil 38 valid true aborted false nodes 220926 seq 01204251350240510461231534204135142156
+coild n=6 w=6 [4, 1, 1]|[] |F|=21 coil 42 valid true aborted false nodes 657138 seq 024103153203514052046134210250310524153146
+coild n=6 w=6 [3, 3]|[] |F|=23 coil 46 valid true aborted false nodes 778572 seq 0130234250124032450215612410450312051405310236
+coild n=6 w=6 [3, 2, 1]|[] |F|=21 coil 42 valid true aborted false nodes 761704 seq 012314201453401203106120423012354312014216
+coild n=6 w=6 [3, 1, 1, 1]|[] |F|=19 coil 38 valid true aborted false nodes 695616 seq 01231420135431241061203240123543204216
+coild n=6 w=6 [2, 2, 2]|[] |F|=17 coil 34 valid true aborted false nodes 197763 seq 0120341045024012610312501541351036
+coild n=6 w=6 [2, 2, 1, 1]|[] |F|=23 coil 46 valid true aborted false nodes 3307350 seq 0120413021051302403104610314021301502134120146
+coild n=6 w=6 [2, 1, 1, 1, 1]|[] |F|=23 coil 46 valid true aborted false nodes 2638930 seq 0123042541234503253123610231425402345132530236
+coild n=6 w=6 [1, 1, 1, 1, 1, 1]|[] |F|=21 coil 42 valid true aborted false nodes 6673719 seq 012034135043021340326012034135043021340326
+coild n=6 best coil 48

@@ -1,0 +1,14 @@
+revsym n=4 type [2, 2] |F|=4 -> edges 6 valid true aborted false nodes 15 seq 031021
+revsym n=4 type [2, 1, 1] |F|=4 -> edges 6 valid true aborted false nodes 8 seq 321023
+revsym n=4 best edges 6
+revsym n=5 type [2, 2, 1] |F|=7 -> edges 12 valid true aborted false nodes 101 seq 014031021401
+revsym n=5 type [2, 1, 1, 1] |F|=6 -> edges 10 valid true aborted false nodes 13 seq 2432102342
+revsym n=5 best edges 12
+revsym n=6 type [2, 2, 2] |F|=14 -> edges 26 valid true aborted false nodes 8772 seq 31401320352310234213201502
+revsym n=6 type [2, 2, 1, 1] |F|=12 -> edges 22 valid true aborted false nodes 2672 seq 4204501403102140154134
+revsym n=6 type [2, 1, 1, 1, 1] |F|=9 -> edges 16 valid true aborted false nodes 420 seq 2352432102342532
+revsym n=6 best edges 26
+revsym n=7 type [2, 2, 2, 1] |F|=25 -> edges 48 valid true aborted false nodes 17601045 seq 623612546523620426350361062142635136234654306236
+revsym n=7 type [2, 2, 1, 1, 1] |F|=22 -> edges 42 valid true aborted false nodes 1458574 seq 456306546024316451341042054602431645612654
+revsym n=7 type [2, 1, 1, 1, 1, 1] |F|=15 -> edges 28 valid true aborted false nodes 20283 seq 3254356235432102345326534523
+revsym n=7 best edges 48

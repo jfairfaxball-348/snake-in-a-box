@@ -8,3 +8,4 @@
 - S006: independent audit and compressed certificate, opposite-parity residual and two exact aggregate witnesses.
 - S007: C=0, 3-face closure, interval handshake and dense-fibre identity; both S006 witnesses excluded, replacement interval model fails port saturation.
 - S008: high-high unowned charge, exact local companion-pair capacity, dense-empty fibre capacity; exact separating count-port and typed-square-only models, no <=240 theorem. See S008 and NEXT.md.
+- S027: Operation Projection Lift — lower-bound workstream reopened by owner authorization. Projection Theorem (exact Collatz k=1 fibre form), linked halves, parity and doubling lemmas. Exhaustive symmetric-class values (snake ansaetze lose by Q7; coil doubling lossless Q4-Q7). Exact local-optimality certificates for all published 190/191/192-coil witnesses. Heuristic half-rebuilds negative. No new lower bound; branch s027-lower-bound.

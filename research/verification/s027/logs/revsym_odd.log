@@ -1,0 +1,12 @@
+revodd n=4 t=1 |H|=4 -> edges 7 valid true aborted false nodes 5 seq 3203123
+revodd n=4 best edges 7
+revodd n=5 t=1 |H|=6 -> edges 11 valid true aborted false nodes 11 seq 23420412432
+revodd n=5 t=2 |H|=6 -> edges 11 valid true aborted false nodes 70 seq 23420413423
+revodd n=5 best edges 11
+revodd n=6 t=1 |H|=9 -> edges 17 valid true aborted false nodes 316 seq 25423520512532452
+revodd n=6 t=2 |H|=12 -> edges 23 valid true aborted false nodes 1234 seq 40150425320513253415014
+revodd n=6 best edges 23
+revodd n=7 t=1 |H|=15 -> edges 29 valid true aborted false nodes 16244 seq 62436452643620612634625463426
+revodd n=7 t=2 |H|=24 -> edges 47 valid true aborted false nodes 529924 seq 65463054651065460246540614564316456105645126456
+revodd n=7 t=3 |H|=24 -> edges 47 valid true aborted false nodes 7245801 seq 62365032630163260423620613623516326012632146236
+revodd n=7 best edges 47
