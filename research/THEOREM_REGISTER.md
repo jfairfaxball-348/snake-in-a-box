@@ -103,3 +103,11 @@ Bounded run [49649149558](https://github.com/jfairfaxball-348/snake-in-a-box/act
 - S028 B2 cycle-union barrier: Q4 splits into two induced 8-cycles (12 of 84 8-coils through 0); the parity lift gives an induced 2-regular subgraph of Q_n with 2^(n-1) vertices (pairwise non-adjacent 8-coils, none in a Q3). In Q9 all complement vertices have the S009-admissible profile (2,0,1,0), the A type; S009 excludes it only via A<=2 (S004 8-cycle lemma). Proved; checked n=5..9.
 - S028 B3 coil barrier: s(9)=191 forces c(9)=192; snake-coil vertex gap (s+1)-c is -1,-1,0,0,+1,+3,+3 for n=2..8. Proved (elementary).
 - S028 B4 single-crossing loss: d_m=2(s(m)+1)-max(|F|+|G|) has d_3..d_5=2 (S027 exact), d_6>=3, d_7>=3; a c_a=1 192-snake needs d_8<=5 (best known 7). Reformulation of S027 C2.
+
+## S029 — Calibration Ladder (18 December 2026; exact-value workstream)
+- S029 L2.2 Huang–LF bound: every induced linear forest of Q_n (n>=4) has <=2^(n-1) vertices. Proved (Huang's matrix + interlacing); prior art (Orland et al. App. D, L(n,k)+k<=2^(n-1)).
+- S029 L2.3–2.5 crossing cost, position parity, common neighbours / 3-cube rigidity (three same-parity vertices each with 3 neighbours in a 4-set U force U = parity class of a 3-subcube). Proved; Lemma 2.5 checked exhaustively n=4,5,6.
+- S029 T3.1 s(5)<=13 and T3.2 c(5)<=14. Proved by hand (Huang in Q4 + counting identity (★) + 10-row table); brute-force re-confirmed.
+- S029 T4.1 s(6)<=26 and c(6)<=26. Proved, computer-assisted at Q5 level: c=0,1 and the reduction by hand; Lemma 4.2 (Λ5(1..3)=14,14,15; extremal classes 4/24/1; two independent methods + Burnside) and Lemma 4.6 (463-configuration deduction-rule certificate, 569 leaves, all contradictions). No Q6 enumeration. c=2 also has a human certificate given the 4 classes. Red-team: two independent exhaustive Q5-pair checks find 0.
+- S029 P6.2 Q9 analogue at 192 edges: necessary conditions only (halves in Q8 with |F|+|G|=193, |O^τ|>=31 vs demand 6); no contradiction at any c. Barrier B5 (slack ratio).
+- S029 observation: the Q6 snake-coil gain +1 is bipartite parity rounding; genuine endpoint gain is 0,0,0,+2,+2 for n=4..8.

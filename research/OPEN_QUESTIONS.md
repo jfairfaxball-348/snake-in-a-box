@@ -96,3 +96,9 @@ Recovered S023 exact CI: arithmetic succeeded; geometry 49646707957 and full cer
 2. Scalability: which lemmas of a small-case proof are dimension-free, which need exact lower-dimensional input, which are growing case analyses; what does the scaled argument prove at 192 edges in Q9?
 3. Single-crossing loss d_8: is d_8>=6 (excluding 192-snakes with some coordinate used once)? Exact d_6, d_7?
 4. Any proof of s(9)<=191 must couple subcubes (B1), use acyclicity/connectivity non-locally (B2) and be tight on the 192-coil if coil-insensitive (B3): find an argument type with all three properties.
+
+## S029 open questions (calibration ladder)
+1. Human proofs of Λ5(2)=14 and Λ5(3)=15 and of the 4/24/1 classification of extremal Q5 linear forests (would make s(6)<=26 fully human).
+2. Q7 rung: exact Λ6(k), k<=4 (Q6-level, computer-assisted allowed for a Q7 rung), a structure theorem for near-extremal Q6 halves, and a proof of d_6>=3 that does not use s(7)=50.
+3. What produces the genuine endpoint gain +2 at Q7/Q8 (gap = parity rounding + genuine)? Is the Q9 genuine gain 0, as s(9)=191 would require?
+4. B5: find a coupling ingredient beyond counting that bites at slack σ=63 (Q9, 192 edges); d_8>=6 for two Q8 snakes sharing an endpoint would close the c=1 class.

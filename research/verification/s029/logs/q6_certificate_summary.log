@@ -1,0 +1,8 @@
+orbit representatives: path14=4, 2-comp14=24, 3-comp15=1
+snake c=2 H(14, 1) |Hb|=14: configurations 64, leaves 64, max branch depth 0, surviving/open leaves 0
+snake c=3 H(14, 2) |Hb|=14: configurations 25, leaves 103, max branch depth 6, surviving/open leaves 0
+snake c=4 H(14, 2) |Hb|=14: configurations 145, leaves 159, max branch depth 5, surviving/open leaves 0
+snake c=4 H(15, 3) |Hb|=13: configurations 20, leaves 20, max branch depth 0, surviving/open leaves 0
+coil  c=2 H(14, 1) |Hb|=14: configurations 64, leaves 64, max branch depth 0, surviving/open leaves 0
+coil  c=4 H(14, 2) |Hb|=14: configurations 145, leaves 159, max branch depth 5, surviving/open leaves 0
+ALL Q6 CASES REFUTED

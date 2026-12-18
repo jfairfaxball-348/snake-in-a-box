@@ -1,155 +1,154 @@
-# S029 — Operation Calibration Ladder (next-session prompt, ready to execute)
+# S030 — Operation Forest Recursion (next-session prompt, ready to execute)
 
 **Repository:** https://github.com/jfairfaxball-348/snake-in-a-box
 
-**Start from:** branch `claude/elegant-newton-u4d93r` at its head (the S028 commit; parent `a53d753` = S027). Do not touch `main`, `formal/`, `LICENSE`, the frozen S009 <=240 proof, its metadata or the Palomar package. Palomar registration and the arXiv submission of the upper-bound paper are pending.
+**Start from:** branch `claude/gifted-galileo-2s2mk6` at its head (the S029 commit). The ancestry is S029 → `0234178` (S028) → `a53d753` (S027).
+
+Do not touch any of the following:
+- `main`;
+- `formal/`;
+- `LICENSE`;
+- the frozen S009 <=240 proof, its metadata or the Palomar package.
+
+Palomar registration and the arXiv submission of the upper-bound paper are pending. Keep this work off `main` until the owner approves a merge.
 
 **Read first:**
 - `AGENTS.md`, especially the S027 and S028 owner instructions and compute rules.
 - `README.md`.
+- `research/S029_OPERATION_CALIBRATION_LADDER.md`, in full: the proofs, the ledger and barrier B5.
 - `research/S028_OPERATION_STRATEGY_REVIEW.md` (barriers B1–B4).
-- `research/S027_OPERATION_PROJECTION_LIFT.md` (Projection Theorem, linked halves, endpoint parity).
-- `research/S004_OPERATION_INDEPENDENT_LOCK.md` §1 (the local lemmas where acyclicity and connectivity enter).
-- `research/S009_OPERATION_JOINT_FACE_CLOSURE.md`.
-- `research/PRIOR_ART_HASHIMOTO.md`.
-- `research/THEOREM_REGISTER.md` and `research/CORRECTIONS.md`.
+- `research/S027_OPERATION_PROJECTION_LIFT.md` (Projection Theorem).
+- `research/THEOREM_REGISTER.md`, `research/CORRECTIONS.md` and `research/OPEN_QUESTIONS.md` (the S029 sections).
+- `research/verification/s029/` (start with `run_all.sh` and `s029lib.py`).
 
 ## State at start
 
 **Bounds.**
-- Repository: 191 <= s(9) <= 240 edges. Leaps in Bounds lists 191–247.
-- c(9) >= 192 (the record coil).
-- Exact values (literature):
+- Repository: 191 <= s(9) <= 240 edges.
+- Leaps in Bounds (refreshed 18 December 2026): 191–247.
+- minortriad, n = 9: snake 191, coil 192.
 
-| n | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
-|---|---|---|---|---|---|---|---|
-| s(n), edges | 2 | 4 | 7 | 13 | 26 | 50 | 98 |
-| c(n) | 4 | 6 | 8 | 14 | 26 | 48 | 96 |
+**Exact values (literature, edge convention):**
 
-As far as this project knows, every value from n = 6 up was settled by exhaustive computer search.
+| n | 4 | 5 | 6 | 7 | 8 |
+|---|---|---|---|---|---|
+| s(n) | 7 | 13 | 26 | 50 | 98 |
+| c(n) | 8 | 14 | 26 | 48 | 96 |
 
-**S027.**
-- Projection Theorem: a Q_n snake is a simple path P in Q_(n−1) plus a set D of doubled positions. D has no two consecutive positions. No chord of P touches D, and every chord separates an odd number of D positions.
-- Linked halves: if some coordinate is used once, the snake is two Q_(n−1) snakes sharing only an endpoint.
-- Endpoint parity.
+**What S029 proved:**
+- s(5) <= 13 and c(5) <= 14, entirely by hand.
+- s(6) <= 26 and c(6) <= 26, with computer-assisted lemmas at the Q5 level only:
+  - Lemma 4.2: Λ5(1..3) = 14, 14, 15 vertices, and the extremal classes 4/24/1;
+  - Lemma 4.6: a 463-configuration certificate built from named deduction rules.
+- The reduction, the cases c = 0 and c = 1, and all type/parity/3-cube lemmas are by hand. The c = 2 case has a human certificate, given the 4 snake classes of Q5.
 
-**S028 barriers** (proved; `research/verification/s028/barriers.py`).
-- **B1 (capacity).** Per-subcube maxima never exclude the next length. For n = 5..9 the excluded object has 15, 28, 52, 100 and 193 vertices, against best capacity bounds of 16, 28, 54, 102 and 198. So any proof must couple pieces in different subcubes.
-- **B2 (cycle unions).** Q_n contains induced 2-regular subgraphs with 2^(n−1) vertices: disjoint, pairwise non-adjacent 8-coils obtained by a parity lift of a Q4 split into two 8-coils. Arguments that never use acyclicity or connectivity cannot go below 2^(n−1). S009 gets below 256 only through S004's 8-cycle and closed-component lemmas.
-- **B3 (coils).** s(9) = 191 forces c(9) = 192. The snake-versus-coil vertex gap (s+1) − c is 0, 0, +1, +3, +3 for n = 4..8. Q5 is the largest gap-0 case below Q9, so it is the structural analogue of s(9) = 191.
-- **B4 (single crossing).** Let d_m = 2(s(m)+1) − max(|F|+|G|) over pairs of Q_m snakes sharing only an endpoint. Then d_3..d_5 = 2, d_6 >= 3 and d_7 >= 3. A 192-edge Q9 snake that uses some coordinate once needs d_8 <= 5; the best known pairs give 7.
+**The tools** (S029 §2):
+- the halves F, G of a projection, with |F| + |G| = L + 1 and k_F + k_G = c + 1;
+- the Huang–LF bound (2^(n−1) vertices for n >= 4);
+- crossing cost (n − 3 opposite-parity O-neighbours);
+- position parity;
+- 3-cube rigidity (Lemma 2.5(b)).
 
-## Owner rules for this session
+**Barrier B5.** The method closes only at capacity. In Q9 at 192 edges, the opposite-parity supply is 32/32 against a demand of 6, and the c=1 half-capacity margin is +5. The Q7 rung failed for the same reason: σ = 12, supply 6/7 against a demand of 4, and S028's d_6 >= 3 is derived from s(7) = 50, which would be circular.
 
-Mathematics, not the solver/enumeration route.
-- Proofs must be human-readable.
-- A finite check may support a stated lemma only if it is in a dimension below the target cube or on a bounded local configuration. It must be validated by an independent brute force and labelled as computer-assisted.
-- Brute force may re-confirm a known value but never replace the proof.
-- No search for snakes or coils in the target cube. No SAT/ILP, annealing, beam search or open-ended DFS.
-- A small exact LP to discover certificate weights is allowed only in task 6, and must be reported as certificate discovery.
+**Endpoint gain.** The gap (s+1) − c splits into bipartite parity rounding plus a genuine part:
+
+| n | 4 | 5 | 6 | 7 | 8 |
+|---|---|---|---|---|---|
+| rounding | 0 | 0 | 1 | 1 | 1 |
+| genuine | 0 | 0 | 0 | +2 | +2 |
+
+## Owner rules for this session (unchanged from S028/S029)
+
+- Mathematics, not the solver/enumeration route. Proofs must be human-readable.
+- Computation is limited to:
+  - verifying a candidate object;
+  - exact certificate arithmetic;
+  - small exhaustive checks of stated lemmas, in dimensions below the target cube or on bounded local configurations.
+- Every computer-assisted lemma must be validated by an independent brute force and labelled as computer-assisted.
+- No snake or coil search in the target cube.
+- No SAT/ILP, annealing, beam search or open-ended DFS.
+- **For a Q7 rung, Q6 is below the target.** Even so, any Q6-level exhaustive computation larger than a few minutes on one core needs owner approval: ask first. That includes exact Λ6(k) by exhaustive search. Absent approval, use the published Orland et al. snakepit value Λ(6) = 26 edges (so Λ6(k) <= 26 + k vertices), plus hand-derived bounds.
+- No external contact or submission without owner approval.
 
 ## Objective (principal outcome)
 
-- **Main target:** a complete, human-readable proof by contradiction that no 27-edge snake exists in Q6 (s(6) <= 26), with the matching coil bound c(6) <= 26.
-- **Warm-up:** the same for Q5, i.e. no 14-edge snake and no 16-coil.
-- **Required alongside:** a scalability ledger, and a precise statement of what the scaled argument proves at Q9 for 192 edges.
-- **Stretch:** Q7 (no 51-edge snake).
+Turn the S029 method into a **dimension-recursive theory of induced linear forests**, strong enough to:
 
-If a rung already has a computer-free proof in the literature, reproduce and dissect it, and move up a rung.
+1. make the Q6 rung fully human, with no classification;
+2. prove the Q7 rung, s(7) <= 50, or at least its c = 1 case: d_6 >= 3 without using s(7);
+3. measure exactly how far the recursion goes at Q9, at 192 edges, against barrier B5.
 
 ## Tasks (pursue several, combine, red-team)
 
-### 1. Prior art (do first)
+### 1. Projection recursion for linear forests (general theory)
 
-Find computer-free proofs, if any, of s(4) = 7, s(5) = 13, c(5) = 14, s(6) = 26, c(6) = 26 and s(7) = 50. Candidates:
-- Davies 1965; Danzer–Klee 1967; Douglas 1969; Solov'eva 1987;
-- Abbott–Katchalski 1988/91; Snevily 1994; Kochut 1996; Zémor 1997;
-- Kinny 2012; Östergård–Pettersson 2015;
-- Hashimoto 2026 (Table 2 and closed forms).
+- State and prove the LF version of S029 Lemma 2.1. An LF of Q_n with k components and V vertices, projected along a coordinate with c crossings, gives halves that are LFs of Q_{n−1}, with k_F + k_G = k + c and |F| + |G| = V. Distinct components project disjointly. Check the details: each component's crossings, and where the end vertices go.
+- Derive a recursive upper bound R_n(k) >= Λ_n(k):
+  - the min over c of the max over splits of Λ_{n−1}(k_F) + Λ_{n−1}(k_G);
+  - refined by the crossing-cost/parity capacity, |O^τ| against n − 3 per crossing;
+  - refined by position parity.
+- Compute R_n(k) for n = 5..9 and k <= 8 by exact arithmetic only. Compare it with:
+  - the S029 Q5 table (`logs/lf_count_q5.log`);
+  - Λ6(1) = 27 and Λ7(1) = 51;
+  - Orland's snakepit maxima Λ(6) = 26 and Λ(7) = 52 edges.
+- Find where the recursion loses, and why.
 
-Record each value, its method and whether a computer was used.
+### 2. Close the Q6 rung by hand
 
-### 2. Rung Q5 (the gap-0 analogue)
+- Prove Λ5(2) <= 14 and Λ5(3) <= 15 by hand: the LF analogue of the Q5 rung, by projection to Q4 using Huang, the type counts and Lemma 2.5.
+- Replace the classification-based certificate (Lemma 4.6) by structural arguments on the 3-cube configuration (c = 3, c = 4 patterns (4,0)/(3,1)) and on the (2,2) square configuration, in coordinates, as in the S029 Q5 c = 2 table.
+- Target: a complete human proof of s(6) <= 26 and c(6) <= 26.
+- Re-validate against the S029 logs. Every intermediate claim needs an n <= 5 brute-force check.
 
-Prove that no 14-edge snake and no 16-coil exist in Q5.
+### 3. Q7 rung
 
-- **Transition counts.** The counts sum to 14, so the least-used coordinate has c_min <= 2.
-- **c_min <= 1.** Use linked halves and prove d_4 = 2 by hand. Classify 8-vertex Q4 snakes up to symmetry, and show that two Q4 snakes sharing only an endpoint have at most 14 vertices.
-- **c_min = 2.** Project along that coordinate. One layer is a two-component induced linear forest, the other is an induced path, and they are linked at two crossings.
-  - First state and prove a crossing-cost lemma from the Projection Theorem: a crossing point has no chords, so its n−3 non-path neighbours in Q_(n−1) lie outside the projected path.
-  - Use exact capacities Λ_4(k): the maximum induced linear forest in Q4 with k components, proved by hand.
-- **Explain the proof's structure:**
-  - say exactly where acyclicity or connectivity enters (B2) and where the endpoints enter (B3);
-  - explain why the coil version is tight on the 14-coil.
+- **(a) The c = 1 case.** Prove that two Q6 snakes F and G sharing exactly one endpoint, whose union lifts to a Q7 snake, have |F| + |G| <= 51, i.e. d_6 >= 3. Do this by projecting each half to Q5 (halves of halves), using Theorem 4.1 and the exact Q5 data. Do not use s(7) = 50.
+- **(b) Cases 2 <= c <= 7.** Use R_6(k) from task 1. Identify which cases close by capacity and parity, and which need new structure.
+- **(c) The genuine endpoint gain.** Explain the +2 at Q7 (and Q8), or prove a lemma isolating it. For example: a coil-specific obstruction from k_F + k_G = c, rather than c + 1.
 
-### 3. Rung Q6 (principal)
+### 4. Q9 at 192 edges
 
-Prove that no 27-edge snake exists in Q6 (28 vertices, exactly the B1 tie with two Q5 halves), together with c(6) <= 26.
+Apply tasks 1–3 at n = 9. State exactly what is proved for 193-vertex Q9 snakes, and quantify B5 in terms of R_8(k). Then attempt one new coupling ingredient that bites at slack 63. Candidates:
+- a spectral bound per component (weighted Huang interlacing on F and G jointly);
+- a charge transfer between O-slots of the two parities;
+- S009-style local weights applied to the projected path P, rather than to S.
 
-- The least-used coordinate has c_min <= 4.
-- The Q5 rung supplies lemmas, including a stability statement: the structure of Q5 snakes and linear forests near extremal size, proved by hand or by a labelled Q5 check.
-- Explain the endpoint gain of +1 over coils.
+Record the exact barrier if it fails.
 
-Lines of attack, to be combined into one proof:
-- (a) induction by projection plus stability;
-- (b) S003–S009-style local weights at n = 6, with the B2 global lemmas (acyclicity, connectivity, endpoints) made explicit. Can a short hand certificate reach 26?
-- (c) transition-word combinatorics: every factor of length >= 2 has at least two letters of odd multiplicity. Use it for gap and repetition bounds and to control c_min.
-- (d) direct coupling: show how pieces in adjacent Q5 halves block each other, which B1 says is necessary.
+### 5. Red-team
 
-Treat the high-c_min case uniformly in c, because in Q9 c_min can be as large as 21.
-
-### 4. Scalability ledger and the Q9 test
-
-- For every lemma, classify it as one of:
-  - dimension-free;
-  - needing an exact lower-dimensional input;
-  - a case analysis that grows with n.
-
-  Estimate its cost at n = 9.
-- State the Q9 analogue at 192 edges and attempt it. Record what it proves: a contradiction; a class exclusion such as "c_min <= k is impossible" or "d_8 >= 6"; or an upper bound below 240. Record the exact barrier where it stops.
-
-### 5. Rung Q7 (stretch)
-
-Show that no 51-edge snake exists in Q7. The gap is +3: snakes beat coils by three vertices there. Identify the endpoint mechanism that any coil-tight argument must account for.
-
-### 6. Baseline
-
-For n = 5..8, tabulate known upper-bound methods against the truth:
-- the S004 §5 general inequality;
-- Hashimoto's closed forms;
-- the classical bounds found in task 1.
-
-Optionally, port the S009 certificate to n = 6 with a small exact LP (certificate discovery only) to measure the local method's gap in a known dimension.
-
-### 7. Red-team
-
-- Give every proof an independent adversarial second derivation.
-- Brute-force-check every lemma for n <= 5 where possible.
-- The Q6 proof must use no Q6 enumeration.
-- Wherever a route stalls, record its exact barrier and pivot within the session.
+- Give every proof an adversarial second derivation.
+- Brute-force-check every lemma for n <= 5.
+- Run soundness controls on any deduction engine: it must never refute a real configuration in Q5.
+- Use no Q6 enumeration for a Q6 claim. Record every stalled route and its pivot within the session.
 
 ## Verification
 
 - Use separate labels for proved, computer-assisted, computational and conjectural claims.
-- Use the edge convention throughout.
+- Use the edge convention.
 - For every computer-assisted lemma, record:
   - the statement;
   - the script;
-  - an independent brute force;
-  - the log.
-- Make no novelty claim without a prior-art review.
+  - an independent second method;
+  - the log;
+  - its SHA256 in `logs/SHA256SUMS`.
+- Make no novelty claim without a prior-art review. Still open: Adelson–Alter–Curtz 1973, Kautz 1958, and the method of Davies 1965.
 - Refresh Leaps in Bounds and minortriad before stating any bound as a record.
 
 ## Deliverables
 
-- `research/S029_OPERATION_CALIBRATION_LADDER.md`, containing:
-  - complete proofs;
-  - failed routes with their exact barriers;
-  - the scalability ledger;
-  - the Q9 statement.
-- Lemma checks and logs in `research/verification/s029/`.
-- Updates to `THEOREM_REGISTER`, `OPEN_QUESTIONS`, `LOG`, `CORRECTIONS`, `MASTER_FINDINGS` and the README status.
-- A new self-contained `NEXT.md`: the next rung, or the Q9 attack built from the ledger.
-- A commit and push on this session's lower-bound branch.
+- `research/S030_OPERATION_FOREST_RECURSION.md`, containing:
+  - the theorems, with full proofs;
+  - the R_n(k) table;
+  - the Q6 human-proof status;
+  - the Q7 status;
+  - the Q9 statement and barriers;
+  - failed routes.
+- Scripts and logs in `research/verification/s030/`, with `run_all.sh`.
+- Updates to:
+  - `THEOREM_REGISTER`, `OPEN_QUESTIONS`, `LOG`, `CORRECTIONS` and `MASTER_FINDINGS`;
+  - the README status;
+  - a new self-contained `NEXT.md`.
+- A commit and push on this session's branch. Report any failure to commit or verify.
 - The final chat response must contain the next-session prompt.
-- No external contact or submission without owner approval.

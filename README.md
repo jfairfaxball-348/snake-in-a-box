@@ -153,4 +153,12 @@ Owner decision: pursue the exact value of s(9) by mathematics, not large compute
 - **B2 cycle unions:** Q_n contains induced 2-regular sets of 2^(n-1) vertices, so local arguments must use acyclicity or connectivity.
 - **B3 coils:** s(9) = 191 would force c(9) = 192 and a snake-coil gap of 0, as in Q4 and Q5.
 
-The next session is [S029](NEXT.md). `main` and the upper-bound result are unchanged.
+`main` and the upper-bound result are unchanged.
+
+## S029 — calibration ladder (18 December 2026, branch `claude/gifted-galileo-2s2mk6`)
+No new bound: 191 <= s(9) <= 240 (repository). The listings were refreshed on 18 December 2026: Leaps in Bounds shows 191–247, and minortriad shows snake 191 and coil 192. [Report](research/S029_OPERATION_CALIBRATION_LADDER.md):
+- **Q5:** s(5) <= 13 and c(5) <= 14, proved by hand (Huang's bound in Q4, a counting identity and a 10-row table).
+- **Q6:** s(6) <= 26 and c(6) <= 26, proved with computer-assisted lemmas at the Q5 level only. These are the exact Q5 linear-forest maxima, the extremal classes, and a 463-configuration certificate built from named deduction rules. There is no Q6 search. The case c = 2 also has a human certificate.
+- **Scaling (barrier B5):** the method works only when the cube is at capacity. A 192-edge snake in Q9 leaves 63 opposite-parity slots against a demand of 6 per crossing, so the argument gives necessary conditions only. The Q7 rung was not achieved; its blockers are recorded.
+
+The next session is [S030](NEXT.md).

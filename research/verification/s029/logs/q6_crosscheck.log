@@ -1,0 +1,18 @@
+(1) brute force Q5 snake 14 vertices, by crossings in coordinate 5: {1: 3072, 2: 3072, 3: 6144, 4: 3072}
+(1) brute force Q5 snake 15 vertices, by crossings in coordinate 5: {}
+(1) brute force Q5 coil 14 vertices, by crossings in coordinate 5: {2: 2880, 4: 1920}
+(1) brute force Q5 coil 16 vertices, by crossings in coordinate 5: {}
+    Q4 induced linear forests: 14911
+    completions() snake 14: {1: 3072, 2: 3072, 3: 6144, 4: 3072}  match=True
+    completions() snake 15: {}  match=True
+    completions() coil 14: {2: 2880, 4: 1920}  match=True
+    completions() coil 16: {}  match=True
+(2) engine soundness on real Q5 snakes (14 vertices): configurations 15360, wrongly refuted 0
+(2) engine soundness on real Q5 coils (14 vertices): configurations 4800, wrongly refuted 0
+(3,4) Q6 snake c=2 H(14, 1) Hb(14, 2): completions over 4 (H,X) = 0 ; direct Q6 test over 3865 pairs = 0
+(3,4) Q6 snake c=3 H(14, 2) Hb(14, 2): completions over 78 (H,X) = 0 ; direct Q6 test over 70570 pairs = 0
+(3,4) Q6 snake c=4 H(14, 2) Hb(14, 3): completions over 18 (H,X) = 0 ; direct Q6 test over 239569 pairs = 0
+(3,4) Q6 snake c=4 H(15, 3) Hb(13, 2): completions over 5 (H,X) = 0 ; direct Q6 test over 32460 pairs = 0
+(3,4) Q6 coil c=2 H(14, 1) Hb(14, 1): completions over 4 (H,X) = 0 ; direct Q6 test over 1270 pairs = 0
+(3,4) Q6 coil c=4 H(14, 2) Hb(14, 2): completions over 18 (H,X) = 0 ; direct Q6 test over 172793 pairs = 0
+elapsed 241.4s
