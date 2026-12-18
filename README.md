@@ -146,3 +146,11 @@ Owner-authorized lower-bound research. No new lower bound: s(9) >= 191 unchanged
 - Exact local-optimality certificates for the record 191, the 192-coil and all 100 Beam-Anchor 190s.
 
 Code and logs are in [research/verification/s027](research/verification/s027/). The upper-bound result above is unchanged.
+
+## S028 — strategy review (18 December 2026, branch `claude/elegant-newton-u4d93r`)
+Owner decision: pursue the exact value of s(9) by mathematics, not large computer searches. The method is a calibration ladder: human proofs by contradiction in Q5, Q6 and Q7, where the answer is known, then a test of whether the argument scales to a 192-edge Q9 snake. Work toward s(9) <= 191 is authorized as a separate track. No new bound. [Report](research/S028_OPERATION_STRATEGY_REVIEW.md) proves three barriers any such argument must pass:
+- **B1 capacity:** per-subcube maxima can never exclude the next length.
+- **B2 cycle unions:** Q_n contains induced 2-regular sets of 2^(n-1) vertices, so local arguments must use acyclicity or connectivity.
+- **B3 coils:** s(9) = 191 would force c(9) = 192 and a snake-coil gap of 0, as in Q4 and Q5.
+
+The next session is [S029](NEXT.md). `main` and the upper-bound result are unchanged.

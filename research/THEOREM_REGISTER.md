@@ -97,3 +97,9 @@ Bounded run [49649149558](https://github.com/jfairfaxball-348/snake-in-a-box/act
 - S027 L4/L5 snake doubling and coil doubling (L5 is Wynn-type, known). Proved.
 - S027 exact computations (exhaustive, completed): D(3..6)=5,13,25,45; C(3..6)=8,14,26,48 (coil doubling lossless for Q4-Q7); reversal-symmetric even R(4..7)=6,12,26,48; odd 7,11,23,47; c=1 pairs P1(3..5)-1=7,13,25 vs s=7,13,26. Independent Python brute force agrees for base n<=5.
 - S027 local-optimality certificates (exact, completed): record 191 (interior windows <=50, two-end retraction <=40), 192-coil (cut <=48 then two-end regrowth gives <=191; rigid for equal-length windows <=32), all 100 Beam-Anchor 190s (interior <=44, ends <=24). Computational, validated against brute force; not a statement about other classes.
+
+## S028 — Strategy Review (18 December 2026; exact-value workstream)
+- S028 B1 capacity barrier: (s(m)+1)/2^m > 193/512 for all m<=8; per-subcube capacity bounds are >=198 vertices in Q9, and also fail to exclude the next length in Q5-Q8 (16>=15, 28>=28, 54>=52, 102>=100). Proved (arithmetic on exact values).
+- S028 B2 cycle-union barrier: Q4 splits into two induced 8-cycles (12 of 84 8-coils through 0); the parity lift gives an induced 2-regular subgraph of Q_n with 2^(n-1) vertices (pairwise non-adjacent 8-coils, none in a Q3). In Q9 all complement vertices have the S009-admissible profile (2,0,1,0), the A type; S009 excludes it only via A<=2 (S004 8-cycle lemma). Proved; checked n=5..9.
+- S028 B3 coil barrier: s(9)=191 forces c(9)=192; snake-coil vertex gap (s+1)-c is -1,-1,0,0,+1,+3,+3 for n=2..8. Proved (elementary).
+- S028 B4 single-crossing loss: d_m=2(s(m)+1)-max(|F|+|G|) has d_3..d_5=2 (S027 exact), d_6>=3, d_7>=3; a c_a=1 192-snake needs d_8<=5 (best known 7). Reformulation of S027 C2.

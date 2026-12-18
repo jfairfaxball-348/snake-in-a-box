@@ -90,3 +90,9 @@ Recovered S023 exact CI: arithmetic succeeded; geometry 49646707957 and full cer
 4. Is coil doubling lossless in Q8, i.e. is some 96-coil doubled? Is a 194-coil in Q9 possible, given that a doubled one needs defect 2 with even-weight x1?
 5. Explain the Q9 record anomaly (snake 191 < coil 192, while s-c>=+2 for n=7,8,10-13).
 6. Owner decisions pending: downloading the full Caltech bank (record_snakes.csv.zip, 16.7 MB, no licence file) for exact certificates on all 131 191s and 1042 190s, and whether any compute beyond bounded checks is authorized.
+
+## S028 exact-value priorities (owner decision 18 December 2026)
+1. Calibration ladder: computer-free proofs by contradiction of s(5)<=13 and c(5)<=14 (gap-0 analogue of s(9)=191), s(6)<=26 and c(6)<=26, then s(7)<=50; is any of these already in the literature without computer?
+2. Scalability: which lemmas of a small-case proof are dimension-free, which need exact lower-dimensional input, which are growing case analyses; what does the scaled argument prove at 192 edges in Q9?
+3. Single-crossing loss d_8: is d_8>=6 (excluding 192-snakes with some coordinate used once)? Exact d_6, d_7?
+4. Any proof of s(9)<=191 must couple subcubes (B1), use acyclicity/connectivity non-locally (B2) and be tight on the 192-coil if coil-insensitive (B3): find an argument type with all three properties.
