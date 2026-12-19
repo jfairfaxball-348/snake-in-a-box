@@ -82,3 +82,30 @@ Bulk compiler repairs at `67bffcad2923ad9b3b376d95b32ee3e63655143c`. Prior geome
 
 ## S024 — Acceptance Gate (15 December 2026)
 Recovered S023 exact CI: arithmetic succeeded; geometry 49646707957 and full certification 49646707761 failed at the same three Profile sites (3548, 3844, 4400); independent headline audit and Comparator skipped. Owner packing and G1–G5 report permitted axioms, but module certification failed; downstream closure recovery sorryAx is not permitted. S024 source commit `4456495bf6092115304f8c36b7d942a6a57548c3` patches all three direct errors without altering mathematical bounds or assumptions. Exact new bounded run 49649149558 and full certification run 49649149566 in progress at inspection. Unconditional 240-edge theorem is NOT yet kernel-certified. Preserve S009, S005 and verified S014 arithmetic. See [S024 report](https://github.com/jfairfaxball-348/snake-in-a-box/blob/main/research/S024_OPERATION_ACCEPTANCE_GATE.md) and NEXT.md.
+
+## S027 lower-bound priorities (owner-authorized 17 December 2026)
+1. Construct a 192-edge Q9 snake. All published 190/191/192-coil witnesses are exact local optima for windows of 44-50 vertices, so a new global structure is needed.
+2. Using the Projection Theorem, design structured (P,D) families in Q8 and find the maximum of N+|D| within each exactly.
+3. c=1 problem: two Q8 snakes sharing an endpoint, otherwise disjoint, with 193 total vertices (best known 96+95=191). Compute the exact P1(n) for n<=6 and compare with s(n+1).
+4. Is coil doubling lossless in Q8, i.e. is some 96-coil doubled? Is a 194-coil in Q9 possible, given that a doubled one needs defect 2 with even-weight x1?
+5. Explain the Q9 record anomaly (snake 191 < coil 192, while s-c>=+2 for n=7,8,10-13).
+6. Owner decisions pending: downloading the full Caltech bank (record_snakes.csv.zip, 16.7 MB, no licence file) for exact certificates on all 131 191s and 1042 190s, and whether any compute beyond bounded checks is authorized.
+
+## S028 exact-value priorities (owner decision 18 December 2026)
+1. Calibration ladder: computer-free proofs by contradiction of s(5)<=13 and c(5)<=14 (gap-0 analogue of s(9)=191), s(6)<=26 and c(6)<=26, then s(7)<=50; is any of these already in the literature without computer?
+2. Scalability: which lemmas of a small-case proof are dimension-free, which need exact lower-dimensional input, which are growing case analyses; what does the scaled argument prove at 192 edges in Q9?
+3. Single-crossing loss d_8: is d_8>=6 (excluding 192-snakes with some coordinate used once)? Exact d_6, d_7?
+4. Any proof of s(9)<=191 must couple subcubes (B1), use acyclicity/connectivity non-locally (B2) and be tight on the 192-coil if coil-insensitive (B3): find an argument type with all three properties.
+
+## S029 open questions (calibration ladder)
+1. Human proofs of Λ5(2)=14 and Λ5(3)=15 and of the 4/24/1 classification of extremal Q5 linear forests (would make s(6)<=26 fully human).
+2. Q7 rung: exact Λ6(k), k<=4 (Q6-level, computer-assisted allowed for a Q7 rung), a structure theorem for near-extremal Q6 halves, and a proof of d_6>=3 that does not use s(7)=50.
+3. What produces the genuine endpoint gain +2 at Q7/Q8 (gap = parity rounding + genuine)? Is the Q9 genuine gain 0, as s(9)=191 would require?
+4. B5: find a coupling ingredient beyond counting that bites at slack σ=63 (Q9, 192 edges); d_8>=6 for two Q8 snakes sharing an endpoint would close the c=1 class.
+
+## S030 open questions (forest recursion)
+1. Human structure lemma for extremal Q5 halves (14-vertex snakes, 14-vertex 2-forests) strong enough to collapse the S030 Q6 certificate (2,263 configurations) to a hand-checkable tree; or a hand proof of the 4/24/1 classification via Lemmas 3.3-3.4.
+2. Q7 c=1 pair problem: two Q6 snakes sharing exactly one endpoint, otherwise disjoint, no chord at x, |F|+|G|=52 — exclude by structure (|O|=13, budget (2,0)). By T2.10 no counting route exists. A Q6-level saturation run needs owner approval.
+3. Exact Λ6(k), Λ7(k), Λ8(k) for small k (lower bounds from L2.9 products; snakepit gives Λ6(k)<=26+k, so Λ6(2)=28 and, with Orland's Q7 value, Λ7(4)=56). Is the Q8 snakepit maximum 104 edges?
+4. Huang-slack route (C6.4): does every 193-vertex snake of Q9 admit 64 exterior vertices whose addition keeps max degree <=3 with no cubic component? Couple with S009 exterior profiles.
+5. Endpoint gain: the local saturation calculus differs between snakes and coils by exactly two units of deficit; what global mechanism produces the genuine +2 at Q7/Q8?

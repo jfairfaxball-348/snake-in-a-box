@@ -1,0 +1,26 @@
+doubling n=3 type [3] |F|=3 -> edges 5 valid true aborted false nodes 6 seq 10312
+doubling n=3 type [2, 1] |F|=3 -> edges 5 valid true aborted false nodes 4 seq 20312
+doubling n=3 best edges 5
+doubling n=4 type [4] |F|=7 -> edges 13 valid true aborted false nodes 44 seq 1203104120132
+doubling n=4 type [3, 1] |F|=5 -> edges 9 valid true aborted false nodes 20 seq 031041231
+doubling n=4 type [2, 2] |F|=6 -> edges 11 valid true aborted false nodes 11 seq 30120413012
+doubling n=4 type [2, 1, 1] |F|=4 -> edges 7 valid true aborted false nodes 8 seq 3204123
+doubling n=4 best edges 13
+doubling n=5 type [5] |F|=11 -> edges 21 valid true aborted false nodes 1143 seq 201320421051230134213
+doubling n=5 type [4, 1] |F|=13 -> edges 25 valid true aborted false nodes 430 seq 0420132042105123413021341
+doubling n=5 type [3, 2] |F|=10 -> edges 19 valid true aborted false nodes 574 seq 2401203105124102130
+doubling n=5 type [3, 1, 1] |F|=9 -> edges 17 valid true aborted false nodes 228 seq 13240310512314032
+doubling n=5 type [2, 2, 1] |F|=11 -> edges 21 valid true aborted false nodes 197 seq 402341024051431042314
+doubling n=5 type [2, 1, 1, 1] |F|=6 -> edges 11 valid true aborted false nodes 13 seq 24320512342
+doubling n=5 best edges 25
+doubling n=6 type [6] |F|=23 -> edges 45 valid true aborted false nodes 532866 seq 502403142041531024031061241531240251352415310
+doubling n=6 type [5, 1] |F|=23 -> edges 45 valid true aborted false nodes 317809 seq 350152134251052315341061204524351253042352154
+doubling n=6 type [4, 2] |F|=23 -> edges 45 valid true aborted false nodes 337493 seq 325024015205324025014061521431530413421531430
+doubling n=6 type [4, 1, 1] |F|=23 -> edges 45 valid true aborted false nodes 164350 seq 304312034504201320421061234130213415401320410
+doubling n=6 type [3, 3] |F|=19 -> edges 37 valid true aborted false nodes 294308 seq 3124103145041203106124102513524125024
+doubling n=6 type [3, 2, 1] |F|=19 -> edges 37 valid true aborted false nodes 140753 seq 3541231401354123106124023542132402354
+doubling n=6 type [3, 1, 1, 1] |F|=17 -> edges 33 valid true aborted false nodes 26245 seq 314230451324031061231403254130423
+doubling n=6 type [2, 2, 2] |F|=23 -> edges 45 valid true aborted false nodes 198330 seq 320130420135210243012061301253103420135120132
+doubling n=6 type [2, 2, 1, 1] |F|=20 -> edges 39 valid true aborted false nodes 40335 seq 351450425435145042061341540524534154052
+doubling n=6 type [2, 1, 1, 1, 1] |F|=9 -> edges 17 valid true aborted false nodes 420 seq 23524320612342532
+doubling n=6 best edges 45

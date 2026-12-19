@@ -1,0 +1,43 @@
+Q4 induced linear forests by (V,k) [layer pairs of the 173 LFs of Q3]
+V=0 k=0 count=1
+V=1 k=1 count=16
+V=2 k=1 count=32
+V=2 k=2 count=88
+V=3 k=1 count=96
+V=3 k=2 count=256
+V=3 k=3 count=208
+V=4 k=1 count=192
+V=4 k=2 count=736
+V=4 k=3 count=576
+V=4 k=4 count=228
+V=5 k=1 count=384
+V=5 k=2 count=1344
+V=5 k=3 count=1248
+V=5 k=4 count=448
+V=5 k=5 count=128
+V=6 k=1 count=576
+V=6 k=2 count=1968
+V=6 k=3 count=1184
+V=6 k=4 count=768
+V=6 k=5 count=64
+V=6 k=6 count=56
+V=7 k=1 count=960
+V=7 k=2 count=960
+V=7 k=3 count=1104
+V=7 k=4 count=256
+V=7 k=5 count=96
+V=7 k=7 count=16
+V=8 k=1 count=192
+V=8 k=2 count=480
+V=8 k=3 count=192
+V=8 k=4 count=56
+V=8 k=8 count=2
+total=14911
+Lambda_4(1)=8 vertices
+Lambda_4(2)=8 vertices
+Lambda_4(3)=8 vertices
+Lambda_4(4)=8 vertices
+Lambda_4(5)=7 vertices
+Lambda_4(6)=6 vertices
+Lambda_4(7)=7 vertices
+Lambda_4(8)=8 vertices

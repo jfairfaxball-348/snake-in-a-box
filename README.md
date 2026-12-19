@@ -141,3 +141,37 @@ Bounded run [49649149558](https://github.com/jfairfaxball-348/snake-in-a-box/act
 
 ## S025 final acceptance (15 December 2026, 21:53 UTC)
 **Unconditional theorem internally certified:** `Snake240.snake_9_upper`, every induced path in Q9 has at most 240 edges (241 vertices). Accepted immutable proof-source SHA: `4456495bf6092115304f8c36b7d942a6a57548c3`. [Full certification run 49649149566](https://github.com/jfairfaxball-348/snake-in-a-box/actions/runs/49649149566), job 152916808343, completed SUCCESS. Complete 139,833-character log (1554 lines) retrieved; exact checkout SHA, Lean 4.36.0 and Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842 confirmed. Full Lake build: 2801 jobs, success at 21:27:19 UTC. Independent headline audit at 21:27:27: exactly propext, Classical.choice, Quot.sound, no other axiom. Comparator: con-ron accepted 14868 declarations (--verified) at 21:37:29; NanoDa accepted at 21:42:26; Lean default kernel accepted at 21:53:02; final message “Your solution is okay!”. [Certification log artifact 16932384882](https://github.com/jfairfaxball-348/snake-in-a-box/actions/runs/49649149566/artifacts/16932384882), SHA256 13842315b6158ce92d61695ea8da5567e97425a48fed5a8ffdbbdcdc6af89767. Bounded run 49649149558 also passed at same SHA. No further mathematical repairs required. This is successful internal multi-kernel certification, not external registry or human acceptance. Repository remains private; release, licence, submission and updated novelty claims require owner review. S009/S005/S014 preserved.
+
+
+## S027 — lower-bound workstream (17 December 2026, branch `s027-lower-bound`)
+Owner-authorized lower-bound research. No new lower bound: s(9) >= 191 unchanged (Orland et al. 2026). [Report](research/S027_OPERATION_PROJECTION_LIFT.md):
+- Projection Theorem: Q9 snakes are equivalent to simple Q8 paths with a doubled set that every chord crosses an odd number of times.
+- Exact symmetric-class values for low dimensions: snake ansaetze lose by Q7; coil doubling is lossless for Q4-Q7.
+- Exact local-optimality certificates for the record 191, the 192-coil and all 100 Beam-Anchor 190s.
+
+Code and logs are in [research/verification/s027](research/verification/s027/). The upper-bound result above is unchanged.
+
+## S028 — strategy review (18 December 2026, branch `claude/elegant-newton-u4d93r`)
+Owner decision: pursue the exact value of s(9) by mathematics, not large computer searches. The method is a calibration ladder: human proofs by contradiction in Q5, Q6 and Q7, where the answer is known, then a test of whether the argument scales to a 192-edge Q9 snake. Work toward s(9) <= 191 is authorized as a separate track. No new bound. [Report](research/S028_OPERATION_STRATEGY_REVIEW.md) proves three barriers any such argument must pass:
+- **B1 capacity:** per-subcube maxima can never exclude the next length.
+- **B2 cycle unions:** Q_n contains induced 2-regular sets of 2^(n-1) vertices, so local arguments must use acyclicity or connectivity.
+- **B3 coils:** s(9) = 191 would force c(9) = 192 and a snake-coil gap of 0, as in Q4 and Q5.
+
+`main` and the upper-bound result are unchanged.
+
+## S029 — calibration ladder (18 December 2026, branch `claude/gifted-galileo-2s2mk6`)
+No new bound: 191 <= s(9) <= 240 (repository). The listings were refreshed on 18 December 2026: Leaps in Bounds shows 191–247, and minortriad shows snake 191 and coil 192. [Report](research/S029_OPERATION_CALIBRATION_LADDER.md):
+- **Q5:** s(5) <= 13 and c(5) <= 14, proved by hand (Huang's bound in Q4, a counting identity and a 10-row table).
+- **Q6:** s(6) <= 26 and c(6) <= 26, proved with computer-assisted lemmas at the Q5 level only. These are the exact Q5 linear-forest maxima, the extremal classes, and a 463-configuration certificate built from named deduction rules. There is no Q6 search. The case c = 2 also has a human certificate.
+- **Scaling (barrier B5):** the method works only when the cube is at capacity. A 192-edge snake in Q9 leaves 63 opposite-parity slots against a demand of 6 per crossing, so the argument gives necessary conditions only. The Q7 rung was not achieved; its blockers are recorded.
+
+S030 followed (below).
+
+## S030 — forest recursion (18–19 December 2026, branch `claude/hopeful-bohr-v0xr3q`)
+No new bound: 191 <= s(9) <= 240 (repository). [Report](research/S030_OPERATION_FOREST_RECURSION.md):
+- **Linear-forest theory:** the projection lemma for induced linear forests, a defect identity (the saturation rule), and a recursion R_n(k) that bounds Λ_n(k). Capacity counting alone gives s(9) <= 250.
+- **Unconditional barrier:** linear forests with many components fill Huang's bound exactly; a partition of Q4 into two 2-component linear forests lifts to 2^(n−1) vertices in every Q_n. Hence no counting refinement of the projection method can prove s(7) <= 54, s(8) <= 110 or s(9) <= 222. A proof of s(9) <= 191 must use structure beyond linear-forest capacity.
+- **Q5 and Q6:** Λ5(1..3) <= 14, 14, 15 proved by hand, and s(6) <= 26, c(6) <= 26 via a classification-free Q5-level certificate (5,385 leaves) whose inputs are all human. The Q6 rung is not yet fully human; the Q7 rung was not achieved and its blocker is recorded.
+- **Q9 at 192 edges:** necessary conditions only, plus a new Huang-slack augmentation lemma that does not close.
+
+Code and logs are in [research/verification/s030](research/verification/s030/). The next session is [S031](NEXT.md).

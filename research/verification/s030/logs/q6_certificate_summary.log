@@ -1,0 +1,8 @@
+q6_c2_tree.txt:snake c=2: 36 configurations (orbits of (y, picks) under Aut(Q5) stabilising {x,y}); leaves 413; max branch depth 14; survivors 0
+q6_c2_tree.txt:coil c=2: 25 configurations (orbits of (y, picks) under Aut(Q5) stabilising {x,y}); leaves 149; max branch depth 10; survivors 0
+q6_c34_tree.txt:snake c=3 (3-cube, k=(2,2), 14+14): 2 configurations; leaves 832; max branch depth 14; survivors 0
+q6_c34_tree.txt:snake c=4 (4,0) (k=(3,2), 14+14): 3 configurations; leaves 530; max branch depth 14; survivors 0
+q6_c34_tree.txt:coil  c=4 (4,0) (k=(2,2), 14+14): 3 configurations; leaves 152; max branch depth 11; survivors 0
+q6_c34_tree.txt:snake c=4 (3,1) (k=(3,2), 15+13): 174 configurations; leaves 724; max branch depth 10; survivors 0
+q6_c34_tree.txt:snake c=4 (2,2) (k=(3,2), 14+14): 1326 configurations; leaves 1723; max branch depth 10; survivors 0
+q6_c34_tree.txt:coil  c=4 (2,2) (k=(2,2), 14+14): 694 configurations; leaves 862; max branch depth 8; survivors 0

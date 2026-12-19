@@ -1,0 +1,3 @@
+Q5 V=14 k=1: sets=15360 |G|=3840 fixed-point total=15360 orbits=4 remainder=0 list_closed_under_first_40_maps=1
+Q5 V=14 k=2: sets=63360 |G|=3840 fixed-point total=92160 orbits=24 remainder=0 list_closed_under_first_40_maps=1
+Q5 V=15 k=3: sets=1920 |G|=3840 fixed-point total=3840 orbits=1 remainder=0 list_closed_under_first_40_maps=1

@@ -1,0 +1,17 @@
+Q3 induced linear forests by (V,k) [direct DFS]
+V=0 k=0 count=1
+V=1 k=1 count=8
+V=2 k=1 count=12
+V=2 k=2 count=16
+V=3 k=1 count=24
+V=3 k=2 count=24
+V=3 k=3 count=8
+V=4 k=1 count=24
+V=4 k=2 count=30
+V=4 k=4 count=2
+V=5 k=1 count=24
+total=173
+Lambda_3(1)=5 vertices
+Lambda_3(2)=4 vertices
+Lambda_3(3)=3 vertices
+Lambda_3(4)=4 vertices

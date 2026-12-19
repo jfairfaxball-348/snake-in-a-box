@@ -1,0 +1,2 @@
+Q5 14-vertex snakes (15360): distribution of max |A| (<=3) with lambda_max(A_5[S u A]) < sqrt5: [(2, 15360)]
+  (Huang: |S| + |A| <= 16, so |A| <= 2 for every 14-vertex set; |A| = 2 means the augmented bound is tight)

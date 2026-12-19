@@ -1,0 +1,134 @@
+Q5 induced linear forests by (V,k) [layer pairs of the 14911 LFs of Q4]
+V=0 k=0 count=1
+V=1 k=1 count=32
+V=2 k=1 count=80
+V=2 k=2 count=416
+V=3 k=1 count=320
+V=3 k=2 count=1760
+V=3 k=3 count=2880
+V=4 k=1 count=960
+V=4 k=2 count=7800
+V=4 k=3 count=15040
+V=4 k=4 count=11760
+V=5 k=1 count=2880
+V=5 k=2 count=26240
+V=5 k=3 count=67360
+V=5 k=4 count=65280
+V=5 k=5 count=29856
+V=6 k=1 count=7680
+V=6 k=2 count=79360
+V=6 k=3 count=221840
+V=6 k=4 count=275680
+V=6 k=5 count=159040
+V=6 k=6 count=48960
+V=7 k=1 count=21120
+V=7 k=2 count=199680
+V=7 k=3 count=612960
+V=7 k=4 count=814560
+V=7 k=5 count=599040
+V=7 k=6 count=228640
+V=7 k=7 count=54304
+V=8 k=1 count=44160
+V=8 k=2 count=459840
+V=8 k=3 count=1306560
+V=8 k=4 count=1936180
+V=8 k=5 count=1462400
+V=8 k=6 count=743520
+V=8 k=7 count=198400
+V=8 k=8 count=44240
+V=9 k=1 count=105600
+V=9 k=2 count=762240
+V=9 k=3 count=2406080
+V=9 k=4 count=3262880
+V=9 k=5 count=2809280
+V=9 k=6 count=1398720
+V=9 k=7 count=551680
+V=9 k=8 count=105440
+V=9 k=9 count=29920
+V=10 k=1 count=124800
+V=10 k=2 count=1157760
+V=10 k=3 count=3105600
+V=10 k=4 count=4397440
+V=10 k=5 count=3515712
+V=10 k=6 count=2073280
+V=10 k=7 count=745280
+V=10 k=8 count=252800
+V=10 k=9 count=36640
+V=10 k=10 count=17952
+V=11 k=1 count=138240
+V=11 k=2 count=1178880
+V=11 k=3 count=3093120
+V=11 k=4 count=3871040
+V=11 k=5 count=3321920
+V=11 k=6 count=1828704
+V=11 k=7 count=821280
+V=11 k=8 count=216640
+V=11 k=9 count=78400
+V=11 k=10 count=9760
+V=11 k=11 count=9088
+V=12 k=1 count=113280
+V=12 k=2 count=893760
+V=12 k=3 count=1840320
+V=12 k=4 count=2405840
+V=12 k=5 count=1882880
+V=12 k=6 count=1199800
+V=12 k=7 count=461152
+V=12 k=8 count=172480
+V=12 k=9 count=32000
+V=12 k=10 count=20000
+V=12 k=11 count=1760
+V=12 k=12 count=3672
+V=13 k=1 count=84480
+V=13 k=2 count=322560
+V=13 k=3 count=708480
+V=13 k=4 count=769920
+V=13 k=5 count=766400
+V=13 k=6 count=415680
+V=13 k=7 count=193440
+V=13 k=8 count=49120
+V=13 k=9 count=19360
+V=13 k=10 count=2880
+V=13 k=11 count=3520
+V=13 k=12 count=160
+V=13 k=13 count=1120
+V=14 k=1 count=15360
+V=14 k=2 count=63360
+V=14 k=3 count=92160
+V=14 k=4 count=167040
+V=14 k=5 count=159360
+V=14 k=6 count=91200
+V=14 k=7 count=33360
+V=14 k=8 count=11680
+V=14 k=9 count=1920
+V=14 k=10 count=1440
+V=14 k=12 count=320
+V=14 k=14 count=240
+V=15 k=3 count=1920
+V=15 k=4 count=23040
+V=15 k=5 count=17280
+V=15 k=6 count=5760
+V=15 k=7 count=3680
+V=15 k=8 count=800
+V=15 k=9 count=320
+V=15 k=15 count=32
+V=16 k=4 count=1200
+V=16 k=6 count=480
+V=16 k=8 count=90
+V=16 k=16 count=2
+total=64233113
+Lambda_5(1)=14 vertices
+Lambda_5(2)=14 vertices
+Lambda_5(3)=15 vertices
+Lambda_5(4)=16 vertices
+Lambda_5(5)=15 vertices
+Lambda_5(6)=16 vertices
+Lambda_5(7)=15 vertices
+Lambda_5(8)=16 vertices
+Lambda_5(9)=15 vertices
+Lambda_5(10)=14 vertices
+Lambda_5(11)=13 vertices
+Lambda_5(12)=14 vertices
+Lambda_5(13)=13 vertices
+Lambda_5(14)=14 vertices
+Lambda_5(15)=15 vertices
+Lambda_5(16)=16 vertices

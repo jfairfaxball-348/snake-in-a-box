@@ -1,0 +1,23 @@
+Recursion barrier: R_n(1) computed from the smallest admissible inputs L_{n-1}(k) (any valid upper bounds give >= this)
+  n=6: R_n(1) >= 29 vertices, i.e. the recursion cannot prove s(6) < 28 edges; true s(6)+1 = 27
+  n=7: R_n(1) >= 48 vertices, i.e. the recursion cannot prove s(7) < 47 edges; true s(7)+1 = 51
+  n=8: R_n(1) >= 91 vertices, i.e. the recursion cannot prove s(8) < 90 edges; true s(8)+1 = 99
+  n=9: R_n(1) >= 179 vertices, i.e. the recursion cannot prove s(9) < 178 edges; true s(9)+1 = 192..241
+
+Per-crossing-count tests at the target lengths (literature inputs: U5 exact; U6(1)=27, U6(k)<=min(32,26+k); U7(1)=51, U7(k)<=min(64,52+k); U8(1)=99, U8(k)<=128)
+  Q6, 28-vertex snake: min c_b <= 4; c passing all counting tests: [2, 3, 4]; failing: [0, 1]
+        slack sigma = 4, |O| = sigma + c, opposite-type supply ~ 2 per type vs demand 3 per crossing
+  Q7, 52-vertex snake: min c_b <= 7; c passing all counting tests: [1, 2, 3, 4, 5, 6, 7]; failing: [0]
+        slack sigma = 12, |O| = sigma + c, opposite-type supply ~ 6 per type vs demand 4 per crossing
+  Q8, 100-vertex snake: min c_b <= 12; c passing all counting tests: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]; failing: [0]
+        slack sigma = 28, |O| = sigma + c, opposite-type supply ~ 14 per type vs demand 5 per crossing
+  Q9, 193-vertex snake: min c_b <= 21; c passing all counting tests: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21]; failing: [0]
+        slack sigma = 63, |O| = sigma + c, opposite-type supply ~ 32 per type vs demand 6 per crossing
+
+Conditional barrier (Theorem 2.8(b)): floor inputs U_{n-1}(k) = Lambda_{n-1}(1) for k <= K (and the trivial value k beyond).
+If Lambda_{n-1}(k) >= Lambda_{n-1}(1) for all k <= K, monotonicity of R means no valid input proves R_n(1) below the value printed.
+  n=6: floor Lambda_5(k) >= 14 for k <= 3 gives R_6(1) = 28 = 2*Lambda_5(1) (the B1 value)
+  n=7: floor Lambda_6(k) >= 27 for k <= 5 gives R_7(1) = 54 = 2*Lambda_6(1) (the B1 value)
+  n=8: floor Lambda_7(k) >= 51 for k <= 7 gives R_8(1) = 102 = 2*Lambda_7(1) (the B1 value)
+  n=9: floor Lambda_8(k) >= 99 for k <= 12 gives R_9(1) = 198 = 2*Lambda_8(1) (the B1 value)
+  Q5 check: exact Lambda_5(k) >= 14 holds for k <= 10 (S029 table), so the n=6 instance is unconditional.

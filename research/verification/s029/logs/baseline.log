@@ -1,0 +1,20 @@
+n | target L | V=L+1 | sigma=2^(n-1)-V | n-3 | Huang-LF bound s<=2^(n-1)-1 | c=1 capacity margin 2(s(n-1)+1)-V | c=1 parity: |O^t| (types) vs need n-3
+5 | 14 | 15 | 1 | 2 | 15 | 1 | 1/1 vs 2
+6 | 27 | 28 | 4 | 3 | 31 | 0 | 2/3 vs 3
+7 | 51 | 52 | 12 | 4 | 63 | 2 | 6/7 vs 4
+8 | 99 | 100 | 28 | 5 | 127 | 2 | 14/15 vs 5
+9 | 192 | 193 | 63 | 6 | 255 | 5 | 32/32 vs 6
+
+snake-coil vertex gap (s+1)-c and part explained by bipartite parity (coil lengths even):
+n=3: s+1=5 c=6 gap=-1 parity rounding=1 genuine=-2
+n=4: s+1=8 c=8 gap=+0 parity rounding=0 genuine=+0
+n=5: s+1=14 c=14 gap=+0 parity rounding=0 genuine=+0
+n=6: s+1=27 c=26 gap=+1 parity rounding=1 genuine=+0
+n=7: s+1=51 c=48 gap=+3 parity rounding=1 genuine=+2
+n=8: s+1=99 c=96 gap=+3 parity rounding=1 genuine=+2
+
+S004 section 5 inequality (odd n>=7): (4n-11-K/4)s+(n-8)a1/2+sum(r-3)(10-r)a_r/4 <= [2(n-3)-K/8]N+M-5
+n=7 K=-2: coefficient of s=35/2, of a1=-1/2; M=15 (opposite endpoint parity): RHS=1066; s <= 2132/35 = 60.91 only if the a1 term is >= 0
+n=7 K=-2: coefficient of s=35/2, of a1=-1/2; M=12 (same parity or D>=5): RHS=1063; s <= 2126/35 = 60.74 only if the a1 term is >= 0
+n=9 K=12: coefficient of s=22, of a1=1/2; M=19 (opposite endpoint parity): RHS=5390; s <= 245 = 245.00 only if the a1 term is >= 0
+n=9 K=12: coefficient of s=22, of a1=1/2; M=16 (same parity or D>=5): RHS=5387; s <= 5387/22 = 244.86 only if the a1 term is >= 0
