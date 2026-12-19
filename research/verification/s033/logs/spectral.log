@@ -1,0 +1,18 @@
+(a) A_1^2 = 1 I: True
+(a) A_2^2 = 2 I: True
+(a) A_3^2 = 3 I: True
+(a) A_4^2 = 4 I: True
+(a) A_5^2 = 5 I: True
+(a) A_6^2 = 6 I: True
+(a) A_7^2 = 7 I: True
+(a) A_8^2 = 8 I: True
+(b)-(d) on all 65536 subsets of Q4: 33867 with ||A_S||^2 < 4 tested (spectrum, CDI orders 1-2, exact-half degree bound); 0 failures; CDI-1 tight in 18395
+(b)-(c) on the 15360 Q5 snakes (c = 4; sum_S(4 - deg) = 2s+2 = 30): 0 failures; min slack CDI-1 = 4, CDI-2 = 32; exact rank(A_T^2 - 5I) = 14 checked on 240 snakes
+(d) exact-half sets half5_deg2.txt (1476 sets, 1476 with ||A_S||^2 < 5): 0 failures; max exterior degree 3 (claim <= 4); norms^2 of the others: []
+(d) exact-half sets half6_2reg.txt (195 sets, 195 with ||A_S||^2 < 6): 0 failures; max exterior degree 2 (claim <= 4); norms^2 of the others: []
+(e) Q5 snakes in Q5 (15360 snakes): per-component spectra in [-2,2] u {+-sqrt(n)}, deficit = sum of multiplicities, gap corollary: 0 failures; components by multiplicity of sqrt(n): {2: 15360}
+(e) Q5 snakes in Q7 (240 snakes): per-component spectra in [-2,2] u {+-sqrt(n)}, deficit = sum of multiplicities, gap corollary: 0 failures; components by multiplicity of sqrt(n): {50: 240}
+(e) Q5 snakes in Q8 (240 snakes): per-component spectra in [-2,2] u {+-sqrt(n)}, deficit = sum of multiplicities, gap corollary: 0 failures; components by multiplicity of sqrt(n): {114: 240}
+(f) 2-regular exact halves of Q5: 0 failures of the 4-cycle rigidity corollary; (S components, T components, T 2-regular, ||A_S||^2): count = {((4, 4, 4, 4), (4, 4, 4, 4), True, np.float64(2.0)): 10, ((8, 8), (8, 8), True, np.float64(4.0)): 60}
+(f) 2-regular exact halves of Q6: 0 failures of the 4-cycle rigidity corollary; (S components, T components, T 2-regular, ||A_S||^2): count = {((4, 4, 4, 4, 4, 4, 4, 4), (4, 4, 4, 4, 4, 4, 4, 4), True, np.float64(2.0)): 15, ((8, 8, 8, 8), (8, 8, 8, 8), True, np.float64(4.0)): 180}
+ALL CHECKS PASS

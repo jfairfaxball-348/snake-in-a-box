@@ -1,0 +1,17 @@
+Lemma W: c = 2 geometries
+  d=5: W = weight 2 u weight 3, cubic, = edge/triangle incidence graph of K5: verified
+  d=5: unordered partitions of W into two induced 10-vertex LFs, by sorted (k,k'): {(2, 2): 210, (3, 3): 4110, (4, 4): 8110, (5, 5): 5496, (6, 6): 1515, (7, 7): 140, (8, 8): 30, (10, 10): 1}
+  d=5: partitions with k_F + k_G <= 3: 0  -> Lemma W HOLDS
+  d=3: W = C10 u C01 u C11 (6-cycles) + hubs h, z; C11 degree 5, others 3; hub attachments: verified
+  d=3: unordered partitions of W into two induced 10-vertex LFs, by sorted (k,k'): {(1, 3): 36, (2, 2): 12, (2, 4): 84, (3, 3): 228, (3, 5): 168, (4, 4): 229, (4, 6): 150, (5, 5): 228, (6, 6): 48, (7, 7): 14, (8, 8): 12, (10, 10): 1}
+  d=3: partitions with k_F + k_G <= 3: 0  -> Lemma W HOLDS
+W-tests for the other Q6 families (negative results)
+  c=3 snake (3-cube): |W|=19; (O^even choice, ordered split) with k_F<=2, k_G<=2: {(2, 2): 4632}
+  c=4 (4,0) snake: |W|=16; (O^even choice, ordered split) with k_F<=3, k_G<=2: {(2, 2): 5622, (3, 2): 9168}
+  c=4 (4,0) coil: |W|=16; (O^even choice, ordered split) with k_F<=2, k_G<=2: {(2, 2): 5622}
+  c=4 (2,2): 4 crossing placements up to Aut(Q5)
+    X=['00000', '11000', '10110', '01110'] |W|=12 e(W)=16: splits 6/6 with k_F<=3,k_G<=2: 250; with both <=2: 186; min k_F+k_G=2
+    X=['00000', '11000', '10110', '10101'] |W|=12 e(W)=17: splits 6/6 with k_F<=3,k_G<=2: 92; with both <=2: 60; min k_F+k_G=2
+    X=['00000', '11000', '10110', '00111'] |W|=12 e(W)=14: splits 6/6 with k_F<=3,k_G<=2: 194; with both <=2: 122; min k_F+k_G=2
+    X=['00000', '11000', '00111', '11111'] |W|=12 e(W)=12: splits 6/6 with k_F<=3,k_G<=2: 180; with both <=2: 180; min k_F+k_G=4
+done

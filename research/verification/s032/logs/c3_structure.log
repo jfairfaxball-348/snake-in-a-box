@@ -1,0 +1,3 @@
+F-sides over the 6 mixed patterns, by (family, component sizes): {('I', (3, 11)): 24, ('II', (7, 7)): 96}
+pairs (F family, G family, inner pairs, glue): {('II', 'II', 'same inner pair', 'cycle+path'): 24}
+ALL CHECKS PASS

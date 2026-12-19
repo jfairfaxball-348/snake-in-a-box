@@ -1,0 +1,44 @@
+(a) orbits of extremal Q5 objects
+  (V,k)=(14,1): 15360 sets, 4 orbits, orbit sizes [(3840, 4)]
+    rep 56288316: component sizes [14], letter counts [1, 2, 3, 3, 4], exterior S-degree profile (deg 0..5) [0, 1, 9, 7, 1, 0]
+    rep 56288568: component sizes [14], letter counts [1, 2, 3, 3, 4], exterior S-degree profile (deg 0..5) [0, 1, 9, 7, 1, 0]
+    rep 58513704: component sizes [14], letter counts [1, 2, 3, 3, 4], exterior S-degree profile (deg 0..5) [0, 2, 6, 10, 0, 0]
+    rep 64546090: component sizes [14], letter counts [1, 2, 3, 3, 4], exterior S-degree profile (deg 0..5) [0, 0, 12, 4, 2, 0]
+  (V,k)=(14,2): 63360 sets, 24 orbits, orbit sizes [(960, 2), (1920, 12), (3840, 10)]
+  (V,k)=(15,3): 1920 sets, 1 orbits, orbit sizes [(1920, 1)]
+    rep 56523937: component sizes [1, 7, 7], letter counts [0, 2, 2, 4, 4], exterior S-degree profile (deg 0..5) [1, 0, 2, 10, 3, 1]
+(b) letter-once lemma on all 15,360 14-vertex snakes
+  sorted letter counts: {(1, 2, 3, 3, 4): 15360}
+  position of the single-use edge (0-based edge index, 6 = middle edge 7|8): {6: 15360}
+(c) single-use-letter classification: ordered (F,G) solutions in Q4
+  w=y: 0 ordered (F,G) solutions
+  w=e5: 8 ordered (F,G) solutions
+     F: x a e1 p1 y p2 e4    G: x b e3 p3 e6 p4 e2
+     F: x a e2 p1 y p2 e3    G: x b e4 p4 e6 p3 e1
+     F: x b e4 p2 y p1 e1    G: x a e2 p4 e6 p3 e3
+     F: x b e3 p2 y p1 e2    G: x a e1 p3 e6 p4 e4
+     F: x a e1 p3 e6 p4 e4    G: x b e3 p2 y p1 e2
+     F: x a e2 p4 e6 p3 e3    G: x b e4 p2 y p1 e1
+     F: x b e4 p4 e6 p3 e1    G: x a e2 p1 y p2 e3
+     F: x b e3 p3 e6 p4 e2    G: x a e1 p1 y p2 e4
+  w=e6: 8 ordered (F,G) solutions
+     F: x a e5 p3 e3 p2 y    G: x b e4 p4 e2 p1 e1
+     F: x a e5 p4 e4 p2 y    G: x b e3 p3 e1 p1 e2
+     F: x b e5 p3 e1 p1 y    G: x a e2 p4 e4 p2 e3
+     F: x b e5 p4 e2 p1 y    G: x a e1 p3 e3 p2 e4
+     F: x a e1 p3 e3 p2 e4    G: x b e5 p4 e2 p1 y
+     F: x a e2 p4 e4 p2 e3    G: x b e5 p3 e1 p1 y
+     F: x b e3 p3 e1 p1 e2    G: x a e5 p4 e4 p2 y
+     F: x b e4 p4 e2 p1 e1    G: x a e5 p3 e3 p2 y
+  w=e1: 4 ordered (F,G) solutions
+     F: x a e5 p4 e4 p2 y    G: x b e3 p3 e6 p1 e2
+     F: x b e5 p3 e6 p1 y    G: x a e2 p4 e4 p2 e3
+     F: x a e2 p4 e4 p2 e3    G: x b e5 p3 e6 p1 y
+     F: x b e3 p3 e6 p1 e2    G: x a e5 p4 e4 p2 y
+(d) snakes with a letter used exactly twice (the c = 2 letter)
+  (snake, letter used twice) pairs: 15360; crossing types {'opposite': 7680, 'same': 7680}; classes up to Aut(Q4) x reversal: 4
+    segment sizes (2,8,4)
+    segment sizes (3,7,4)
+    segment sizes (2,8,4)
+    segment sizes (3,7,4)
+done

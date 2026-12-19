@@ -1,0 +1,6 @@
+Q3: all 172 induced LFs, 282 (LF, direction) pairs with c >= 1: identity holds
+Q4: all 14910 induced LFs, 38216 (LF, direction) pairs with c >= 1: identity holds
+Q5 lf5_V13_k1.txt: 84480 LFs, 422400 (LF, direction) pairs: identity holds
+Q5 lf5_V14_k1.txt: 15360 LFs, 76800 (LF, direction) pairs: identity holds
+Q5 lf5_V14_k2.txt: 63360 LFs, 289920 (LF, direction) pairs: identity holds
+Q5 lf5_V15_k3.txt: 1920 LFs, 7680 (LF, direction) pairs: identity holds

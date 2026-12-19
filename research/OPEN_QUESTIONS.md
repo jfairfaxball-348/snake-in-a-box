@@ -109,3 +109,32 @@ Recovered S023 exact CI: arithmetic succeeded; geometry 49646707957 and full cer
 3. Exact Λ6(k), Λ7(k), Λ8(k) for small k (lower bounds from L2.9 products; snakepit gives Λ6(k)<=26+k, so Λ6(2)=28 and, with Orland's Q7 value, Λ7(4)=56). Is the Q8 snakepit maximum 104 edges?
 4. Huang-slack route (C6.4): does every 193-vertex snake of Q9 admit 64 exterior vertices whose addition keeps max degree <=3 with no cubic component? Couple with S009 exterior profiles.
 5. Endpoint gain: the local saturation calculus differs between snakes and coils by exactly two units of deficit; what global mechanism produces the genuine +2 at Q7/Q8?
+## S031 open questions (rigid halves)
+1. Hand proof of the letter-once lemma (L1.2): exclude 14-vertex Q5 snakes whose letter counts are all >= 2 via the c = 2 Q4 residual (|O| = 4). This completes a fully human 4-orbit classification.
+2. Structural reason why the 24 c=3 residual labellings (P2.6) glue to a cycle plus a path; the naive "equal pick direction pair" rule is false (96/120 F-sides).
+3. Human closure of the Q6 c=4 families ((4,0), (3,1), (2,2); snake and coil). Lemma W alone fails (W-splits exist); combine W with pick own-half degrees, W–pick edges and the glue.
+4. Q7 c=1 (d_6 >= 3): a rigidity layer for pairs of near-extremal Q6 snakes that removes the 9 free O-slots, or an owner-approved Q6 computation (size estimate in S031 §3.3: >= 10^6 leaves).
+5. Q7 c >= 4: does W-type rigidity (free O count 0) actually occur, as P3.2 permits?
+6. Exterior packing lemma for T4.6: does every 193-vertex Q9 snake have 64 exterior vertices whose addition keeps ρ(D + A_Γ) < 9 (e.g. low S-degree, closed pairs, spread out)? Couple S009 exterior profiles to the Huang-square criterion. Is T4.2 known (folklore)?
+## S032 open questions (pick and glue)
+1. Partner rule (Q6 c=3): prove by hand that a family-I F-side has no compatible G-side and that II/II pairs share the inner pair (S032 P2.1). With S031 P2.5 this makes c=3 human.
+2. Q6 c=4 by hand: use that at least three letters have c=4 (S032 O2.2) and relate the crossing patterns of different coordinates of the same snake; or close (4,0), (3,1), (2,2) with W + picks + glue.
+3. Q7 c=4 W-rigid case: a Lemma-W analogue for the six 36-vertex W-graphs of S032 P3.1 (with pick constraints and component counts), by structure; and the end-crossing variants (overlap 1–2).
+4. Near-clean ladder lemma (Q9): does every 193-vertex snake have ladder rungs (translates of S-segments by unused letters) of total size >= 64 with a ρ(D + A_Γ) < 9 certificate when rungs have S-degree 2–4? Weighted rows for a rung with extra S-neighbours; a limitation if the extra neighbours are forced.
+5. S009 per-profile filters (antisymmetric edge term over K, port consistency) on low-load populations: do they exclude the moment-consistent population of S032 P4.9, or force vertices of S-degree <= 2?
+6. Huang saturation calibration: on the published 191-edge Q9 snakes, how large is the maximum certified augmentation (must be <= 64)? Needs owner approval to download the witnesses.
+7. Read arXiv 2610.36461 (LP upper bounds for coil-in-the-box) and the S009-era prior art for overlap with the Huang-square calculus.
+## General theory (owner redirection at the S032 close)
+1. (U) Is there ε > 0 with s(n) <= (1/2 − ε)·2^n for all large n? No upper bound with leading constant below 1/2 is known to us (Huang 2^(n−1) − 1; Zémor 1997; Byrnes–Harley–Spinu 2026 for coils, all 2^(n−1)(1 − o(1))).
+2. (L) Best construction constant: currently 17/48 (Taylor 2026, n >= 21); earlier 77/256 (Abbott–Katchalski). Does lim s(n)/2^n exist?
+3. Barrier: can any LP over exterior-degree classes and square occupancies (Zémor, Byrnes–Harley–Spinu, S009 type) give a constant below 1/2? Construct moment-feasible profiles at density 1/2 − o(1) for all n, or a uniform dual certificate.
+4. Connectivity–size trade-off: Λ_n(2^(n−3)) = 2^(n−1) (S030) and Λ_n(1) = s(n) + 1; is Λ_n(k) <= (1/2 − ε)2^n for k <= δ·2^n?
+5. Dense Huang-square certificates: every snake of Q_n with (1/2 − ε)2^n vertices admits an exterior set of size ε·2^n keeping ρ(D + A_Γ) < n? (Isolated additions appear to give only deficits of order 2^n/n².)
+## S033 open questions (every dimension)
+1. Rigidity conjecture (S033 Cj2.6): prove that an exact-half 2-regular induced subgraph of Q_n is all 4-cycles or all 8-cycles. The 4-cycle case of the complement statement is proved (C3.4); for 8-cycles ‖A_S‖² = 4 and Corollary 3.2 gives only Δ(T) ≤ 4. Use A_T = −B^(−1)A_S B, the trace identities and B's structure.
+2. Stability: is there L and ε > 0 with b(L) ≤ 1/2 − ε (2-regular, or Δ ≤ 2, induced subgraphs with all components ≥ L)? This gives (U) for coils. First case L = 9 or 10. Equivalently, decide whether p(9) < 1.
+3. Exterior spectral structure: for a snake with D = εN, how many exterior components are of type (b) in C3.3, and how large is their √n-multiplicity? Can S009/BHS-type local lemmas be turned into lower bounds on Σ_C mult(√n) of order 2^n?
+4. Lift Zémor's √n mechanism into the spectral language (w(x), higher-order CDI) and try to push it to a constant; or prove a barrier showing that constant-scale local lemmas give at most N/√n.
+5. Constructions: a rule-defined family with merge loss l < 7/3 per 8-cycle of H_n (beating 17/48); or a layering scheme with a better base dimension; or a proof that Taylor-type schemes are limited.
+6. Existence of lim s(n)/2^n (and of lim c(n)/2^n).
+7. Prior art: read Zémor 1997, Snevily 1994, Solov'eva, Lukito, Abbott–Katchalski, Wojciechowski's survey and McKee–Smyth; transcribe BHS C6/C7; determine which object Snevily's conjecture 3·2^(n−3) + 2 concerns (s(6), s(7), s(8) attain it exactly).

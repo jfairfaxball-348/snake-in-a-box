@@ -1,0 +1,9 @@
+(G1)-(G8) and (L) on all 256 subsets of Q3: 0 failures
+(G1)-(G8) and (L) on all 65536 subsets of Q4: 0 failures
+closed forms E = s-p-i, W = s-2p-i, sum M = (n^2-9n+12)(2^(n-1)-s)+4p+6i-4F4 on all 15627 Delta<=2 subsets of Q4: 0 failures
+all identities + snake closed forms on the 15360 14-vertex snakes of Q5: 0 failures
+eight-cycle half of Q4: |H|=8 E=8 (2-regular: True) F0=0 sum M=0; exterior sigma values [2], t values [0], q values [1]; identities True
+eight-cycle half of Q5: |H|=16 E=16 (2-regular: True) F0=0 sum M=0; exterior sigma values [3], t values [0], q values [1]; identities True
+eight-cycle half of Q6: |H|=32 E=32 (2-regular: True) F0=0 sum M=0; exterior sigma values [4], t values [0], q values [1]; identities True
+eight-cycle half of Q7: |H|=64 E=64 (2-regular: True) F0=0 sum M=0; exterior sigma values [5], t values [0], q values [1]; identities True
+ALL CHECKS PASS

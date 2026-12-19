@@ -1,0 +1,47 @@
+(a) Taylor layering scheme on Q_m:
+   m= 2: parity/root/tip-formula checks True; tip pairs 1, conflict edges 0, clique number 1, 4-colourable True, 5-colouring verified True
+   m= 3: parity/root/tip-formula checks True; tip pairs 3, conflict edges 3, clique number 3, 4-colourable True, 5-colouring verified True
+   m= 4: parity/root/tip-formula checks True; tip pairs 7, conflict edges 13, clique number 3, 4-colourable True, 5-colouring verified True
+   m= 5: parity/root/tip-formula checks True; tip pairs 15, conflict edges 39, clique number 3, 4-colourable True, 5-colouring verified True
+   m= 6: parity/root/tip-formula checks True; tip pairs 31, conflict edges 101, clique number 3, 4-colourable True, 5-colouring verified True
+   m= 7: parity/root/tip-formula checks True; tip pairs 63, conflict edges 243, clique number 3, 4-colourable True, 5-colouring verified True
+   m= 8: parity/root/tip-formula checks True; tip pairs 127, conflict edges 561, clique number 3, 4-colourable False, 5-colouring verified True
+   m= 9: parity/root/tip-formula checks True; tip pairs 255, conflict edges 1263, clique number 3, 4-colourable not tested, 5-colouring verified True
+   m=10: parity/root/tip-formula checks True; tip pairs 511, conflict edges 2797, clique number 3, 4-colourable not tested, 5-colouring verified True
+   m=11: parity/root/tip-formula checks True; tip pairs 1023, conflict edges 6123, clique number 3, 4-colourable not tested, 5-colouring verified not tested
+   m=12: parity/root/tip-formula checks True; tip pairs 2047, conflict edges 13289, clique number 3, 4-colourable not tested, 5-colouring verified not tested
+   m=13: parity/root/tip-formula checks True; tip pairs 4095, conflict edges 28647, clique number None, 4-colourable not tested, 5-colouring verified not tested
+   m=14: parity/root/tip-formula checks True; tip pairs 8191, conflict edges 61413, clique number None, 4-colourable not tested, 5-colouring verified not tested
+(b) merge-loss calibration: density = 1/2 - l/16, l = loss per 8-cycle of the exact-half 8-cycle family
+   Snevily conjecture 3/8     density 3/8 = 0.375000  ->  l = 2 = 2.000000
+   Taylor 928503/2621440      density 928503/2621440 = 0.354196  ->  l = 382217/163840 = 2.332867
+   Taylor rounded 17/48       density 17/48 = 0.354167  ->  l = 7/3 = 2.333333
+   Abbott-Katchalski 77/256   density 77/256 = 0.300781  ->  l = 51/16 = 3.187500
+   exact/record values (vertices v; l = 16(2^(n-1) - v)/2^n... per 8-cycle: l = (2^(n-1) - v)/2^(n-4)):
+     coil  n= 5       14 vertices  density 0.43750  l = 1 (1.0000)
+     coil  n= 6       26 vertices  density 0.40625  l = 3/2 (1.5000)
+     coil  n= 7       48 vertices  density 0.37500  l = 2 (2.0000)
+     coil  n= 8       96 vertices  density 0.37500  l = 2 (2.0000)
+     coil  n= 9      192 vertices  density 0.37500  l = 2 (2.0000)
+     snake n= 5       14 vertices  density 0.43750  l = 1 (1.0000)
+     snake n= 6       27 vertices  density 0.42188  l = 5/4 (1.2500)
+     snake n= 7       51 vertices  density 0.39844  l = 13/8 (1.6250)
+     snake n= 8       99 vertices  density 0.38672  l = 29/16 (1.8125)
+     snake n= 9      192 vertices  density 0.37500  l = 2 (2.0000)
+     coil  n=20   371586 vertices  density 0.35437  l = 76351/32768 (2.3300)
+     snake n=20   371712 vertices  density 0.35449  l = 149/64 (2.3281)
+(c) upper-bound factors relative to N = 2^(n-1) (bound = factor * N, vertices, as stated for snakes/coils):
+    n       N   Lukito 1-1/(4n-9)  Zemor(rational)  BHS L_n   best possible from isolated augmentation, 1-2/(n+1)
+    9     256             0.96296            1.14397          0.96337   0.80000
+   10     512             0.96774            1.12750          0.96630   0.81818
+   11    1024             0.97143            1.11438          0.96882   0.83333
+   12    2048             0.97436            1.10369          0.97102   0.84615
+   13    4096             0.97674            1.09481          0.97217   0.85714
+   14    8192             0.97872            1.08731          0.97396   0.86667
+   15   16384             0.98039            1.08091          0.97554   0.87500
+   16   32768             0.98182            1.07536          0.97693   0.88235
+   17   65536             0.98305            1.07052          0.97774   0.88889
+   18  131072             0.98413            1.06626          0.97891   0.89474
+   19  262144             0.98507            1.06248          0.97996   0.90000
+   20  524288             0.98592            1.05909          0.98092   0.90476
+ALL CHECKS PASS

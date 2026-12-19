@@ -1,0 +1,15 @@
+(a) row-sum identity, all 256 subsets of Q3: violations 0
+(a) row-sum identity, all 65536 subsets of Q4: violations 0
+(b) singleton formulas on all exterior vertices of the 15,360 Q5 snakes: (sigma: count) {1: 15360, 2: 138240, 3: 107520, 4: 15360}; row(a) violations 0, row(u) violations 0
+(c) weights (1 on S, 2 on a), sigma <= 4, all even gaps <= 8: every row ratio < 9: True (max ratio 8.000)
+(d) sigma=1: max rho(M) over even gaps <= 8 = 4.2360  (< 9)
+(d) sigma=2: max rho(M) over even gaps <= 8 = 5.0351  (< 9)
+(d) sigma=3: max rho(M) over even gaps <= 8 = 5.8766  (< 9)
+(d) sigma=4: max rho(M) over even gaps <= 8 = 6.7450  (< 9)
+(d) sigma=5: max rho(M) over even gaps <= 8 = 7.6418  (< 9)
+(d) sigma=6: max rho(M) over even gaps <= 8 = 8.5609  (< 9)
+(d) sigma=7: max rho(M) over even gaps <= 8 = 9.4966  (>= 9)
+(e) S009 moments at s = 193: population {3: 1, 4: 240, 5: 78} with F = 212 satisfies the aggregate identities: True; F-range for {3,4,5}-populations (exhaustive, 0 <= F <= 1000): (212, 272)
+(e) parity split: class A (159) {3: 0, 4: 123, 5: 36}, class B (160) {3: 1, 4: 117, 5: 42}, pooled {3: 1, 4: 240, 5: 78}: True
+(f) clean ladders on 300 Q5 snakes placed in Q7: 63305 (rungs: {1: 8705, 2: 7800, 3: 7200, 4: 6600, 5: 6000, 6: 5400, 7: 4800, 8: 4200, 9: 3600, 10: 3000, 11: 2400, 12: 1800, 13: 1200, 14: 600}); max row of D + A_Gamma: 5 (claim <= 5)
+ALL CHECKS PASS

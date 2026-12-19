@@ -174,4 +174,33 @@ No new bound: 191 <= s(9) <= 240 (repository). [Report](research/S030_OPERATION_
 - **Q5 and Q6:** Λ5(1..3) <= 14, 14, 15 proved by hand, and s(6) <= 26, c(6) <= 26 via a classification-free Q5-level certificate (5,385 leaves) whose inputs are all human. The Q6 rung is not yet fully human; the Q7 rung was not achieved and its blocker is recorded.
 - **Q9 at 192 edges:** necessary conditions only, plus a new Huang-slack augmentation lemma that does not close.
 
-Code and logs are in [research/verification/s030](research/verification/s030/). The next session is [S031](NEXT.md).
+Code and logs are in [research/verification/s030](research/verification/s030/). S031 followed (below).
+
+## S031 — rigid halves (19 December 2026, branch `claude/adoring-hypatia-1p8f5p`)
+No new bound: 191 <= s(9) <= 240 (repository). The listings were refreshed on 19 December 2026 and are unchanged: Leaps in Bounds shows 191–247, and minortriad shows snake 191 and coil 192. [Report](research/S031_OPERATION_RIGID_HALVES.md):
+- **Q5:** the 14-vertex snakes with a single-use letter are classified by hand (four classes). With the computer-checked letter-once lemma, this gives S029's 4-orbit classification.
+- **Q6:** Lemma W (a 2-colouring obstruction on a fixed 20-vertex graph) gives a **fully human** proof that no 27-edge snake or 28-coil of Q6 has a coordinate with two crossings. With S029/S030, every case c <= 2 of the Q6 rung is human. The case c = 3 reduces by hand to 24 labellings, which are checked exhaustively. The case c = 4 is still computer-assisted at the Q5 level, so the Q6 rung is **not yet fully human**.
+- **Q7:** the c = 1 case is not proved. Its counting ledger has a free parameter, and rigidity collapses (9 free O-slots). An owner-approval request for a Q6-level computation is recorded with a size estimate; it was not run.
+- **Q9 at 192 edges:** a new spectral criterion (the Huang-square lemma: ρ(D_H + A(Γ_H)) >= n whenever |H| > 2^(n−1)) shows that a 193-vertex snake admits no 64-vertex exterior set keeping that radius below 9. So s(9) <= 191 reduces to an exterior-packing lemma, which counting cannot supply. This does not close.
+
+Code and logs are in [research/verification/s031](research/verification/s031/). S032 followed (below).
+
+## S032 — pick and glue (19 December 2026, branch `claude/happy-hamilton-h8w4gd`)
+No new bound: 191 <= s(9) <= 240 (repository). The owner launched this session as "Run s033"; it executes the S032 prompt that was in `NEXT.md`. [Report](research/S032_OPERATION_PICK_AND_GLUE.md):
+- **Q5:** the letter-once lemma now has a hand proof, so the classification of the 14-vertex Q5 snakes (four classes) is **computer-free**.
+- **Q6:** every case c <= 2 and every Q5 input is human. The case c = 3 is reduced to a precise "partner rule" (all 24 surviving pairs join the same pair of crossings by both inner paths, hence glue to a cycle). That rule is computer-checked, and its hand proof is open. The case c = 4 is still computer-assisted, so the Q6 rung is **not yet fully human**.
+- **Q7:** W-type rigidity (no free O-slots) is possible only for c >= 4. At c = 4 it occurs in exactly six placements of the crossings, each leaving a 36-vertex W inside P. The c = 1 case is not proved.
+- **Q9 at 192 edges:** the Huang-square criterion has an exact local calculus (row-sum identity, Rayleigh budget, singleton loads, and a weighted certificate for isolated additions). It proves two exact limitations of the exterior-packing route: isolated additions are packing-limited, and S009's aggregate moments cannot force low-degree exterior vertices. It also identifies the structure that escapes both limits, **clean ladders** (translates of snake segments, every row <= 5). This does not close.
+
+Code and logs are in [research/verification/s032](research/verification/s032/). The next session is [S033](NEXT.md).
+
+## S033 — every dimension (19 December 2026, branch `claude/intelligent-feynman-1m1n9c`)
+This is the first session under the owner's general-theory goal: statements for every n, with s(9) as calibration only. No new bound: (U), a constant below 1/2, is open and so is (L), whose best constant stays 17/48 (Taylor). [Report](research/S033_OPERATION_EVERY_DIMENSION.md), [prior-art baseline](research/PRIOR_ART_ASYMPTOTICS.md):
+- **Moment identities in every dimension:** S009's exterior identities hold in Q_n for every vertex set (Theorem 1). For snakes, Σ M = (n² − 9n + 12)(2^(n−1) − s) + 4. The deficit equals the excess exterior degree divided by 2(n − 2).
+- **Component-blind barrier:** Q4 splits into two induced 8-cycles, and their parity product H_n is a 2-regular induced subgraph with exactly 2^(n−1) vertices. Every exterior vertex of H_n has the same profile, and H_n satisfies every moment identity of a coil (minus one vertex, of a snake) and the component-blind part of the Byrnes–Harley–Spinu LP. Any proof below Huang's bound must therefore use connectivity or component length quantitatively.
+- **Spectral complement theorem:** for Δ(S) ≤ 2, every exterior component has Huang spectrum in [−2, 2] ∪ {±√n}, and the deficit is the total multiplicity of √n. Each exterior component is either cyclotomic (maximum degree ≤ 4) or contains a vertex of exterior degree ≥ √n. So (U) is equivalent to: every snake's exterior carries a positive fraction of eigenvalues √n.
+- **Huang-square augmentation** (weights (1, n − 5)) now holds in every n, but a Hamming bound caps it at deficit 2^n/(n + 1). That cap is already too weak at n = 8 and n = 9.
+- **Taylor's construction abstracted:** a layered joining lemma, with the limit that layering cannot beat its base dimension. Five tips are necessary for his scheme once m ≥ 8. A merge-loss calibration places Snevily's conjectured 3/8 and the Q7–Q9 coil records at loss 2 per 8-cycle and Taylor at 7/3.
+- **Open:** the rigidity conjecture (an exact-half 2-regular set is all 4-cycles or all 8-cycles; the 4-cycle half of the complement statement is proved) and its stability version, which would give (U) for coils.
+
+Code and logs are in [research/verification/s033](research/verification/s033/). The next session is [S034](NEXT.md).
