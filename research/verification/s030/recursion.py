@@ -90,20 +90,23 @@ def make_recursion(n, Uprev):
                 continue
             if capacity_ok(n, V, k, c): return True
         return ok
+    def passes(V, k):
+        E = V - k
+        cmax = min(E, (V + k) // 3)
+        good = [c for c in range(0, cmax + 1) if test(V, k, c)]
+        # is E a sum of n elements of good?
+        reach = {0}
+        for _ in range(n):
+            reach = {s + g for s in reach for g in good if s + g <= E}
+        return E in reach
     @lru_cache(maxsize=None)
     def R(k):
         top = 1 << n
         best = None
         for V in range(k, min(top, 1 << (n - 1) if n >= 4 else top) + 1):
-            E = V - k
-            cmax = min(E, (V + k) // 3)
-            good = [c for c in range(0, cmax + 1) if test(V, k, c)]
-            # is E a sum of n elements of good?
-            reach = {0}
-            for _ in range(n):
-                reach = {s + g for s in reach for g in good if s + g <= E}
-            if E in reach: best = V
+            if passes(V, k): best = V
         return best
+    R.passes = passes
     return R
 
 if __name__ == '__main__':

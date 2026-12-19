@@ -1,0 +1,23 @@
+Q5 base: C, D disjoint induced 14-vertex paths (13-edge snakes); words 5431532134153 and 3451352154135
+         D is the image of C under (swap coordinates 3,5) followed by translation by e_4: True
+Q4 scan (14910 induced LFs): max |A|+|B| for disjoint A,B with k_A+k_B = 1..6: [None, 14, 15, 16, 15, 16]
+Q4 pairs verified; s=4 is a partition of Q4 into two induced 2-component LFs of 8 vertices each
+Q6: verified product LFs (vertices, components, available splits): [(28, 2, 12, 'C,D'), (28, 4, 12, 'Q4 s=2'), (30, 6, 12, 'Q4 s=3'), (32, 8, 12, 'Q4 s=4')]
+Q7: verified product LFs (vertices, components, available splits): [(56, 4, 24, 'C,D'), (56, 8, 24, 'Q4 s=2'), (60, 12, 24, 'Q4 s=3'), (64, 16, 24, 'Q4 s=4')]
+Q8: verified product LFs (vertices, components, available splits): [(112, 8, 48, 'C,D'), (112, 16, 48, 'Q4 s=2'), (120, 24, 48, 'Q4 s=3'), (128, 32, 48, 'Q4 s=4')]
+Q9: verified product LFs (vertices, components, available splits): [(224, 16, 96, 'C,D'), (224, 32, 96, 'Q4 s=2'), (240, 48, 96, 'Q4 s=3'), (256, 64, 96, 'Q4 s=4')]
+  => Lambda_n(2^(n-3)) = 2^(n-1) for n >= 5 (Huang bound attained); Lambda_9(16) >= 224, Lambda_8(8) >= 112, Lambda_7(4) >= 56, Lambda_6(2) >= 28
+
+Theorem 2.10: R_n(1) evaluated at the constructive floors (a lower bound for every valid input):
+  n=6 (exact Q5 table)             f_5(1..12) = [14, 14, 15, 16, 15, 16, 15, 16, 15, 14, 13, 14] ; R_6(1) = 29 vertices -> the recursion cannot prove s(6) <= 27 edges
+  n=7 (literature k=1 + products)  f_6(1..12) = [27, 28, 27, 28, 27, 30, 29, 32, 31, 30, 29, 28] ; R_7(1) = 56 vertices -> the recursion cannot prove s(7) <= 54 edges
+  n=7 (products only)              f_6(1..12) = [1, 28, 27, 28, 27, 30, 29, 32, 31, 30, 29, 28] ; R_7(1) = 56 vertices -> the recursion cannot prove s(7) <= 54 edges
+  n=8 (literature k=1 + products)  f_7(1..12) = [51, 50, 49, 56, 55, 54, 53, 56, 55, 54, 53, 60] ; R_8(1) = 112 vertices -> the recursion cannot prove s(8) <= 110 edges
+  n=8 (products only)              f_7(1..12) = [1, 2, 3, 56, 55, 54, 53, 56, 55, 54, 53, 60] ; R_8(1) = 112 vertices -> the recursion cannot prove s(8) <= 110 edges
+  n=9 (literature k=1 + products)  f_8(1..12) = [99, 98, 97, 96, 95, 94, 93, 112, 111, 110, 109, 108] ; R_9(1) = 224 vertices -> the recursion cannot prove s(9) <= 222 edges
+  n=9 (products only)              f_8(1..12) = [1, 2, 3, 4, 5, 6, 7, 112, 111, 110, 109, 108] ; R_9(1) = 224 vertices -> the recursion cannot prove s(9) <= 222 edges
+
+Which snake lengths pass every test (k = 1), at the constructive floors:
+  n=7: every V in [52, 56] passes (failures in that range: []); V = 52 vertices = s(7)+2 (excluded in the literature by exhaustive search)
+  n=8: every V in [100, 112] passes (failures in that range: []); V = 100 vertices = s(8)+2 (excluded in the literature by exhaustive search)
+  n=9: every V in [193, 224] passes (failures in that range: []); V = 193 vertices = a 192-edge snake (open)

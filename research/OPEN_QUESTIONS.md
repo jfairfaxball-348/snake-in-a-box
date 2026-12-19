@@ -102,3 +102,10 @@ Recovered S023 exact CI: arithmetic succeeded; geometry 49646707957 and full cer
 2. Q7 rung: exact Λ6(k), k<=4 (Q6-level, computer-assisted allowed for a Q7 rung), a structure theorem for near-extremal Q6 halves, and a proof of d_6>=3 that does not use s(7)=50.
 3. What produces the genuine endpoint gain +2 at Q7/Q8 (gap = parity rounding + genuine)? Is the Q9 genuine gain 0, as s(9)=191 would require?
 4. B5: find a coupling ingredient beyond counting that bites at slack σ=63 (Q9, 192 edges); d_8>=6 for two Q8 snakes sharing an endpoint would close the c=1 class.
+
+## S030 open questions (forest recursion)
+1. Human structure lemma for extremal Q5 halves (14-vertex snakes, 14-vertex 2-forests) strong enough to collapse the S030 Q6 certificate (2,263 configurations) to a hand-checkable tree; or a hand proof of the 4/24/1 classification via Lemmas 3.3-3.4.
+2. Q7 c=1 pair problem: two Q6 snakes sharing exactly one endpoint, otherwise disjoint, no chord at x, |F|+|G|=52 — exclude by structure (|O|=13, budget (2,0)). By T2.10 no counting route exists. A Q6-level saturation run needs owner approval.
+3. Exact Λ6(k), Λ7(k), Λ8(k) for small k (lower bounds from L2.9 products; snakepit gives Λ6(k)<=26+k, so Λ6(2)=28 and, with Orland's Q7 value, Λ7(4)=56). Is the Q8 snakepit maximum 104 edges?
+4. Huang-slack route (C6.4): does every 193-vertex snake of Q9 admit 64 exterior vertices whose addition keeps max degree <=3 with no cubic component? Couple with S009 exterior profiles.
+5. Endpoint gain: the local saturation calculus differs between snakes and coils by exactly two units of deficit; what global mechanism produces the genuine +2 at Q7/Q8?

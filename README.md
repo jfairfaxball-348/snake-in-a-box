@@ -161,4 +161,13 @@ No new bound: 191 <= s(9) <= 240 (repository). The listings were refreshed on 18
 - **Q6:** s(6) <= 26 and c(6) <= 26, proved with computer-assisted lemmas at the Q5 level only. These are the exact Q5 linear-forest maxima, the extremal classes, and a 463-configuration certificate built from named deduction rules. There is no Q6 search. The case c = 2 also has a human certificate.
 - **Scaling (barrier B5):** the method works only when the cube is at capacity. A 192-edge snake in Q9 leaves 63 opposite-parity slots against a demand of 6 per crossing, so the argument gives necessary conditions only. The Q7 rung was not achieved; its blockers are recorded.
 
-The next session is [S030](NEXT.md).
+S030 followed (below).
+
+## S030 — forest recursion (18–19 December 2026, branch `claude/hopeful-bohr-v0xr3q`)
+No new bound: 191 <= s(9) <= 240 (repository). [Report](research/S030_OPERATION_FOREST_RECURSION.md):
+- **Linear-forest theory:** the projection lemma for induced linear forests, a defect identity (the saturation rule), and a recursion R_n(k) that bounds Λ_n(k). Capacity counting alone gives s(9) <= 250.
+- **Unconditional barrier:** linear forests with many components fill Huang's bound exactly; a partition of Q4 into two 2-component linear forests lifts to 2^(n−1) vertices in every Q_n. Hence no counting refinement of the projection method can prove s(7) <= 54, s(8) <= 110 or s(9) <= 222. A proof of s(9) <= 191 must use structure beyond linear-forest capacity.
+- **Q5 and Q6:** Λ5(1..3) <= 14, 14, 15 proved by hand, and s(6) <= 26, c(6) <= 26 via a classification-free Q5-level certificate (5,385 leaves) whose inputs are all human. The Q6 rung is not yet fully human; the Q7 rung was not achieved and its blocker is recorded.
+- **Q9 at 192 edges:** necessary conditions only, plus a new Huang-slack augmentation lemma that does not close.
+
+Code and logs are in [research/verification/s030](research/verification/s030/). The next session is [S031](NEXT.md).

@@ -1,3 +1,5 @@
 Saturation engine control in Q5 (projection along coordinate 5):
   V=14 k=1: real objects with c_5>=1: 15360 in 5184 (X,O) groups; engine SURVIVES leaves: 15360; groups with mismatch: 0
   V=13 k=1: real objects with c_5>=1: 84480 in 24672 (X,O) groups; engine SURVIVES leaves: 84480; groups with mismatch: 0
+  V=14 k=2: real objects with c_5>=1: 57984 in 14160 (X,O) groups; engine SURVIVES leaves: 57984; groups with mismatch: 0
+  V=15 k=3: real objects with c_5>=1: 1536 in 576 (X,O) groups; engine SURVIVES leaves: 1536; groups with mismatch: 0

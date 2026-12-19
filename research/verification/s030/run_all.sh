@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# S030 verification: rebuilds every log in logs/.  Deterministic; about 15 minutes on one core.
+# S030 verification: rebuilds every log in logs/.  Deterministic; about 20 minutes on one core.
 # Computation is restricted to Q3-Q5 objects and Q4/Q5 half-cubes (bounded local saturation trees), per AGENTS.md (S028):
 # no snake or coil search in Q6 or above, no SAT/ILP, no stochastic or open-ended search.
 set -euo pipefail
@@ -13,6 +13,7 @@ for vk in "14 1" "13 1" "14 2" "15 3"; do set -- $vk
 python3 q5_residual.py            > logs/q5_residual.log           # Lemmas 3.3, 3.4 (Theorem 3.1 cross-check)
 python3 recursion.py              > logs/recursion.log             # Theorem 2.6 table
 python3 recursion_barrier.py      > logs/recursion_barrier.log     # Theorem 2.8, per-c tables (sections 5-6)
+python3 lf_constructions.py      > logs/lf_constructions.log      # Lemma 2.9 (objects verified), Theorem 2.10 (barrier)
 python3 engine_control.py "$LISTS" > logs/engine_control.log       # saturation engine soundness/completeness in Q5
 python3 q6_c2.py  -v              > logs/q6_c2_tree.txt            # Theorem 4.2, c = 2 (full case tree)
 python3 q6_c34.py -v              > logs/q6_c34_tree.txt           # Theorem 4.2, c = 3, 4 (full case trees)
