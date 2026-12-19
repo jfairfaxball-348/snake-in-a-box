@@ -174,4 +174,13 @@ No new bound: 191 <= s(9) <= 240 (repository). [Report](research/S030_OPERATION_
 - **Q5 and Q6:** Λ5(1..3) <= 14, 14, 15 proved by hand, and s(6) <= 26, c(6) <= 26 via a classification-free Q5-level certificate (5,385 leaves) whose inputs are all human. The Q6 rung is not yet fully human; the Q7 rung was not achieved and its blocker is recorded.
 - **Q9 at 192 edges:** necessary conditions only, plus a new Huang-slack augmentation lemma that does not close.
 
-Code and logs are in [research/verification/s030](research/verification/s030/). The next session is [S031](NEXT.md).
+Code and logs are in [research/verification/s030](research/verification/s030/). S031 followed (below).
+
+## S031 — rigid halves (19 December 2026, branch `claude/adoring-hypatia-1p8f5p`)
+No new bound: 191 <= s(9) <= 240 (repository). The listings were refreshed on 19 December 2026 and are unchanged: Leaps in Bounds shows 191–247, and minortriad shows snake 191 and coil 192. [Report](research/S031_OPERATION_RIGID_HALVES.md):
+- **Q5:** the 14-vertex snakes with a single-use letter are classified by hand (four classes). With the computer-checked letter-once lemma, this gives S029's 4-orbit classification.
+- **Q6:** Lemma W (a 2-colouring obstruction on a fixed 20-vertex graph) gives a **fully human** proof that no 27-edge snake or 28-coil of Q6 has a coordinate with two crossings. With S029/S030, every case c <= 2 of the Q6 rung is human. The case c = 3 reduces by hand to 24 labellings, which are checked exhaustively. The case c = 4 is still computer-assisted at the Q5 level, so the Q6 rung is **not yet fully human**.
+- **Q7:** the c = 1 case is not proved. Its counting ledger has a free parameter, and rigidity collapses (9 free O-slots). An owner-approval request for a Q6-level computation is recorded with a size estimate; it was not run.
+- **Q9 at 192 edges:** a new spectral criterion (the Huang-square lemma: ρ(D_H + A(Γ_H)) >= n whenever |H| > 2^(n−1)) shows that a 193-vertex snake admits no 64-vertex exterior set keeping that radius below 9. So s(9) <= 191 reduces to an exterior-packing lemma, which counting cannot supply. This does not close.
+
+Code and logs are in [research/verification/s031](research/verification/s031/). The next session is [S032](NEXT.md).

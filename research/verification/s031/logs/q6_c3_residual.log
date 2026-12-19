@@ -1,0 +1,6 @@
+F-side alone (one half; the G-side problem is identical by the F<->G symmetry)
+   {'degree-exact': 1174, 'LF, k<=2': 120}  pick-direction patterns among LF ones: {'mixed': 120}
+pairs (both halves, O^even = the 3 unlabelled even W-vertices)
+   {'degree-exact': 792, 'both LF, k<=2': 24}
+   glued P: {'P: 2 components, max degree 2, contains a cycle': 24}
+done

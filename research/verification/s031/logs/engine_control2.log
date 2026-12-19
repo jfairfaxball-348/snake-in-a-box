@@ -1,0 +1,6 @@
+Saturation engine v2 (R1-R5) control in Q5 (projection along coordinate 5):
+  V=14 k=1: real objects with c_5>=1: 15360 in 8064 (X,O,sizes,comps) groups; v2 SURVIVES leaves: 15360; groups with mismatch: 0
+  V=13 k=1: real objects with c_5>=1: 84480 in 57408 (X,O,sizes,comps) groups; v2 SURVIVES leaves: 84480; groups with mismatch: 0
+  V=14 k=2: real objects with c_5>=1: 57984 in 35088 (X,O,sizes,comps) groups; v2 SURVIVES leaves: 57984; groups with mismatch: 0
+  V=15 k=3: real objects with c_5>=1: 1536 in 1152 (X,O,sizes,comps) groups; v2 SURVIVES leaves: 1536; groups with mismatch: 0
+balance-rule kills during control: 541028

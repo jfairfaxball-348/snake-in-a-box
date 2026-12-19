@@ -109,3 +109,10 @@ Recovered S023 exact CI: arithmetic succeeded; geometry 49646707957 and full cer
 3. Exact Λ6(k), Λ7(k), Λ8(k) for small k (lower bounds from L2.9 products; snakepit gives Λ6(k)<=26+k, so Λ6(2)=28 and, with Orland's Q7 value, Λ7(4)=56). Is the Q8 snakepit maximum 104 edges?
 4. Huang-slack route (C6.4): does every 193-vertex snake of Q9 admit 64 exterior vertices whose addition keeps max degree <=3 with no cubic component? Couple with S009 exterior profiles.
 5. Endpoint gain: the local saturation calculus differs between snakes and coils by exactly two units of deficit; what global mechanism produces the genuine +2 at Q7/Q8?
+## S031 open questions (rigid halves)
+1. Hand proof of the letter-once lemma (L1.2): exclude 14-vertex Q5 snakes whose letter counts are all >= 2 via the c = 2 Q4 residual (|O| = 4). This completes a fully human 4-orbit classification.
+2. Structural reason why the 24 c=3 residual labellings (P2.6) glue to a cycle plus a path; the naive "equal pick direction pair" rule is false (96/120 F-sides).
+3. Human closure of the Q6 c=4 families ((4,0), (3,1), (2,2); snake and coil). Lemma W alone fails (W-splits exist); combine W with pick own-half degrees, W–pick edges and the glue.
+4. Q7 c=1 (d_6 >= 3): a rigidity layer for pairs of near-extremal Q6 snakes that removes the 9 free O-slots, or an owner-approved Q6 computation (size estimate in S031 §3.3: >= 10^6 leaves).
+5. Q7 c >= 4: does W-type rigidity (free O count 0) actually occur, as P3.2 permits?
+6. Exterior packing lemma for T4.6: does every 193-vertex Q9 snake have 64 exterior vertices whose addition keeps ρ(D + A_Γ) < 9 (e.g. low S-degree, closed pairs, spread out)? Couple S009 exterior profiles to the Huang-square criterion. Is T4.2 known (folklore)?
