@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "title": "A 240-edge upper bound for snakes in the nine-dimensional hypercube",
+  "slug": "snake-in-the-box-240",
+  "status": "Awaiting arXiv",
+  "headline": "A Lean-verified proof that every snake in the nine-dimensional hypercube has at most 240 edges.",
+  "year": 2026,
+  "date": "2026-12-19",
+  "description": "A snake is an induced path in a hypercube: a path that never passes next to itself. Dimension nine is the smallest where the greatest length $s(9)$ is not known. This project proves $s(9)\\le 240$, counted in edges, improving the bound of 247 listed in the Leaps in Bounds registry on 19 December 2026. With the 191-edge snake found by Orland et al., this gives $191\\le s(9)\\le 240$. The exact value remains open.",
+  "summary": "The proof studies the 270 vertices missed by a hypothetical snake with 241 edges. Two geometric facts limit how tightly those vertices can be arranged, and an exact integer inequality, checked on 31,454 local profiles, shows that these limits contradict the global counts. No search over snakes is involved. The paper has been submitted to arXiv and has not been peer reviewed.",
+  "topics": [
+    "Graph theory",
+    "Combinatorics",
+    "Hypercubes",
+    "Snake-in-the-box",
+    "Formal verification",
+    "Lean 4"
+  ],
+  "github_url": "https://github.com/jfairfaxball-348/snake-in-a-box",
+  "palomar_id": "PALOMAR-2026-12-19-000064",
+  "palomar_url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000064&version=1",
+  "paper_url": "https://github.com/jfairfaxball-348/snake-in-a-box/blob/main/papers/240-upper-bound-proof/240-upper-bound-proof.pdf",
+  "arxiv_id": null,
+  "arxiv_url": null,
+  "doi": null,
+  "formalisation_system": "Lean 4 / Mathlib",
+  "verification": "The theorem Snake240.snake_9_upper is proved in Lean 4 using only the standard axioms propext, Classical.choice and Quot.sound. Palomar checked commit c82539f1b4ab08151f05191d321646c2e4a8e94e with Lean's kernel, NanoDa and con-ron, and its automated review identified no problems. Leaps in Bounds lists the bound as attested on the strength of that check. This is formal proof verification, not human peer review.",
+  "attribution": "John Fairfax-Ball is the named author and directed the research. OpenAI's ChatGPT was used to develop the proof, certificate and Lean formalisation. Anthropic's Claude was used to draft the paper and figures, recheck the written argument and write the standalone checker. The formal proof adapts some modules from Leaps in Bounds.",
+  "original_source": "K. Hashimoto, “Complement-Shell Inequalities, Coupled Terwilliger Semidefinite Hierarchies, and Closed-Form Upper Bounds for Snakes and Coils in Hypercubes” (2026), DOI 10.5281/zenodo.24916160, for the earlier bound of 248; Leaps in Bounds certificate by pinetail-a (2026), for 247; P. Orland, L. Fagan et al., “New Snake-in-the-Box Records via Snakepit Surgery and Learned Construction”, arXiv:2607.15270, for the 191-edge snake.",
+  "featured": false,
+  "additional_links": [
+    {
+      "label": "Leaps in Bounds listing",
+      "url": "https://leapsinbounds.org/constants/snake-in-the-box-9/"
+    },
+    {
+      "label": "Registered Lean statement",
+      "url": "https://github.com/jfairfaxball-348/snake-in-a-box/blob/c82539f1b4ab08151f05191d321646c2e4a8e94e/formal/Challenge.lean"
+    },
+    {
+      "label": "Certificate checker",
+      "url": "https://github.com/jfairfaxball-348/snake-in-a-box/blob/main/papers/240-upper-bound-proof/anc/verify_certificate.py"
+    }
+  ]
+}
