@@ -130,3 +130,11 @@ Recovered S023 exact CI: arithmetic succeeded; geometry 49646707957 and full cer
 3. Barrier: can any LP over exterior-degree classes and square occupancies (Zémor, Byrnes–Harley–Spinu, S009 type) give a constant below 1/2? Construct moment-feasible profiles at density 1/2 − o(1) for all n, or a uniform dual certificate.
 4. Connectivity–size trade-off: Λ_n(2^(n−3)) = 2^(n−1) (S030) and Λ_n(1) = s(n) + 1; is Λ_n(k) <= (1/2 − ε)2^n for k <= δ·2^n?
 5. Dense Huang-square certificates: every snake of Q_n with (1/2 − ε)2^n vertices admits an exterior set of size ε·2^n keeping ρ(D + A_Γ) < n? (Isolated additions appear to give only deficits of order 2^n/n².)
+## S033 open questions (every dimension)
+1. Rigidity conjecture (S033 Cj2.6): prove that an exact-half 2-regular induced subgraph of Q_n is all 4-cycles or all 8-cycles. The 4-cycle case of the complement statement is proved (C3.4); for 8-cycles ‖A_S‖² = 4 and Corollary 3.2 gives only Δ(T) ≤ 4. Use A_T = −B^(−1)A_S B, the trace identities and B's structure.
+2. Stability: is there L and ε > 0 with b(L) ≤ 1/2 − ε (2-regular, or Δ ≤ 2, induced subgraphs with all components ≥ L)? This gives (U) for coils. First case L = 9 or 10. Equivalently, decide whether p(9) < 1.
+3. Exterior spectral structure: for a snake with D = εN, how many exterior components are of type (b) in C3.3, and how large is their √n-multiplicity? Can S009/BHS-type local lemmas be turned into lower bounds on Σ_C mult(√n) of order 2^n?
+4. Lift Zémor's √n mechanism into the spectral language (w(x), higher-order CDI) and try to push it to a constant; or prove a barrier showing that constant-scale local lemmas give at most N/√n.
+5. Constructions: a rule-defined family with merge loss l < 7/3 per 8-cycle of H_n (beating 17/48); or a layering scheme with a better base dimension; or a proof that Taylor-type schemes are limited.
+6. Existence of lim s(n)/2^n (and of lim c(n)/2^n).
+7. Prior art: read Zémor 1997, Snevily 1994, Solov'eva, Lukito, Abbott–Katchalski, Wojciechowski's survey and McKee–Smyth; transcribe BHS C6/C7; determine which object Snevily's conjecture 3·2^(n−3) + 2 concerns (s(6), s(7), s(8) attain it exactly).

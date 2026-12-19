@@ -1,0 +1,5 @@
+n= 7: 19096 single additions and 1920 greedy families (total 3305 additions) with sigma <= n-5: 0 failures; max ratio 6 (claim <= n-1 = 6); probe sigma = n-4 singles: max ratio 7
+n= 8: 32692 single additions and 1920 greedy families (total 3196 additions) with sigma <= n-5: 0 failures; max ratio 7 (claim <= n-1 = 7); probe sigma = n-4 singles: max ratio 7
+n= 9: 34560 single additions and 1920 greedy families (total 3129 additions) with sigma <= n-5: 0 failures; max ratio 8 (claim <= n-1 = 8); probe sigma = n-4 singles: max ratio 0
+n=10: 34560 single additions and 1920 greedy families (total 3129 additions) with sigma <= n-5: 0 failures; max ratio 9 (claim <= n-1 = 9); probe sigma = n-4 singles: max ratio 0
+ALL CHECKS PASS

@@ -1,0 +1,15 @@
+n= 4: (a) True  (b) exterior type [(2, 2, 0, 1, 0, (2, 2))] True  (d) True  (e) True rho(H+a)=[]  (f) CDI 16 = 16 True
+n= 5: (a) True  (b) exterior type [(3, 2, 0, 1, 0, (2, 2))] True  (d) True  (e) True rho(H+a)=[np.float64(5.1888), np.float64(5.1888)]  (f) CDI 32 = 32 True
+n= 6: (a) True  (b) exterior type [(4, 2, 0, 1, 0, (2, 2))] True  (d) True  (e) True rho(H+a)=[np.float64(6.0892), np.float64(6.0892)]  (f) CDI 64 = 64 True
+n= 7: (a) True  (b) exterior type [(5, 2, 0, 1, 0, (2, 2))] True  (d) True  (e) True rho(H+a)=[np.float64(7.0483), np.float64(7.0483)]  (f) CDI 128 = 128 True
+n= 8: (a) True  (b) exterior type [(6, 2, 0, 1, 0, (2, 2))] True  (d) True  (e) True rho(H+a)=[]  (f) CDI 256 = 256 True
+n= 9: (a) True  (b) exterior type [(7, 2, 0, 1, 0, (2, 2))] True  (d) True  (e) True rho(H+a)=[]  (f) CDI 512 = 512 True
+n=10: (a) True  (b) exterior type [(8, 2, 0, 1, 0, (2, 2))] True  (d) True  (e) True rho(H+a)=[]  (f) CDI 1024 = 1024 True
+(c) BHS LP constraints at z = N, y_(n-2) = N:
+   n=13: C1 True, C2 True, C3 False (lhs 4*N vs 2N), C4 True (equality True), C5 False (lhs 0 vs N/8)
+   n=13: sub-LP {C1,C2,C4} feasible at z* = N*24/23 = 1.04348 N: True
+   n=20: C1 True, C2 True, C3 False (lhs 4*N vs 2N), C4 True (equality True), C5 False (lhs 0 vs N/8)
+   n=20: sub-LP {C1,C2,C4} feasible at z* = N*38/37 = 1.02703 N: True
+   n=40: C1 True, C2 True, C3 False (lhs 4*N vs 2N), C4 True (equality True), C5 False (lhs 0 vs N/8)
+   n=40: sub-LP {C1,C2,C4} feasible at z* = N*78/77 = 1.01299 N: True
+ALL CHECKS PASS

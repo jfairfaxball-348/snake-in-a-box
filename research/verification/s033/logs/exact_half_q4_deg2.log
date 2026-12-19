@@ -1,0 +1,11 @@
+Q4, |H| = 8, max degree <= 2, H containing vertex 0: 567 sets
+  components [4c 4c ] : 6 sets, max complement degree 2
+  components [6c 1p 1p ] : 16 sets, max complement degree 2
+  components [7p 1p ] : 192 sets, max complement degree 3
+  components [5p 2p 1p ] : 96 sets, max complement degree 2
+  components [8p ] : 96 sets, max complement degree 3
+  components [8c ] : 84 sets, max complement degree 4
+  components [4p 4p ] : 48 sets, max complement degree 2
+  components [3p 3p 1p 1p ] : 24 sets, max complement degree 2
+  components [2p 2p 2p 2p ] : 4 sets, max complement degree 1
+  components [1p 1p 1p 1p 1p 1p 1p 1p ] : 1 sets, max complement degree 0
