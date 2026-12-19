@@ -1,0 +1,20 @@
+TITLE
+A 240-edge upper bound for snakes in the nine-dimensional hypercube
+
+AUTHORS
+John Fairfax-Ball
+
+ABSTRACT
+A snake is an induced path in a hypercube. We prove that every snake in the nine-dimensional hypercube has at most 240 edges, improving the bound of 247 listed in the Leaps in Bounds registry. The proof studies the vertices missed by a hypothetical snake with 241 edges. Two geometric facts limit how tightly that complement can be arranged: certain exterior squares meeting at a common corner cannot share a neighbour, and certain exterior vertices can be carried across a three-dimensional face to a vertex with limited room. A fixed integer inequality, checked on 31,454 local profiles, shows that these limits are incompatible with the global counts. No search over snakes is involved. The theorem is formalized in Lean 4 and registered in Palomar as PALOMAR-2026-12-19-000064.
+
+COMMENTS
+8 pages, 6 figures, 2 tables. Lean 4 formalization and public Palomar record available. Ancillary file: certificate checker
+
+PRIMARY CATEGORY
+math.CO
+
+CROSS-LIST
+None
+
+MSC CLASS
+05C38 (Primary); 03B35 (Secondary)

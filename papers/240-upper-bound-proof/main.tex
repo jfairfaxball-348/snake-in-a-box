@@ -1,0 +1,644 @@
+\documentclass[11pt]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[a4paper,margin=27mm]{geometry}
+\usepackage{microtype}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage{caption}
+\usepackage{tikz}
+\usetikzlibrary{calc,arrows.meta,positioning}
+\usepackage{url}
+\usepackage[hidelinks]{hyperref}
+\input{glyphtounicode}
+\pdfgentounicode=1
+
+\definecolor{snake}{HTML}{0B6E75}
+\definecolor{ext}{HTML}{D9822B}
+\definecolor{soft}{HTML}{E6F1F1}
+\definecolor{mute}{HTML}{9AA5A8}
+\captionsetup{font=small,labelfont=bf,width=.94\textwidth}
+\tikzset{
+  S/.style={circle,draw=snake,fill=snake,inner sep=0pt,minimum size=6.5pt},
+  T/.style={circle,draw=ext,line width=1.1pt,fill=white,inner sep=0pt,minimum size=6.5pt},
+  ce/.style={draw=mute,line width=.5pt},
+  se/.style={draw=snake,line width=2pt,line join=round,line cap=round},
+  lab/.style={font=\footnotesize},
+  stage/.style={draw=snake,fill=soft,rounded corners=2pt,align=center,font=\footnotesize,
+    minimum height=13mm,text width=31mm,inner sep=3pt}}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newcommand{\capa}{\operatorname{cap}}
+\newcommand{\ind}[1]{[\,#1\,]}
+\newcommand{\lean}[1]{\texttt{#1}}
+
+\title[A 240-edge upper bound for snakes in the 9-cube]{A 240-edge upper bound for snakes\\ in the nine-dimensional hypercube}
+\author{John Fairfax-Ball}
+\thanks{ORCID iD: \href{https://orcid.org/0009-0007-9017-4571}{0009-0007-9017-4571}}
+\date{19 December 2026}
+\subjclass[2020]{Primary 05C38; Secondary 03B35}
+\keywords{Snake-in-the-box, hypercube, induced path, integer certificate, Lean}
+\hypersetup{pdftitle={A 240-edge upper bound for snakes in the nine-dimensional hypercube},pdfauthor={John Fairfax-Ball}}
+
+\begin{document}
+\begin{abstract}
+A snake is an induced path in a hypercube. We prove that every snake in the
+nine-dimensional hypercube has at most 240 edges, improving the bound of 247
+listed in the Leaps in Bounds registry. The proof studies the vertices
+\emph{missed} by a hypothetical snake with 241 edges. Two geometric facts
+limit how tightly that complement can be arranged: certain exterior squares
+meeting at a common corner cannot share a neighbour, and certain exterior
+vertices can be carried across a three-dimensional face to a vertex with
+limited room. A fixed integer inequality, checked on 31{,}454 local profiles,
+shows that these limits are incompatible with the global counts. No search
+over snakes is involved. The theorem is formalized in Lean~4 and registered in
+Palomar as \texttt{PALOMAR-2026-12-19-000064}.
+\end{abstract}
+\maketitle
+
+\section{Introduction}
+
+Let $Q_n$ be the graph on $\{0,1\}^n$ in which two vertices are adjacent when
+they differ in one coordinate. A \emph{snake} is an induced path in $Q_n$: two
+of its vertices are adjacent in $Q_n$ only if they are consecutive on the path
+(Figure~\ref{fig:intro}). Let $s(n)$ be the largest number of \emph{edges} in a
+snake. The problem of finding $s(n)$ goes back to Kautz~\cite{kautz}. The exact
+value is known for $n\le 8$, the last case being $s(8)=98$, due to
+\"Osterg{\aa}rd and Pettersson~\cite{op}. In dimension nine, Orland et
+al.~\cite{orland} found a snake with 191 edges.
+
+\begin{theorem}\label{thm:main}
+Every induced path in $Q_9$ has at most $240$ edges. Hence $191\le s(9)\le 240$.
+\end{theorem}
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[scale=1.05]
+ \begin{scope}
+  \foreach \w/\ox/\oy in {0/0/0,1/2.6/.55}{
+   \foreach \x in {0,1}\foreach \y in {0,1}\foreach \z in {0,1}{
+     \coordinate (n\x\y\z\w) at ($(\ox,\oy)+(1.35*\x+.5*\z,1.35*\y+.38*\z)$);}}
+  \foreach \w in {0,1}{
+   \foreach \a in {0,1}\foreach \b in {0,1}{
+    \draw[ce] (n0\a\b\w)--(n1\a\b\w);\draw[ce] (n\a0\b\w)--(n\a1\b\w);\draw[ce] (n\a\b0\w)--(n\a\b1\w);}}
+  \foreach \x in {0,1}\foreach \y in {0,1}\foreach \z in {0,1}{\draw[ce,dashed] (n\x\y\z0)--(n\x\y\z1);}
+  \draw[se] (n0000)--(n1000)--(n1100)--(n1110)--(n0110)--(n0111)--(n0011)--(n1011);
+  \foreach \v in {0100,0010,1010,0001,1001,0101,1101,1111}{\node[T] at (n\v) {};}
+  \foreach \v in {0000,1000,1100,1110,0110,0111,0011,1011}{\node[S] at (n\v) {};}
+  \node[lab] at (2.2,-.5) {A longest snake in $Q_4$: 7 edges};
+ \end{scope}
+ \begin{scope}[shift={(6.3,.9)}]
+  \def\u{.083}
+  \fill[soft] (0,-.16) rectangle ({49*\u},.16);
+  \fill[ext!22] ({49*\u},-.16) rectangle ({56*\u},.16);
+  \draw[line width=.7pt] ({-2*\u},0)--({68*\u},0);
+  \foreach \v/\p in {0/191,49/240,56/247,64/255}{\draw[line width=.9pt] ({\v*\u},-.16)--({\v*\u},.16);}
+  \node[lab,above,text=snake] at (0,.2) {\textbf{191}};
+  \node[lab,above,text=snake] at ({49*\u},.2) {\textbf{240}};
+  \node[lab,above] at ({56.5*\u},.2) {247};
+  \node[lab,above] at ({64.5*\u},.2) {255};
+  \node[lab,align=center,below] at (.1,-.2) {snake\\\cite{orland}};
+  \node[lab,align=center,below,text=snake] at ({48*\u},-.2) {this\\paper};
+  \node[lab,align=center,below] at ({56.5*\u},-.2) {\cite{lib}\\\strut};
+  \node[lab,align=center,below] at ({64.5*\u},-.2) {\cite{taylor}\\\strut};
+  \node[lab] at ({24.5*\u},.42) {$s(9)$ lies here};
+  \node[lab] at ({33*\u},-1.4) {Bounds for $s(9)$, in edges};
+ \end{scope}
+\end{tikzpicture}
+\caption{Left: a snake (filled vertices, thick edges) and its complement (open
+vertices). Right: the range for $s(9)$; the orange strip is removed here.}
+\label{fig:intro}
+\end{figure}
+
+\subsection*{Earlier upper bounds}
+Taylor~\cite{taylor} obtained $s(n)\le 2^{n-1}-1$ for $n\ge5$ from Huang's
+theorem~\cite{huang}, which gives 255 in dimension nine.
+Hashimoto~\cite{hashimoto} proved $s(9)\le 248$ by counting in the complement
+and semidefinite programming. The Leaps in Bounds registry~\cite{lib} lists 247,
+with a Lean proof submitted by the contributor pinetail-a. We use the same
+basic complement counts as these last two works, and the analysis of exterior
+vertices of degree two in Lemma~\ref{lem:two} overlaps with~\cite{hashimoto};
+we include short proofs to keep the paper self-contained. The inputs that are
+not in those works, as far as we know, are the port separation of
+Lemma~\ref{lem:sep}, the three-face transport of Section~\ref{sec:closure}, and
+the certificate that combines them.
+
+\subsection*{Outline}
+A longer snake contains a snake with 242 vertices, so it suffices to exclude
+that size. Figure~\ref{fig:plan} shows the plan. Computation enters only in the
+last step, as a finite check of one integer inequality.
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[node distance=7mm]
+ \node[stage] (a) {\textbf{Count} (\S\ref{sec:counts})\\270 missed vertices,\\five exact totals};
+ \node[stage,right=of a] (b) {\textbf{Separate} (\S\ref{sec:two})\\exterior squares need\\disjoint neighbours};
+ \node[stage,right=of b] (c) {\textbf{Transport} (\S\ref{sec:closure})\\cross a 3-face into\\limited room};
+ \node[stage,right=of c,fill=ext!15,draw=ext] (d) {\textbf{Combine} (\S\ref{sec:cert})\\31{,}454 checks force\\$5940\le440$: absurd};
+ \foreach \p/\q in {a/b,b/c,c/d}{\draw[-{Stealth},line width=.9pt] (\p)--(\q);}
+\end{tikzpicture}
+\caption{The proof at a glance.}
+\label{fig:plan}
+\end{figure}
+
+\section{Counting in the complement}\label{sec:counts}
+
+Suppose from now on that $S\subset V(Q_9)$ is the vertex set of a snake with
+$|S|=242$. Let $T$ be its complement, so $|T|=270$. We write $x+i$ for the
+neighbour of $x$ in direction $i$, and $x+i+j$ and so on for repeated steps.
+The snake has 241 edges, an odd number, so its two endpoints have opposite
+parity in the bipartite graph $Q_9$. We use two facts repeatedly: every vertex
+of $S$ has two neighbours in $S$, except the two endpoints, which have one; and
+$S$ contains no cycle.
+
+For $x\in T$ we record (Figure~\ref{fig:local})
+\begin{itemize}[leftmargin=2em,itemsep=1pt]
+ \item $r$, the number of neighbours of $x$ in $T$ (its \emph{exterior degree});
+ \item $K$, the multiset of exterior degrees of those $r$ neighbours, with $n_k$
+   the multiplicity of $k$ in $K$;
+ \item $e$, the number of endpoints of the snake adjacent to $x$;
+ \item $q$, the number of squares at $x$ whose other three corners lie in $S$;
+ \item $t$, the number of squares at $x$ with all four corners in $T$.
+\end{itemize}
+The endpoints have opposite parity, so $e\le 1$. We call $x$ \emph{marked} if
+$e=1$. Put $h=r-n_1$ and $M=(r-2)(r-3)-t$. When several vertices are in play we
+write $r(x)$, $q(x)$ and so on.
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[scale=.98]
+ \begin{scope}
+  \node[T] (x) at (0,0) {};
+  \foreach \a in {70,110,150}{\node[T] (t\a) at (\a:1) {};\draw[ce] (x)--(t\a);}
+  \foreach \a in {190,230,270,310,350,30}{\node[S] (t\a) at (\a:1) {};\draw[ce] (x)--(t\a);}
+  \node[lab] at (0,.36) {$x$};
+  \node[lab] at (0,-1.5) {$r=3$ exterior neighbours};
+ \end{scope}
+ \foreach \sx/\A/\B/\C/\t in {3.3/S/S/S/{counted by $q$},6.3/T/T/T/{counted by $t$}}{
+ \begin{scope}[shift={(\sx,-.75)}]
+  \node[T] (x) at (0,0) {};\node[\A] (a) at (1.4,0) {};\node[\B] (b) at (0,1.4) {};\node[\C] (c) at (1.4,1.4) {};
+  \draw[ce] (x)--(a) (x)--(b) (a)--(c) (b)--(c);
+  \node[lab,left=3pt] at (x) {$x$};
+  \node[lab] at (.7,-.75) {\t};
+ \end{scope}}
+ \draw[se] (3.3+1.4,-.75)--(3.3+1.4,.65)--(3.3,.65);
+ \foreach \p in {(4.7,-.75),(4.7,.65),(3.3,.65)}{\node[S] at \p {};}
+ \begin{scope}[shift={(9.2,0)}]
+  \node[S] at (0,.5) {};\node[lab,right] at (.15,.5) {vertex of the snake ($S$)};
+  \node[T] at (0,0) {};\node[lab,right] at (.15,0) {missed vertex ($T$)};
+  \draw[se] (-.18,-.5)--(.18,-.5);\node[lab,right] at (.2,-.5) {edge of the snake};
+ \end{scope}
+\end{tikzpicture}
+\caption{The local data at a missed vertex $x$.}
+\label{fig:local}
+\end{figure}
+
+\begin{lemma}\label{lem:moments}
+Summed over $x\in T$, the quantities $(1,r,e,q,M)$ total $(270,\,734,\,16,\,240,\,172)$.
+\end{lemma}
+\begin{proof}
+The 240 interior vertices of the snake have seven neighbours in $T$ and the two
+endpoints have eight, so $\sum(9-r)=1696$ and $\sum r=734$; also $\sum e=16$.
+Two consecutive snake edges span a square whose fourth corner is in $T$, and
+every square with exactly three corners in $S$ arises in this way once; so
+$\sum q=240$.
+
+For the last total, classify the 4608 squares of $Q_9$ by their corners in $S$.
+Let $F_0,F_1,F_3$ count those with $0,1,3$ corners in $S$, and let $F_2'$ and
+$F_2''$ count those with two adjacent and two opposite corners in $S$. Then
+$F_3=240$. Each of the 241 snake edges is in eight squares, so
+$2F_3+F_2'=1928$ and $F_2'=1448$. Each vertex is in 36 squares, so
+$3F_3+2F_2'+2F_2''+F_1=242\cdot36=8712$. Subtracting
+$F_0+F_1+F_2'+F_2''+F_3=4608$ gives $F_2''=2176+F_0$. Counting pairs of
+$S$-neighbours of vertices of $T$,
+\[
+ \sum\tbinom{9-r}{2}=F_3+2F_2''=4592+2F_0,\qquad \sum t=4F_0 .
+\]
+Since $(r-2)(r-3)=2\binom{9-r}{2}-12(9-r)+42$, we get
+$\sum M=9184+4F_0-12\cdot1696+42\cdot270-4F_0=172$.
+\end{proof}
+
+For an edge $xy$ inside $T$ let $\ell(xy)$ be the number of squares on $xy$ with
+all corners in $T$. Then $\sum_{y}\ell(xy)=2t(x)$ over the exterior neighbours $y$ of $x$.
+
+\begin{lemma}\label{lem:local}
+Every $x\in T$ satisfies the following.
+\begin{enumerate}[label=\textup{(\roman*)},leftmargin=2.4em,itemsep=1pt]
+ \item $2q=2(9-r)-e-r(10-r)+\sum_{k\in K}k-2t$.
+ \item $0\le q\le\max(0,8-r)$. If $q\ge1$, at least $q+1$ of the $9-r$ directions from
+   $x$ into $S$ occur in squares counted by $q$.
+ \item $r\ge1$, and not both $r=1$ and $K=\{1\}$.
+ \item If $y$ is an exterior neighbour of $x$ with $r(y)=k$, then
+   $\max(0,r+k-10)\le\ell(xy)\le\min(h-1,k-1)$, and $\ell(xy)=0$ if $k=1$. Also $t\le\binom h2$.
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+(i) The $9-r$ snake neighbours of $x$ have $2(9-r)-e$ snake neighbours in all.
+Such a vertex is $x+i+j$ with $x+i\in S$. If $x+j\in S$ the square is counted by
+$q$, and it is seen twice. If $x+j=y\in T$, we are counting the directions $i\ne j$
+in which both $x$ and $y$ have neighbours in $S$. Among the eight directions other
+than $j$ this number is $(9-r)+(9-k)-8+\ell(xy)$, where $k=r(y)$. Summing over $y$ gives (i).
+
+(ii) Join directions $i,j$ when $x+i,x+j,x+i+j\in S$. The vertices $x+i+j$ are
+distinct, so subdividing each edge of this graph gives a subgraph of the snake.
+The graph is therefore a forest, on $9-r$ vertices, and a forest with $q\ge1$
+edges has at least $q+1$ non-isolated vertices.
+
+(iii) If $r=0$ then (i) gives $2q=18-e$, so $q\ge9$, against (ii). Suppose $x$ and
+$y=x+d$ both have $r=1$. Then $t=0$, and (i) shows that $e$ is even at both, so
+$e(x)=e(y)=0$. For $i\ne d$ the vertices $x+i$ and $y+i$ are adjacent interior
+snake vertices. The other snake neighbour of $x+i$ is some $x+i+j$ with $j\neq d$,
+whose two snake neighbours are $x+i$ and $x+j$; similarly at $y$. All these
+vertices have both their snake neighbours in the same finite set, so $S$ contains a cycle.
+
+(iv) Among the eight other directions, $x$ has $r-1$ and $y$ has $k-1$ exterior
+ones, with $\ell(xy)$ in common; this gives the lower bound and $\ell(xy)\le k-1$.
+If the square on $x,y,x+i$ lies in $T$ then $x+i$ has two exterior neighbours.
+Hence only the $h$ neighbours of exterior degree at least two take part.
+\end{proof}
+
+\section{Exterior squares at a common corner}\label{sec:two}
+
+Let $x\in T$ have $r=2$, with exterior neighbours $x+a$ and $x+b$ (its
+\emph{companions}) and \emph{opposite corner} $c=x+a+b$. The other seven directions
+$i$ from $x$ are called \emph{base} directions; they have $x+i\in S$.
+
+\begin{lemma}\label{lem:two}
+Let $r(x)=2$.
+\begin{enumerate}[label=\textup{(\roman*)},leftmargin=2.4em,itemsep=1pt]
+ \item $(e,q)=(0,0)$ and $(e,q,t)=(1,0,0)$ do not occur.
+ \item At most two vertices $x$ have $(e,q,t)=(0,1,0)$. We say these have \emph{type $A$}.
+ \item If $(e,q,t)=(0,1,1)$ then $r(c)\ge7$ and $K$ is $\{2,4\}$ or $\{3,3\}$.
+ \item If $(e,q,t)=(1,0,1)$ then $r(c)\ge8$ and $K=\{2,3\}$.
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+If $i$ is a base direction in no square counted by $q$, then the only possible snake
+neighbours of $x+i$ are $x+i+a$ and $x+i+b$. If $x+i$ is also interior, both lie in
+$S$, and then $c+i\in T$, since otherwise $S$ contains a 4-cycle. Call such an $i$
+\emph{generic}.
+
+\emph{$(e,q)=(0,0)$.} All seven base directions are generic. A snake neighbour of
+$x+i+a$ other than $x+i$ has the form $x+i+a+j$ with $j$ a base direction, and its two
+snake neighbours are then $x+i+a$ and $x+j+a$. The same holds for $b$. So the 7
+vertices $x+i$, the 14 vertices $x+i+a,x+i+b$ and at most 14 more are closed under
+taking snake neighbours. As the snake is connected, $|S|\le35$, a contradiction.
+
+\emph{$(e,q)=(0,1)$.} Let $\{i,j\}$ be the pair counted by $q$. The other five base
+directions are generic, and each of $x+i$ and $x+j$ has exactly one of its
+neighbours in directions $a,b$ in $S$; let that neighbour of $x+i$ be $x+i+\sigma$.
+If $c\in T$, then $c$ has at least $2+5=7$ exterior neighbours, and $t=1$. By
+Lemma~\ref{lem:local}(i) the two elements of $K$ sum to 6. Both are at least 2, since each
+companion is adjacent to $x$ and $c$. This proves (iii). If $c\in S$, then $t=0$ and the only
+possible snake neighbours of $c$ are $c+i$ and $c+j$. If both are in $S$, then
+$c+i$, $x+i+\sigma$, $x+i$, $x+i+j$, $x+j$ and their counterparts close an 8-cycle. So $c$
+is an endpoint with one snake neighbour, say $c+i$, and the snake begins
+$c,\;c+i,\;x+i+\sigma,\;x+i$. Its second and third steps are in the directions $a,b$ in some order,
+so this endpoint determines $x=c+a+b$. There are two endpoints, which proves (ii).
+
+\emph{$(e,q)=(1,0)$.} Six base directions are generic; let $x+i$ be the endpoint. It
+has one snake neighbour $x+i+\sigma$ with $\sigma\in\{a,b\}$. If $c\in T$ then $r(c)\ge2+6$, and
+Lemma~\ref{lem:local}(i) gives $K$ sum 5, so $K=\{2,3\}$. If $c\in S$, its only possible snake
+neighbour is $c+i$, so $c$ is the other endpoint and the whole snake is
+$c,\;c+i,\;x+i+\sigma,\;x+i$, which is absurd.
+\end{proof}
+
+In cases (iii) and (iv) we say $x$ \emph{owns} the square $\{x,x+a,x+b,c\}$, and call
+$x$ an \emph{unmarked} or \emph{marked owner}. The opposite corner has exterior degree
+at least 7 and the companions at most 4, so no square has two owners.
+
+\begin{lemma}[Port separation]\label{lem:sep}
+Let $x$ and $x'$ be different owners with the same opposite corner $c$. If $x$ is
+unmarked, then $x$ and $x'$ have no common companion.
+\end{lemma}
+\begin{proof}
+Suppose $c+a$ is a common companion, so $x=c+a+b$ and $x'=c+a+j$ with $a,b,j$ distinct.
+Let $v=c+a+b+j$ (Figure~\ref{fig:sep}). Then $v=x+j$ with $j$ a base direction at $x$, so $v\in S$,
+and $v$ is interior because $x$ is unmarked. Two neighbours of $v$ are $x$ and $x'$, both in $T$. Its
+remaining neighbours are $v+a$ and the vertices $v+k$ with $k\notin\{a,b,j\}$. If $v+k\in S$, then the pair
+$\{j,k\}$ is counted by $q(x)$ and the pair $\{b,k\}$ by $q(x')$. Since $q(x)=1$, at most one
+$k$ occurs. As $v$ has two snake neighbours, $w=v+k\in S$ for exactly one such $k$.
+Hence $q(x')\ge1$, and $x'$ is not marked. Now $k$ is a base direction at both owners, so $x+k$ and
+$x'+k$ lie in $S$. But then $w$ has three snake neighbours, $v$, $x+k$ and $x'+k$.
+\end{proof}
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[scale=1]
+ \begin{scope}
+  \node[T,label={[lab,label distance=3pt]left:$x$}] (x) at (0,0) {};
+  \node[T,label={[lab]below right:$x+a$}] (xa) at (1.9,0) {};
+  \node[T,label={[lab]above left:$x+b$}] (xb) at (0,1.9) {};
+  \node[T,label={[lab,label distance=3pt]right:$c$}] (c) at (1.9,1.9) {};
+  \draw[ce] (x)--(xa)--(c)--(xb)--(x);
+  \foreach \a in {35,60,85}{\draw[draw=ext,line width=.8pt] (c)--+(\a:.55);}
+  \foreach \a in {215,240,265}{\draw[draw=snake,line width=.8pt] (x)--+(\a:.55);}
+  \node[lab,align=center] at (.95,.95) {owned\\square};
+  \node[lab,align=center] at (.95,-1.15) {owner $x$: $r=2$;\quad corner $c$: $r\ge7$};
+ \end{scope}
+ \begin{scope}[shift={(5.6,-.1)}]
+  \coordinate (A) at (2.1,0);\coordinate (Bb) at (0,1.9);\coordinate (J) at (.85,.62);
+  \node[T,label={[lab]below left:$c$}] (c) at (0,0) {};
+  \node[T,label={[lab]below right:$c+a$}] (ca) at (A) {};
+  \node[T,label={[lab]left:$c+b$}] (cb) at (Bb) {};
+  \node[T] (cj) at (J) {};
+  \node[T,label={[lab]below right=-1pt:$x$}] (x) at ($(A)+(Bb)$) {};
+  \node[T,label={[lab]below right=-1pt:$x'$}] (xp) at ($(A)+(J)$) {};
+  \node[S,label={[lab]above right:$v$}] (v) at ($(A)+(Bb)+(J)$) {};
+  \node[circle,draw=mute,fill=white,inner sep=0pt,minimum size=5pt] (bj) at ($(Bb)+(J)$) {};
+  \draw[ce] (c)--(ca)--(x)--(cb)--(c) (c)--(cj)--(xp)--(ca) (cj)--($(Bb)+(J)$)--(cb) ($(Bb)+(J)$)--(v) (x)--(v)--(xp);
+  \node[S,label={[lab]above right:$w=v+k$}] (w) at (5.3,3.3) {};
+  \node[S,label={[lab]above left=-1pt:$x+k$}] (xk) at (5.3,2.1) {};
+  \node[S,label={[lab]below:$x'+k$}] (xpk) at (5.3,1.0) {};
+  \draw[se] (v)--(w) (w)--(xk);
+  \draw[se] (w) to[out=-25,in=25,looseness=1.5] (xpk);
+  \draw[ce,dashed] (x)--(xk) (xp)--(xpk);
+  \node[lab,align=center] at (2.9,-.95) {a shared companion $c+a$ gives $w$ three snake neighbours};
+ \end{scope}
+\end{tikzpicture}
+\caption{Left: an owned square. Right: the contradiction in Lemma~\ref{lem:sep}.}
+\label{fig:sep}
+\end{figure}
+
+For a statement $P$ let $\ind P$ be $1$ if $P$ holds and $0$ otherwise. At a vertex of $T$ let $u$ and $z$
+indicate an unmarked and a marked owner, and let $u_{33}$ indicate an unmarked owner with $K=\{3,3\}$. Define
+\begin{align*}
+ G_1&=u_{33}-\ind{r\ge7}\min(t,\lfloor n_3/2\rfloor), &
+ G_3&=2u+z-\ind{r\ge7}\min(2t,\,n_2+n_3+n_4),\\
+ G_2&=z-\ind{r\ge8}\min(t,\,n_2,\,2n_3), &
+ G_4&=4u_{33}+z-\ind{r\ge7}\,2n_3,\\
+ G_5&=\rlap{$(u+z)\ind{n_2>0}-\ind{r=2,\ t=1,\ n_2>0,\ \max K\ge7}.$}
+\end{align*}
+
+\begin{proposition}\label{prop:G}
+$\sum_{x\in T}G_i(x)\le0$ for $i=1,\dots,5$.
+\end{proposition}
+\begin{proof}
+Group the owners by opposite corner $c$. Their squares are distinct squares at $c$ inside $T$, so there are at most
+$t(c)$ of them. By Lemma~\ref{lem:sep} an unmarked owner shares neither companion with any
+other owner at $c$. A marked owner has a companion of exterior degree 2, whose only exterior neighbours
+are $c$ and the owner, so it is not shared. Its other companion has exterior degree 3 and serves at
+most two owners. Count the neighbours of $c$ used: each $\{3,3\}$ owner uses two of degree 3, which gives $G_1$; marked
+owners use distinct ones of degree 2, and one of degree 3 for every two owners, which gives $G_2$; every unmarked owner uses two
+of degree 2, 3 or 4 and every marked owner a further one of degree 2, which gives $G_3$; and counting only those of degree 3
+gives $G_4$. For $G_5$, send an owner with $n_2>0$ to its companion $y$ of degree 2. Then $t(y)=1$, and the
+neighbours of $y$ are the owner, of degree 2, and $c$, of degree at least 7. So $y$ determines the owner.
+\end{proof}
+
+\section{Transport across a three-dimensional face}\label{sec:closure}
+
+We call $x\in T$ a \emph{source} if $(r,e,q,t)=(3,0,0,0)$. Let $I=\{a,b,c\}$ be its exterior directions, $J$ the other
+six, and $y=x+a+b+c$ the vertex opposite $x$ in the face spanned by $I$. For $i\in I$ put $d_i=y+i$, the
+\emph{diagonal} vertex that misses direction $i$ (Figure~\ref{fig:face}).
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[scale=1]
+ \begin{scope}
+  \coordinate (A) at (2,0);\coordinate (B) at (0,1.9);\coordinate (C) at (.9,.65);
+  \node[T,label={[lab]below left:$x$}] (x) at (0,0) {};
+  \node[T] (a) at (A) {};\node[T] (b) at (B) {};\node[T] (c) at (C) {};
+  \node[S,label={[lab]above left=-2pt:$d_c$}] (dc) at ($(A)+(B)$) {};
+  \node[S,label={[lab]right:$d_b$}] (db) at ($(A)+(C)$) {};
+  \node[S,label={[lab]above left:$d_a$}] (da) at ($(B)+(C)$) {};
+  \node[T,label={[lab]above right:$y$}] (y) at ($(A)+(B)+(C)$) {};
+  \draw[ce] (x)--(a)--(dc)--(b)--(x)--(c)--(db)--(a) (c)--(da)--(b) (da)--(y)--(db) (dc)--(y);
+  \node[lab] at (1.4,-.85) {the face at a source $x$};
+ \end{scope}
+ \begin{scope}[shift={(5.1,0)}]
+  \coordinate (A) at (2,0);\coordinate (B) at (0,1.9);\coordinate (C) at (.9,.65);
+  \node[S,label={[lab]below left:$x+j$}] (x) at (0,0) {};
+  \node[S] (a) at (A) {};\node[T] (b) at (B) {};\node[S] (c) at (C) {};
+  \node[S,label={[lab]below left=-1pt:$d_c+j$}] (dc) at ($(A)+(B)$) {};
+  \node[T] (db) at ($(A)+(C)$) {};
+  \node[S,label={[lab]above:$d_a+j$}] (da) at ($(B)+(C)$) {};
+  \node[T,label={[lab]above right:$y+j$}] (y) at ($(A)+(B)+(C)$) {};
+  \draw[ce] (x)--(a)--(dc)--(b)--(x)--(c)--(db)--(a) (c)--(da)--(b) (da)--(y)--(db) (dc)--(y);
+  \draw[se] (dc)--(a)--(x)--(c)--(da);
+  \foreach \p in {dc,a,x,c,da}{\node[S] at (\p) {};}
+  \node[lab] at (1.4,-.85) {its copy in direction $j$ (double)};
+ \end{scope}
+ \begin{scope}[shift={(10.3,.2)}]
+  \foreach \m/\v/\y in {3/1/0,4/2/.62,5/5/1.24}{
+    \fill[snake!75] (0,\y) rectangle ({.36*\v},{\y+.36});
+    \node[lab,left] at (-.1,{\y+.18}) {$m=\m$};
+    \node[lab,right] at ({.36*\v},{\y+.18}) {\v};}
+  \draw (0,-.1)--(0,1.75);
+  \node[lab,align=center] at (.7,-1.05) {sources opposite\\one vertex $y$, at most};
+ \end{scope}
+\end{tikzpicture}
+\caption{Transport from a source $x$ to the opposite vertex $y$. In the middle picture the missing vertex is $x+j+b$, and
+the thick path joins $d_c+j$ to $d_a+j$.}
+\label{fig:face}
+\end{figure}
+
+\begin{lemma}\label{lem:face}
+Let $x$ be a source. Then $y\in T$, the three vertices $d_i$ are in $S$, and the directions $a,b,c$ occur in no square counted by $q(y)$.
+Moreover $3\le r(y)\le6$, and at most two sources have $r(y)=3$.
+\end{lemma}
+\begin{proof}
+Since $t(x)=0$, the $d_i$ are in $S$; they are the neighbours $y+i$ of $y$, and $y$ would have three snake neighbours if it were in
+$S$. So $y\in T$ and $r(y)\le6$. Let $j\in J$. As $q(x)=0$ and $x+j$ is interior, exactly two of the three
+vertices $x+j+i$ are in $S$. Say $x+j+i_0$ is the one in $T$. Then $d_{i_0}+j\in T$, since it is adjacent to both of the others and would close a
+4-cycle. For $i\ne i_0$, the vertex $d_i+j$ is adjacent to $d_i$ and to exactly one of these two
+snake vertices, so
+\begin{equation}\label{eq:hit}
+ d_i+j\in S\ \Longrightarrow\ y+j\in T ,
+\end{equation}
+because $d_i+j$ already has two snake neighbours. The fourth corner of the square at $y$ in directions $i,i'\in I$ is in
+$T$, and by \eqref{eq:hit} no square at $y$ in directions $i\in I$, $j\in J$ is counted by $q(y)$. This proves the statement about directions.
+
+Say $j$ is \emph{hit} by $d_i$ if $d_i+j\in S$. All snake neighbours of $d_i$ are of this form. The three diagonals have the same
+parity, so at most one is an endpoint, and there are $6-\varepsilon$ hits in total with $\varepsilon\in\{0,1\}$. Each $j$ is hit at most twice. If
+it is hit by $d_i$ and $d_{i'}$, then $S$ contains a 6-edge path from $d_i$ to $d_{i'}$ through $x+j$. These paths are internally disjoint
+for different $j$, so at most two directions are double; three would give a cycle. Hence at least $4-\varepsilon$ directions are hit, and
+$r(y)\ge4-\varepsilon$ by~\eqref{eq:hit}.
+
+If $r(y)=3$, then $\varepsilon=1$ and there are two double directions and one single. The endpoint $d_i$ lies on a double path, since otherwise both double paths
+would join the other two diagonals and form a cycle. The snake therefore starts at $d_i=x+i'+i''$ along that path, with steps in directions
+$j,i',i'',\dots$ for a suitable naming of $\{i',i''\}=I\setminus\{i\}$. The second and third steps recover $x=d_i+i'+i''$ from the endpoint, so there are at most two such $x$.
+\end{proof}
+
+For $y\in T$ put $m(y)=9-r$ if $q=0$ and $m(y)=\max(0,8-r-q)$ otherwise, and set
+\[
+ \capa(y)=1,\,2,\,5\quad\text{for } m(y)=3,\,4,\,5\text{ if }4\le r(y)\le6,\qquad \capa(y)=0\ \text{otherwise.}
+\]
+
+\begin{proposition}\label{prop:closure}
+If $P(x)$ indicates that $x$ is a source, then $\sum_{x\in T}\bigl(P(x)-\capa(x)\bigr)\le2$.
+\end{proposition}
+\begin{proof}
+By Lemma~\ref{lem:face} it is enough to show that at most $\capa(y)$ sources are opposite a vertex $y$ with $4\le r(y)\le6$.
+Such a source is $y+a+b+c$ for a triple $\{a,b,c\}$ of directions from $y$ into $S$ that occur in no square counted by $q(y)$. By
+Lemma~\ref{lem:local}(ii) there are at most $m=m(y)\le5$ such directions.
+
+We claim that among the four triples inside a set $D$ of four directions, at most two give sources. Let $I\subset D$ give the source
+$x$, and let $D\setminus I=\{j\}$. The other three triples of $D$ give the vertices $x+j+i$ with $i\in I$. As $x+j$ is an interior
+snake vertex and $q(x)=0$, exactly one of these three is in $T$. Sources are in $T$, so at most one other triple gives a source.
+
+If $N$ triples give sources, count pairs (source triple, four-set containing it): $(m-3)N\le2\binom m4$. So $N\le2$ for
+$m=4$ and $N\le5$ for $m=5$, and clearly $N\le1$ for $m=3$ and $N=0$ for $m<3$.
+\end{proof}
+
+\section{The certificate}\label{sec:cert}
+
+We need one more family of inequalities. For $x\in T$ and $k\ge2$ with $n_k>0$, let $\Lambda_k(x)$ be the sum of $\ell(xy)$ over the exterior neighbours
+$y$ with $r(y)=k$, and put $o=h-n_k$. Then $L_k(x)\le\Lambda_k(x)\le U_k(x)$, where
+\begin{align*}
+ L_k&=\max\bigl(0,\ t-\tbinom{o}{2},\ 2t-o(h-1),\ n_k(r+k-10)\bigr),\\
+ U_k&=\min\bigl(2t,\ n_k(h-1),\ n_k(k-1),\ t+\tbinom{n_k}{2}\bigr).
+\end{align*}
+To see this, regard the $t$ squares at $x$ as edges of a graph on its $h$ neighbours of exterior degree at least two. Then
+$\Lambda_k$ is a sum of vertex degrees over $n_k$ of these, and the bounds follow from Lemma~\ref{lem:local}(iv). Put $L_k=U_k=0$ if $n_k=0$. Each edge of $T$ between exterior
+degrees $a$ and $b$ contributes the same $\ell$ from either end, so for $a\neq b$
+\begin{equation}\label{eq:interval}
+ I_{ab}:=\ind{r=a}L_b-\ind{r=b}U_a\qquad\text{satisfies}\qquad\sum_{x\in T}I_{ab}(x)\le0 .
+\end{equation}
+
+\begin{definition}
+An \emph{admissible profile} is a tuple $(r,K,e,q,t)$ of integers, with $1\le r\le9$, $K$ a multiset of $r$ elements of $\{1,\dots,9\}$ and $e\in\{0,1\}$, such that
+\begin{itemize}[leftmargin=3.2em,itemsep=1pt]
+ \item[(P1)] $(r,K)\ne(1,\{1\})$;
+ \item[(P2)] the identity in Lemma~\ref{lem:local}(i) holds;
+ \item[(P3)] $0\le q\le\max(0,8-r)$;
+ \item[(P4)] $0\le t\le\binom h2$, the bounds in Lemma~\ref{lem:local}(iv) are consistent for each $k\in K$, and $2t$ lies
+ between the sum of the lower and the sum of the upper bounds;
+ \item[(P5)] if $r=2$, the restrictions on $(e,q,t)$ and $K$ in Lemma~\ref{lem:two}(i), (iii), (iv) hold.
+\end{itemize}
+\end{definition}
+
+By the lemmas above, every $x\in T$ has an admissible profile. Let $w(r,k)=-w(k,r)$ be the antisymmetric function whose nonzero values
+with $r<k$ are in Table~\ref{tab:w}, and let $A$ indicate type $A$.
+
+\begin{table}[ht]
+\centering\small
+\setlength{\tabcolsep}{5pt}
+\begin{tabular}{@{}c|rrrrrrr@{}}
+\toprule
+$r\backslash k$&2&3&4&5&6&7&8\\\midrule
+1&38&$-234$&$-476$&672&&1578&\\
+2&&$-272$&$-544$&$-506$&&&\\
+3&&&$-272$&$-544$&$-506$&$-468$&$-800$\\
+4&&&&$-272$&$-544$&$-136$&$-408$\\
+\bottomrule
+\end{tabular}
+\caption{The weights $w(r,k)$ for $r<k$. Blank entries, and all others, are zero.}
+\label{tab:w}
+\end{table}
+
+\begin{proposition}\label{prop:cert}
+Every admissible profile satisfies
+\begin{equation}\label{eq:cert}
+\begin{aligned}
+ 220\,(P-\capa)\ \ge\ &6628-2136\,r-1178\,e-906\,q+136\,M+\sum_{k\in K}w(r,k)-1450\,A\\
+ &-280\,G_1-272\,G_2-265\,G_3-70\,G_4-323\,G_5\\
+ &-408\,I_{26}-160\,I_{32}-86\,I_{39}-33\,I_{75}-370\,I_{83}.
+\end{aligned}
+\end{equation}
+\end{proposition}
+\begin{proof}
+This is a finite check in integer arithmetic. There are 31{,}454 admissible profiles, and the minimum of the left side minus
+the right side is nonnegative for each $r$ (Figure~\ref{fig:cert}). The ancillary file \texttt{verify\_certificate.py}
+repeats the check in about a second, and the Lean proof verifies it independently.
+\end{proof}
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}
+ \foreach \r/\n/\lbl/\g in {1/7/{7}/0,2/67/{67}/0,3/334/{334}/0,4/978/{978}/0,5/2229/{2229}/620,6/4370/{4370}/1300,7/7300/{7300}/0,8/8383/{8383}/0,9/7786/{7786}/1795}{
+  \fill[snake!75] ({\r*1.12-.36},0) rectangle ({\r*1.12+.36},{\n*.00034});
+  \node[lab,above] at ({\r*1.12},{\n*.00034}) {\lbl};
+  \node[lab] at ({\r*1.12},-.28) {\r};
+  \node[lab,text=ext!80!black] at ({\r*1.12},-.72) {\g};}
+ \draw (.55,0)--(10.65,0);
+ \node[lab,left] at (.5,-.28) {$r$};
+ \node[lab,left,text=ext!80!black] at (.5,-.72) {minimum gap};
+ \node[lab,left,align=right] at (.5,1.3) {admissible\\profiles};
+\end{tikzpicture}
+\caption{The finite check, by exterior degree $r$. The gap is the left side minus the right side of~\eqref{eq:cert}; a negative value
+anywhere would break the proof.}
+\label{fig:cert}
+\end{figure}
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}]
+A snake with more than 240 edges contains one with 241 edges, and so a set $S$ as above. Sum \eqref{eq:cert} over $x\in T$. The terms
+$w(r(x),r(y))$ cancel in pairs along the edges $xy$ of $T$. The sums of the $G_i$ and $I_{ab}$ are at most zero by
+Proposition~\ref{prop:G} and \eqref{eq:interval}, and $\sum A\le2$ by Lemma~\ref{lem:two}(ii). With Lemma~\ref{lem:moments} the right side is at least
+\[
+ 6628\cdot270-2136\cdot734-1178\cdot16-906\cdot240+136\cdot172-1450\cdot2=5940 .
+\]
+By Proposition~\ref{prop:closure} the left side is at most $220\cdot2=440$. This is a contradiction. The lower bound is the snake of~\cite{orland}.
+\end{proof}
+
+The weights were found by linear programming and then scaled to integers. The proof does not depend on how they were found.
+The argument says nothing about which value in the range $191\le s(9)\le240$ is correct.
+
+\section{Formal verification}\label{sec:lean}
+
+The upper bound is formalized in Lean~4~\cite{lean} with Mathlib~\cite{mathlib}. The formal statement takes an injective sequence of $L+1$ Boolean
+vectors of length nine, in which two entries are at Hamming distance one exactly when their indices are consecutive, and concludes
+$L\le240$. It uses only the standard axioms \lean{propext}, \lean{Classical.choice} and \lean{Quot.sound}. Table~\ref{tab:lean} matches the
+main steps to Lean declarations. The formal proof reuses and adapts modules from Leaps in Bounds~\cite{lib} for the basic complement counts. Some
+individual steps are argued differently there.
+
+\begin{table}[ht]
+\centering\small
+\begin{tabular}{@{}ll@{}}
+\toprule
+This paper & Lean declaration (namespace \lean{Snake240})\\\midrule
+Theorem~\ref{thm:main}, upper bound & \lean{snake\_9\_upper}\\
+Lemma~\ref{lem:moments} & \lean{pooled\_all\_moments}\\
+Lemma~\ref{lem:local}(i), (iii) & \lean{actual\_directional\_balance}, \lean{no\_adjacent\_leaves}\\
+Lemma~\ref{lem:two}(ii) & \lean{actual\_A\_sum}\\
+Lemma~\ref{lem:sep} & \lean{common\_opposite\_unmarked\_disjoint}\\
+Proposition~\ref{prop:G} & \lean{actualG1234\_sum}, \lean{actualG5\_sum}\\
+Four-direction claim in Proposition~\ref{prop:closure} & \lean{pure\_four\_overlap}\\
+Proposition~\ref{prop:closure} & \lean{actualClosure\_sum}\\
+Inequality~\eqref{eq:interval} & \lean{actual\_interval\_cut}\\
+Every $x\in T$ has an admissible profile & \lean{actual\_localOK}\\
+Proposition~\ref{prop:cert} & \lean{universal\_gap}\\
+\bottomrule
+\end{tabular}
+\caption{Correspondence with the formal proof.}
+\label{tab:lean}
+\end{table}
+
+The result is registered in Palomar, a registry of Lean-verified results~\cite{palomar}, as version~1 of
+\begin{center}\texttt{PALOMAR-2026-12-19-000064}.\end{center}
+Palomar
+checked that the proof establishes the stated theorem, using Lean's kernel and the independent kernels NanoDa and con-ron.
+Its automated review identified no problems. Neither step is human peer review. The registered source is the
+repository and commit
+\begin{center}
+\url{https://github.com/jfairfaxball-348/snake-in-a-box},\\
+\texttt{c82539f1b4ab08151f05191d321646c2e4a8e94e}.
+\end{center}
+
+\subsection*{Use of AI tools}
+This work made substantial use of AI tools under the author's direction. OpenAI's ChatGPT was used to develop the proof, find
+the certificate, write the Lean formalization and checking code, and audit the results. Anthropic's Claude was used to draft this
+manuscript and its figures, to recheck the written argument, and to write the ancillary checker. The author takes
+responsibility for the content.
+
+\subsection*{Acknowledgements}
+The author thanks Katsutoshi Hashimoto, Daniel Munro and the contributors to Leaps in Bounds, whose public work this paper builds on, and the Lean, Mathlib and Palomar communities.
+
+\begin{thebibliography}{99}
+\bibitem{hashimoto} K.~Hashimoto, \emph{Complement-shell inequalities, coupled Terwilliger semidefinite hierarchies, and closed-form upper bounds for snakes and coils in hypercubes}, preprint, Zenodo, 2026. \url{https://doi.org/10.5281/zenodo.24916160}.
+\bibitem{huang} H.~Huang, \emph{Induced subgraphs of hypercubes and a proof of the Sensitivity Conjecture}, Ann. of Math. (2) \textbf{190} (2019), 949--955.
+\bibitem{kautz} W.~H. Kautz, \emph{Unit-distance error-checking codes}, IRE Trans. Electronic Computers \textbf{EC-7} (1958), 179--180.
+\bibitem{lib} Leaps in Bounds, \emph{Snake-in-the-box $s(9)$}, \url{https://leapsinbounds.org/constants/snake-in-the-box-9/}, accessed 19 December 2026.
+\bibitem{mathlib} The mathlib Community, \emph{The Lean mathematical library}, in: Proc. 9th ACM SIGPLAN Int. Conf. on Certified Programs and Proofs (CPP 2020), ACM, 2020, 367--381.
+\bibitem{lean} L.~de Moura and S.~Ullrich, \emph{The Lean 4 theorem prover and programming language}, in: Automated Deduction -- CADE 28, Lecture Notes in Comput. Sci. \textbf{12699}, Springer, 2021, 625--635.
+\bibitem{orland} P.~Orland, L.~Fagan, M.~Tarquini, D.~Passaro, M.~Manko, E.~Heyes, A.~Gruen, G.~Butbaia, J.~Tan and S.~Gukov, \emph{New snake-in-the-box records via snakepit surgery and learned construction}, preprint, arXiv:2607.15270, 2026.
+\bibitem{op} P.~R.~J. \"Osterg{\aa}rd and V.~H. Pettersson, \emph{Exhaustive search for snake-in-the-box codes}, Graphs Combin. \textbf{31} (2015), 1019--1028.
+\bibitem{palomar} Palomar, \emph{A 240-edge upper bound for snakes in the nine-dimensional hypercube}, registry entry PALOMAR-2026-12-19-000064, version 1, 2026. \url{https://palomar-registry.org/entry?id=PALOMAR-2026-12-19-000064&version=1}.
+\bibitem{taylor} T.~Taylor, \emph{Constructing longer snakes and improved asymptotic bounds in hypercubes}, preprint, arXiv:2609.27483, 2026.
+\end{thebibliography}
+\end{document}
