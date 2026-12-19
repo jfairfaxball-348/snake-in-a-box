@@ -2,7 +2,7 @@
 
 **Repository:** https://github.com/jfairfaxball-348/snake-in-a-box
 
-**Start from:** branch `claude/hopeful-bohr-v0xr3q` at its head (the S030 commit). The ancestry is S030 → `da9c63c` (S029) → `0234178` (S028) → `a53d753` (S027).
+**Start from:** `main` (identical to branch `claude/hopeful-bohr-v0xr3q`) at merge commit `b0622e1` or later, which contains S030 (`7194322`). The ancestry is S030 → `da9c63c` (S029) → `0234178` (S028) → `a53d753` (S027).
 
 Do not touch any of the following:
 - `main`;
@@ -10,7 +10,7 @@ Do not touch any of the following:
 - `LICENSE`;
 - the frozen S009 <=240 proof, its metadata or the Palomar package.
 
-Palomar registration and the arXiv submission of the upper-bound paper are pending. Keep this work off `main` until the owner approves a merge.
+The upper bound is registered in Palomar (PALOMAR-2026-12-19-000064, version 1, from commit `c82539f`); the paper is in `papers/240-upper-bound-proof/`. On 19 December 2026 the owner approved merging the S027–S030 workstream into `main`, so `main` and `claude/hopeful-bohr-v0xr3q` now point to the same commit. Develop on this session's branch and merge into `main` only with the owner's approval. No external submission (arXiv or other) without the owner's approval.
 
 **Read first:**
 - `AGENTS.md`, especially the S027 and S028 owner instructions and compute rules.
