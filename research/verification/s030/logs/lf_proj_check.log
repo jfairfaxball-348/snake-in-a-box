@@ -1,0 +1,3 @@
+Q3: linear forests with V>=1: 172; (forest, direction) pairs with c>=1 checked: 282; violations: 0
+Q4: linear forests with V>=1: 14910; (forest, direction) pairs with c>=1 checked: 38216; violations: 0
+Q5: linear forests with V>=11: 27623180; (forest, direction) pairs with c>=1 checked: 113097890; violations: 0

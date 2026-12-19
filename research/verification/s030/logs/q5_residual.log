@@ -1,0 +1,44 @@
+Lemma 3.3 (square residual in Q4): x=0000, y=1100, O={1000,0100} or {1000,0100,w}, w even; odd defect budget sum(2-deg) <= 0 or 1
+  w=-  budget<=0 : configurations satisfying all hypotheses = 0
+  w=-  budget<=1 : configurations satisfying all hypotheses = 0
+  w=1010  budget<=0 : configurations satisfying all hypotheses = 0
+  w=1010  budget<=1 : configurations satisfying all hypotheses = 0
+  w=0110  budget<=0 : configurations satisfying all hypotheses = 0
+  w=0110  budget<=1 : configurations satisfying all hypotheses = 0
+  w=1001  budget<=0 : configurations satisfying all hypotheses = 0
+  w=1001  budget<=1 : configurations satisfying all hypotheses = 0
+  w=0101  budget<=0 : configurations satisfying all hypotheses = 0
+  w=0101  budget<=1 : configurations satisfying all hypotheses = 0
+  w=0011  budget<=0 : configurations satisfying all hypotheses = 0
+  w=0011  budget<=1 : configurations satisfying all hypotheses = 0
+  w=1111  budget<=0 : configurations satisfying all hypotheses = 0
+  w=1111  budget<=1 : configurations satisfying all hypotheses = 0
+Direct lift test (independent): induced LFs T of Q5 from these residuals, by (|T|, components)
+  w=- : [((16, 4), 8), ((16, 6), 4)]
+  w=1010 : [((15, 3), 4), ((15, 4), 6), ((15, 5), 2), ((15, 6), 2)]
+  w=0110 : [((15, 3), 4), ((15, 4), 6), ((15, 5), 2), ((15, 6), 2)]
+  w=1001 : [((15, 3), 4), ((15, 4), 6), ((15, 5), 2), ((15, 6), 2)]
+  w=0101 : [((15, 3), 4), ((15, 4), 6), ((15, 5), 2), ((15, 6), 2)]
+  w=0011 : [((15, 4), 8), ((15, 5), 8), ((15, 6), 4)]
+  w=1111 : [((15, 4), 8), ((15, 5), 8), ((15, 6), 4)]
+Lemma 3.4 (single-crossing residual in Q4): x=0000, O={1000,0100}, all even vertices in P
+  direct lift test: induced LFs of Q5 by (|T|, components): [((15, 4), 48), ((15, 5), 28), ((15, 6), 8), ((15, 7), 12)]
+  labellings satisfying the local hypotheses of the hand proof (2+2 rule): 0
+Hand-proof cross-check: labellings surviving the LOCAL rules only (own-half degree <= 2, crossing rule,
+weighted odd defect budget <= 1), before any acyclicity test; each listed survivor must have a glued cycle.
+  w=-: 8 local survivors
+     F\X=['0010', '0101', '0111', '1001', '1010', '1110'] G\X=['0001', '0011', '0110', '1011', '1101', '1111']  glued acyclic=False
+     F\X=['0010', '0101', '0110', '1001', '1011', '1110'] G\X=['0001', '0011', '0111', '1010', '1101', '1111']  glued acyclic=False
+     F\X=['0010', '0011', '0111', '1001', '1110', '1111'] G\X=['0001', '0101', '0110', '1010', '1011', '1101']  glued acyclic=False
+     F\X=['0010', '0011', '0101', '1011', '1110', '1111'] G\X=['0001', '0110', '0111', '1001', '1010', '1101']  glued acyclic=False
+     F\X=['0001', '0110', '0111', '1001', '1010', '1101'] G\X=['0010', '0011', '0101', '1011', '1110', '1111']  glued acyclic=False
+     F\X=['0001', '0101', '0110', '1010', '1011', '1101'] G\X=['0010', '0011', '0111', '1001', '1110', '1111']  glued acyclic=False
+     F\X=['0001', '0011', '0111', '1010', '1101', '1111'] G\X=['0010', '0101', '0110', '1001', '1011', '1110']  glued acyclic=False
+     F\X=['0001', '0011', '0110', '1011', '1101', '1111'] G\X=['0010', '0101', '0111', '1001', '1010', '1110']  glued acyclic=False
+  w=0011: 0 local survivors
+  w=1010: 4 local survivors
+     F\X=['0010', '0101', '0110', '1001', '1011', '1110'] G\X=['0001', '0011', '0111', '1101', '1111']  glued acyclic=False
+     F\X=['0010', '0011', '0101', '1011', '1110', '1111'] G\X=['0001', '0110', '0111', '1001', '1101']  glued acyclic=False
+     F\X=['0001', '0110', '0111', '1001', '1101'] G\X=['0010', '0011', '0101', '1011', '1110', '1111']  glued acyclic=False
+     F\X=['0001', '0011', '0111', '1101', '1111'] G\X=['0010', '0101', '0110', '1001', '1011', '1110']  glued acyclic=False
+  orbits of w under the stabiliser of {x,y} and {o,o'} (order 8): [['1010', '0110', '1001', '0101'], ['0011', '1111']]

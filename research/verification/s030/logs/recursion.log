@@ -1,0 +1,21 @@
+S030 projection recursion R_n(k) (vertices).  Columns k = 1..8.
+Literature / earlier values for comparison: Lambda4 = 8 (k<=4); Lambda5 = 14,14,15,16,15,16,15,16 (S029, computer-assisted; k<=3 by hand in S030); Lambda6(1) = 27, Lambda7(1) = 51, Lambda8(1) = 99 (exhaustive literature); snakepit maxima (Orland et al. App. D): 26 edges in Q6, 52 edges in Q7 (k_min 1 and 4).
+
+A: Huang only from Q4 (U_4 = 8; U_3 exact)
+  R_5(k) = [15, 16, 16, 16, 16, 16, 15, 15]   (Huang 2^(n-1) = 16)
+  R_6(k) = [29, 30, 31, 32, 32, 32, 32, 32]   (Huang 2^(n-1) = 32)
+  R_7(k) = [59, 60, 61, 61, 62, 63, 64, 64]   (Huang 2^(n-1) = 64)
+  R_8(k) = [122, 122, 122, 122, 123, 124, 125, 125]   (Huang 2^(n-1) = 128)
+  R_9(k) = [251, 251, 251, 251, 251, 251, 251, 251]   (Huang 2^(n-1) = 256)
+
+B: exact Q4 and Q5 tables as input to Q5->Q6; then recursion
+  R_6(k) = [29, 30, 31, 32, 31, 32, 31, 32]   (Huang 2^(n-1) = 32)
+  R_7(k) = [59, 60, 61, 61, 62, 63, 64, 64]   (Huang 2^(n-1) = 64)
+  R_8(k) = [122, 122, 122, 122, 123, 124, 125, 125]   (Huang 2^(n-1) = 128)
+  R_9(k) = [251, 251, 251, 251, 251, 251, 251, 251]   (Huang 2^(n-1) = 256)
+
+C: literature seeds: Q6 U(1)=27, U(k)<=min(32,26+k); Q7 U(1)=51, U(k)<=min(64,52+k); Q8 U(1)=99
+  R_6(k) = [29, 30, 31, 32, 31, 32, 31, 32]   (Huang 2^(n-1) = 32)
+  R_7(k) = [59, 60, 61, 61, 62, 63, 64, 64]   (Huang 2^(n-1) = 64)
+  R_8(k) = [119, 120, 121, 122, 123, 124, 125, 125]   (Huang 2^(n-1) = 128)
+  R_9(k) = [251, 251, 251, 251, 251, 251, 251, 251]   (Huang 2^(n-1) = 256)
