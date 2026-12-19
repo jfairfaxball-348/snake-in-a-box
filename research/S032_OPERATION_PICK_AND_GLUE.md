@@ -479,9 +479,17 @@ There is no snake or coil search in any cube, no SAT/ILP, and no stochastic or o
 - a near-clean ladder lemma at Q9;
 - the S009 per-profile filters on low-load populations.
 
+### 5.1 Addendum after the session close (owner discussion, 19 December 2026)
+Two 2026 papers on the asymptotic problem were read at abstract level after the session:
+- T. Taylor, arXiv 2609.27483 (September 2026): s(n) >= (17/48)·2^n for n >= 21 (same for coils), improving Abbott–Katchalski's 77/256, with explicit records for n = 13–20.
+- K. Byrnes, E. Harley, F. Spinu, arXiv 2610.36461 (October 2026), coils only: an LP over exterior-degree classes with square-counting identities and Zémor's heavy-segment inequalities gives S_n <= 2^(n−1)(1 − 1/(30√(3n)) + O(1/n)) for n >= 13. This is the same kind of local counting LP as S009 and as the moment layer of Proposition 4.9.
+
+As far as these sources go, every known upper bound has leading constant 1/2. Formula attributions are from a partial reading and are to be verified in S033 Task 1.
+
 ## 9. Next
 
-The full prompt is in `NEXT.md` (S033, "Operation Ladder"). Its principal outcomes:
-- the partner rule and c = 4 by hand, for a fully human Q6;
-- the first Q7 W-rigid case (c = 4 interior) by structure;
-- a near-clean ladder lemma, or its exact limitation, for 193-vertex Q9 snakes, using S009's exterior profiles. The Huang-saturation calibration on the known 191-edge snakes is subject to owner approval.
+The owner redirected the programme at the S032 close (`AGENTS.md`, superseding instruction of the S032 close): the principal goal is now a **general theory valid for every dimension n**. The full prompt is in `NEXT.md` (S033, "Operation Every Dimension"). Its principal outcomes:
+- the ε-theorem s(n) <= (1/2 − ε)·2^n for all large n, or an exact barrier for the local-counting and Huang-square routes;
+- a connectivity–size trade-off for induced linear forests (Λ_n(k) against k);
+- construction theorems against Taylor's 17/48;
+- s(9) and the small cubes kept as calibration.

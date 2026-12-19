@@ -124,3 +124,9 @@ Recovered S023 exact CI: arithmetic succeeded; geometry 49646707957 and full cer
 5. S009 per-profile filters (antisymmetric edge term over K, port consistency) on low-load populations: do they exclude the moment-consistent population of S032 P4.9, or force vertices of S-degree <= 2?
 6. Huang saturation calibration: on the published 191-edge Q9 snakes, how large is the maximum certified augmentation (must be <= 64)? Needs owner approval to download the witnesses.
 7. Read arXiv 2610.36461 (LP upper bounds for coil-in-the-box) and the S009-era prior art for overlap with the Huang-square calculus.
+## General theory (owner redirection at the S032 close)
+1. (U) Is there ε > 0 with s(n) <= (1/2 − ε)·2^n for all large n? No upper bound with leading constant below 1/2 is known to us (Huang 2^(n−1) − 1; Zémor 1997; Byrnes–Harley–Spinu 2026 for coils, all 2^(n−1)(1 − o(1))).
+2. (L) Best construction constant: currently 17/48 (Taylor 2026, n >= 21); earlier 77/256 (Abbott–Katchalski). Does lim s(n)/2^n exist?
+3. Barrier: can any LP over exterior-degree classes and square occupancies (Zémor, Byrnes–Harley–Spinu, S009 type) give a constant below 1/2? Construct moment-feasible profiles at density 1/2 − o(1) for all n, or a uniform dual certificate.
+4. Connectivity–size trade-off: Λ_n(2^(n−3)) = 2^(n−1) (S030) and Λ_n(1) = s(n) + 1; is Λ_n(k) <= (1/2 − ε)2^n for k <= δ·2^n?
+5. Dense Huang-square certificates: every snake of Q_n with (1/2 − ε)2^n vertices admits an exterior set of size ε·2^n keeping ρ(D + A_Γ) < n? (Isolated additions appear to give only deficits of order 2^n/n².)
