@@ -1,0 +1,18 @@
+(a) ordered splits of Q4 into two induced 8-cycles: 24
+    every such 8-cycle has word abcdabcd: True
+(e) n = 3: partitions into two 2-regular classes: 6; equal to the square/octagon family (6 sets): True
+(e) n = 4: partitions into two 2-regular classes: 36; equal to the square/octagon family (36 sets): True
+    n = 4: 2-regular sets of size 8: 180, of which 36 have a 2-regular complement (S033 Conjecture 2.6 needs n >= 5)
+(e) n = 5: 2-regular sets of Q5 with 2-regular complement: 140; equal to the family: True
+(b) n = 5: rule-defined family has 140 distinct sets (2C(n,2) + 24C(n,4) = 140)
+(c) n = 5: complete enumeration gives 140 sets (with complements); equal to the rule-defined family: True
+(d) n = 5: lemmas 2.1-2.8 checked on all 140 halves: ok
+(b) n = 6: rule-defined family has 390 distinct sets (2C(n,2) + 24C(n,4) = 390)
+(c) n = 6: complete enumeration gives 390 sets (with complements); equal to the rule-defined family: True
+(d) n = 6: lemmas 2.1-2.8 checked on all 390 halves: ok
+(b) n = 7: rule-defined family has 882 distinct sets (2C(n,2) + 24C(n,4) = 882)
+(d) n = 7: lemmas 2.1-2.8 checked on all 882 halves: ok
+(b) n = 8: rule-defined family has 1736 distinct sets (2C(n,2) + 24C(n,4) = 1736)
+(d) n = 8: lemmas 2.1-2.8 checked on all 1736 halves: ok
+(f) the orbit of one ordered split under Aut(Q4) (order 384) has 24 elements; all 24 ordered splits form one orbit: True
+ALL CHECKS PASS

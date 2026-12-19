@@ -1,0 +1,30 @@
+Q5: all 26237 2-regular induced subgraphs: weight inequality (W) and lemmas checked
+   L4.3a: hypothesis met 13440 times (conclusion checked), not met 256320 times
+   L4.3b: hypothesis met 1920 times (conclusion checked), not met 267840 times
+   L4.3c: hypothesis met 1920 times (conclusion checked), not met 267840 times
+   C2: hypothesis met 265920 times (conclusion checked), not met 0 times
+Q5 sets with a long non-standard component: 25056
+   lift |A| = 6, |B| = 14, n = 7: |S| = 40, D = 24, Lambda = 40, sum_(r>=3)(r-2) = 240, sum_(r<=1)(2-r) = 0
+   lift |A| = 6, |B| = 14, n = 8: |S| = 80, D = 48, Lambda = 80, sum_(r>=3)(r-2) = 576, sum_(r<=1)(2-r) = 0
+   lift |A| = 8, |B| = 12, n = 7: |S| = 40, D = 24, Lambda = 40, sum_(r>=3)(r-2) = 240, sum_(r<=1)(2-r) = 0
+   lift |A| = 8, |B| = 12, n = 8: |S| = 80, D = 48, Lambda = 80, sum_(r>=3)(r-2) = 576, sum_(r<=1)(2-r) = 0
+   lift |A| = 8, |B| = 14, n = 7: |S| = 44, D = 20, Lambda = 44, sum_(r>=3)(r-2) = 200, sum_(r<=1)(2-r) = 0
+   lift |A| = 8, |B| = 14, n = 8: |S| = 88, D = 40, Lambda = 88, sum_(r>=3)(r-2) = 480, sum_(r<=1)(2-r) = 0
+   lift |A| = 10, |B| = 12, n = 7: |S| = 44, D = 20, Lambda = 44, sum_(r>=3)(r-2) = 200, sum_(r<=1)(2-r) = 0
+   lift |A| = 10, |B| = 12, n = 8: |S| = 88, D = 40, Lambda = 88, sum_(r>=3)(r-2) = 480, sum_(r<=1)(2-r) = 0
+   lift |A| = 10, |B| = 14, n = 7: |S| = 48, D = 16, Lambda = 40, sum_(r>=3)(r-2) = 160, sum_(r<=1)(2-r) = 0
+   lift |A| = 10, |B| = 14, n = 8: |S| = 96, D = 32, Lambda = 80, sum_(r>=3)(r-2) = 384, sum_(r<=1)(2-r) = 0
+   lift |A| = 12, |B| = 12, n = 7: |S| = 48, D = 16, Lambda = 16, sum_(r>=3)(r-2) = 160, sum_(r<=1)(2-r) = 0
+   lift |A| = 12, |B| = 12, n = 8: |S| = 96, D = 32, Lambda = 32, sum_(r>=3)(r-2) = 384, sum_(r<=1)(2-r) = 0
+   lift |A| = 14, |B| = 8, n = 7: |S| = 44, D = 20, Lambda = 28, sum_(r>=3)(r-2) = 200, sum_(r<=1)(2-r) = 0
+   lift |A| = 14, |B| = 8, n = 8: |S| = 88, D = 40, Lambda = 56, sum_(r>=3)(r-2) = 480, sum_(r<=1)(2-r) = 0
+   lift |A| = 14, |B| = 10, n = 7: |S| = 48, D = 16, Lambda = 48, sum_(r>=3)(r-2) = 160, sum_(r<=1)(2-r) = 0
+   lift |A| = 14, |B| = 10, n = 8: |S| = 96, D = 32, Lambda = 96, sum_(r>=3)(r-2) = 384, sum_(r<=1)(2-r) = 0
+   lift |A| = 14, |B| = 14, n = 7: |S| = 56, D = 8, Lambda = 56, sum_(r>=3)(r-2) = 80, sum_(r<=1)(2-r) = 0
+   lift |A| = 14, |B| = 14, n = 8: |S| = 112, D = 16, Lambda = 112, sum_(r>=3)(r-2) = 192, sum_(r<=1)(2-r) = 0
+largest Lambda/D among the lifts: 7.000 (n = 7, |A| = 14, |B| = 14)
+   lifts L4.3a: hypothesis met 0 times, not met 1068 times
+   lifts L4.3b: hypothesis met 0 times, not met 1068 times
+   lifts L4.3c: hypothesis met 0 times, not met 1068 times
+   lifts C2: hypothesis met 1068 times, not met 0 times
+ALL CHECKS PASS

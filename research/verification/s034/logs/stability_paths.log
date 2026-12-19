@@ -1,0 +1,12 @@
+Q5: all 15360 labelled 14-vertex snakes checked
+Q5: all 1476 exact halves with max degree <= 2 checked
+   L4.3a: hypothesis met 4800 times, not met 47520 times
+   L4.3b: hypothesis met 960 times, not met 51360 times
+   L4.3c: hypothesis met 960 times, not met 51360 times
+   C2: hypothesis met 51360 times, not met 0 times
+lifts of 960 (snake, 2-regular) pairs to Q7 and Q8 checked; largest Lambda'/D = 7.000
+   lifts L4.3a: hypothesis met 0 times, not met 80424 times
+   lifts L4.3b: hypothesis met 0 times, not met 80424 times
+   lifts L4.3c: hypothesis met 0 times, not met 80424 times
+   lifts C2: hypothesis met 80424 times, not met 0 times
+ALL CHECKS PASS

@@ -1,0 +1,35 @@
+Q5 exact halves with max degree <= 2 (through vertex 0): 1476 sets; minimum slack of the local inequality = -0.000000
+   [7p 7p 1p 1p] : 480 sets, max complement degree 2
+   [8c 3p 3p 1p 1p] : 240 sets, max complement degree 2
+   [5p 5p 2p 2p 1p 1p] : 240 sets, max complement degree 2
+   [12c 2p 1p 1p] : 240 sets, max complement degree 3
+   [4p 4p 4p 4p] : 120 sets, max complement degree 2
+   [8c 8c] : 60 sets, max complement degree 2
+   [6c 6c 1p 1p 1p 1p] : 40 sets, max complement degree 2
+   [3p 3p 3p 3p 1p 1p 1p 1p] : 40 sets, max complement degree 2
+   [4c 4c 4c 4c] : 10 sets, max complement degree 2
+   [2p 2p 2p 2p 2p 2p 2p 2p] : 5 sets, max complement degree 1
+   [1p 1p 1p 1p 1p 1p 1p 1p 1p 1p 1p 1p 1p 1p 1p 1p] : 1 sets, max complement degree 0
+Q6 2-regular exact halves (through vertex 0): 195 sets; minimum slack of the local inequality = 0.000000
+   [8c 8c 8c 8c] : 180 sets, max complement degree 2
+   [4c 4c 4c 4c 4c 4c 4c 4c] : 15 sets, max complement degree 2
+rule-defined k-regular exact halves (parity products), n up to 9:
+   k=1 edge split of Q2 (Q1 x 0 | Q1 x 1), n = 2: |S| = 2, deg S = {1}, deg T = {1}, ||A_S||^2 = 1.0000, Theorem A hypothesis n > (k+1)(c-k): True
+   k=1 edge split of Q2 (Q1 x 0 | Q1 x 1), n = 3: |S| = 4, deg S = {1}, deg T = {1}, ||A_S||^2 = 1.0000, Theorem A hypothesis n > (k+1)(c-k): True
+   k=1 edge split of Q2 (Q1 x 0 | Q1 x 1), n = 9: |S| = 256, deg S = {1}, deg T = {1}, ||A_S||^2 = 1.0000, Theorem A hypothesis n > (k+1)(c-k): True
+   k=2 square split of Q2 x Q1 (Q2 x 0 | Q2 x 1), n = 3: |S| = 4, deg S = {2}, deg T = {2}, ||A_S||^2 = 2.0000, Theorem A hypothesis n > (k+1)(c-k): True
+   k=2 square split of Q2 x Q1 (Q2 x 0 | Q2 x 1), n = 4: |S| = 8, deg S = {2}, deg T = {2}, ||A_S||^2 = 2.0000, Theorem A hypothesis n > (k+1)(c-k): True
+   k=2 square split of Q2 x Q1 (Q2 x 0 | Q2 x 1), n = 9: |S| = 256, deg S = {2}, deg T = {2}, ||A_S||^2 = 2.0000, Theorem A hypothesis n > (k+1)(c-k): True
+   k=2 octagon split (C | C') of Q4, n = 4: |S| = 8, deg S = {2}, deg T = {2}, ||A_S||^2 = 4.0000, Theorem A hypothesis n > (k+1)(c-k): False
+   k=2 octagon split (C | C') of Q4, n = 5: |S| = 16, deg S = {2}, deg T = {2}, ||A_S||^2 = 4.0000, Theorem A hypothesis n > (k+1)(c-k): False
+   k=2 octagon split (C | C') of Q4, n = 9: |S| = 256, deg S = {2}, deg T = {2}, ||A_S||^2 = 4.0000, Theorem A hypothesis n > (k+1)(c-k): True
+   k=3 Q3 split of Q4, n = 4: |S| = 8, deg S = {3}, deg T = {3}, ||A_S||^2 = 3.0000, Theorem A hypothesis n > (k+1)(c-k): True
+   k=3 Q3 split of Q4, n = 5: |S| = 16, deg S = {3}, deg T = {3}, ||A_S||^2 = 3.0000, Theorem A hypothesis n > (k+1)(c-k): True
+   k=3 Q3 split of Q4, n = 9: |S| = 256, deg S = {3}, deg T = {3}, ||A_S||^2 = 3.0000, Theorem A hypothesis n > (k+1)(c-k): True
+   k=3 C x Q1 split of Q5, n = 5: |S| = 16, deg S = {3}, deg T = {3}, ||A_S||^2 = 5.0000, Theorem A hypothesis n > (k+1)(c-k): False
+   k=3 C x Q1 split of Q5, n = 6: |S| = 32, deg S = {3}, deg T = {3}, ||A_S||^2 = 5.0000, Theorem A hypothesis n > (k+1)(c-k): False
+   k=3 C x Q1 split of Q5, n = 9: |S| = 256, deg S = {3}, deg T = {3}, ||A_S||^2 = 5.0000, Theorem A hypothesis n > (k+1)(c-k): True
+   k=4 Q4 split of Q5, n = 5: |S| = 16, deg S = {4}, deg T = {4}, ||A_S||^2 = 4.0000, Theorem A hypothesis n > (k+1)(c-k): True
+   k=4 Q4 split of Q5, n = 6: |S| = 32, deg S = {4}, deg T = {4}, ||A_S||^2 = 4.0000, Theorem A hypothesis n > (k+1)(c-k): True
+   k=4 Q4 split of Q5, n = 9: |S| = 256, deg S = {4}, deg T = {4}, ||A_S||^2 = 4.0000, Theorem A hypothesis n > (k+1)(c-k): True
+ALL CHECKS PASS

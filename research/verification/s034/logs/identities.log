@@ -1,0 +1,4 @@
+Q4: all 65536 subsets, every vertex, k in {0,2,4}: checked 3145728, failures 0
+Q5: 1500 pseudo-random subsets (densities 1/8..7/8), every vertex, k = 0..5: checked 288000, failures 0
+Q6: 400 pseudo-random subsets (densities 1/8..7/8), every vertex, k = 0..6: checked 179200, failures 0
+ALL CHECKS PASS
