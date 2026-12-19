@@ -1,0 +1,30 @@
+case B (x=0000, y=1110): 48 labelled solutions
+  (sizes, bichromatic a, pick ends, W ends, |A|): {((2, 8, 4), 2, 1, 1, 4): 48}
+  normalised (pick end at x, B = {w1, w2}):
+     e3 x x' e2' w3' w4' w5' w6' f2' y' y f3 w2 w1
+     e3 x x' e2' w3' w4' w5' w6' f2' y' y f4 w2 w1
+     e3' x' x e2 w3 w4 w5 w6 f2 y y' f3' w2' w1'
+     e3' x' x e2 w3 w4 w5 w6 f2 y y' f4' w2' w1'
+  matches the hand list (2 classes x layer swap): True
+case A (x=0000, y=1100, o, o' in O): 32 labelled solutions
+  segment sizes: {(3, 7, 4): 32}
+  middle paths through a (hand: 10): 6
+     x a e1 p3 e6 p2 y
+     x a e2 p4 e6 p2 y
+     x a e5 p3 e3 p2 y
+     x a e5 p3 e6 p2 y
+     x a e5 p4 e4 p2 y
+     x a e5 p4 e6 p2 y
+  normalised (middle path x a . p3 . . y):
+     e1 p1 y y' p2' e3' p3' e5' a' x' x b e4 p4
+     e1 p1 y y' p2' e6' p3' e5' a' x' x b e4 p4
+     e1' p1' y' y p2 e3 p3 e5 a x x' b' e4' p4'
+     e1' p1' y' y p2 e6 p3 e5 a x x' b' e4' p4'
+     e3 b x x' a' e1' p3' e6' p2' y' y p1 e2 p4
+     e3 b x x' a' e5' p3' e6' p2' y' y p1 e2 p4
+     e3' b' x' x a e1 p3 e6 p2 y y' p1' e2' p4'
+     e3' b' x' x a e5 p3 e6 p2 y y' p1' e2' p4'
+  induced 7-vertex x-y paths through a avoiding o, o': 10; equal to the hand list of 10: True
+every case A/B solution lifts to a snake with a letter used once: True
+S029 list: sorted letter counts of all 15360 14-vertex snakes: {(1, 2, 3, 3, 4): 15360}
+ALL CHECKS PASS

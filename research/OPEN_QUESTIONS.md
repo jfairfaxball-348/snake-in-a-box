@@ -116,3 +116,11 @@ Recovered S023 exact CI: arithmetic succeeded; geometry 49646707957 and full cer
 4. Q7 c=1 (d_6 >= 3): a rigidity layer for pairs of near-extremal Q6 snakes that removes the 9 free O-slots, or an owner-approved Q6 computation (size estimate in S031 §3.3: >= 10^6 leaves).
 5. Q7 c >= 4: does W-type rigidity (free O count 0) actually occur, as P3.2 permits?
 6. Exterior packing lemma for T4.6: does every 193-vertex Q9 snake have 64 exterior vertices whose addition keeps ρ(D + A_Γ) < 9 (e.g. low S-degree, closed pairs, spread out)? Couple S009 exterior profiles to the Huang-square criterion. Is T4.2 known (folklore)?
+## S032 open questions (pick and glue)
+1. Partner rule (Q6 c=3): prove by hand that a family-I F-side has no compatible G-side and that II/II pairs share the inner pair (S032 P2.1). With S031 P2.5 this makes c=3 human.
+2. Q6 c=4 by hand: use that at least three letters have c=4 (S032 O2.2) and relate the crossing patterns of different coordinates of the same snake; or close (4,0), (3,1), (2,2) with W + picks + glue.
+3. Q7 c=4 W-rigid case: a Lemma-W analogue for the six 36-vertex W-graphs of S032 P3.1 (with pick constraints and component counts), by structure; and the end-crossing variants (overlap 1–2).
+4. Near-clean ladder lemma (Q9): does every 193-vertex snake have ladder rungs (translates of S-segments by unused letters) of total size >= 64 with a ρ(D + A_Γ) < 9 certificate when rungs have S-degree 2–4? Weighted rows for a rung with extra S-neighbours; a limitation if the extra neighbours are forced.
+5. S009 per-profile filters (antisymmetric edge term over K, port consistency) on low-load populations: do they exclude the moment-consistent population of S032 P4.9, or force vertices of S-degree <= 2?
+6. Huang saturation calibration: on the published 191-edge Q9 snakes, how large is the maximum certified augmentation (must be <= 64)? Needs owner approval to download the witnesses.
+7. Read arXiv 2610.36461 (LP upper bounds for coil-in-the-box) and the S009-era prior art for overlap with the Huang-square calculus.

@@ -183,4 +183,13 @@ No new bound: 191 <= s(9) <= 240 (repository). The listings were refreshed on 19
 - **Q7:** the c = 1 case is not proved. Its counting ledger has a free parameter, and rigidity collapses (9 free O-slots). An owner-approval request for a Q6-level computation is recorded with a size estimate; it was not run.
 - **Q9 at 192 edges:** a new spectral criterion (the Huang-square lemma: ρ(D_H + A(Γ_H)) >= n whenever |H| > 2^(n−1)) shows that a 193-vertex snake admits no 64-vertex exterior set keeping that radius below 9. So s(9) <= 191 reduces to an exterior-packing lemma, which counting cannot supply. This does not close.
 
-Code and logs are in [research/verification/s031](research/verification/s031/). The next session is [S032](NEXT.md).
+Code and logs are in [research/verification/s031](research/verification/s031/). S032 followed (below).
+
+## S032 — pick and glue (19 December 2026, branch `claude/happy-hamilton-h8w4gd`)
+No new bound: 191 <= s(9) <= 240 (repository). The owner launched this session as "Run s033"; it executes the S032 prompt that was in `NEXT.md`. [Report](research/S032_OPERATION_PICK_AND_GLUE.md):
+- **Q5:** the letter-once lemma now has a hand proof, so the classification of the 14-vertex Q5 snakes (four classes) is **computer-free**.
+- **Q6:** every case c <= 2 and every Q5 input is human. The case c = 3 is reduced to a precise "partner rule" (all 24 surviving pairs join the same pair of crossings by both inner paths, hence glue to a cycle). That rule is computer-checked, and its hand proof is open. The case c = 4 is still computer-assisted, so the Q6 rung is **not yet fully human**.
+- **Q7:** W-type rigidity (no free O-slots) is possible only for c >= 4. At c = 4 it occurs in exactly six placements of the crossings, each leaving a 36-vertex W inside P. The c = 1 case is not proved.
+- **Q9 at 192 edges:** the Huang-square criterion has an exact local calculus (row-sum identity, Rayleigh budget, singleton loads, and a weighted certificate for isolated additions). It proves two exact limitations of the exterior-packing route: isolated additions are packing-limited, and S009's aggregate moments cannot force low-degree exterior vertices. It also identifies the structure that escapes both limits, **clean ladders** (translates of snake segments, every row <= 5). This does not close.
+
+Code and logs are in [research/verification/s032](research/verification/s032/). The next session is [S033](NEXT.md).
