@@ -78,7 +78,7 @@ Every load-bearing family was re-derived in this session for the same-parity, 24
 | I (93 interval rows) | Re-derived. L and V bound the same edge-sum Σ l from the two ends. Encoding and parities checked. |
 | Aport | Re-derived. An A-site's companions are marked by the endpoint y, and are not B (t(A) = 0). The charge (A, companion) → (companion, y) is injective because each endpoint has at most one A. |
 | zmatch (16), zextra, zcomp2, zcomp3 | Re-derived. z = (2,1,0,1) has K = (2,3) and a high opposite of exactly 8 (local identity at the degree-2 companion). The degree-3 companion has K = (2,8,k) with k odd, and its extra vertex is marked. k = 1 forces e = 2 (local identity at a leaf), so at most 2 such cases, which is the (1,zcomp3) allowance. |
-| lateral, lateral_all (S011 L1, L2) | Re-derived, including the double-cheap exclusivity lemma: d = c+i+j is T (8-cycle), and A' cannot be a cheap high-square site through w (a degree-2 d has no square; a degree-2 z would get three T-neighbours). The L1/L2 counting checks. **Needed**: deleting these two families makes 22 steps of the given chain fail (§6). |
+| lateral, lateral_all (S011 L1, L2) | Re-derived, including the double-cheap exclusivity lemma: d = c+i+j is T (8-cycle), and A' cannot be a cheap high-square site through w (a degree-2 d has no square; a degree-2 z would get three T-neighbours). The L1/L2 counting checks. **Needed by the given chain**: deleting these two families makes 22 of its steps fail (§6). Whether some other chain closes without them was not tested. |
 | g3, g3all | Not re-derived. **Not needed**: with both families deleted, every class LP maximum along the given chain stays below 1 (0.942 for D >= 4, 0.975 for D = 2) and both final LPs are infeasible (`logs/drop_g3.log`; float LP, evidence rather than proof). |
 | Btot, U, c4, cheap_t0, extra2, g2all, g4, g4all, hi, jointclosure, k3, pureleaf | Carry no weight in any certificate. |
 
@@ -130,10 +130,10 @@ So 2 <= t(y) <= 4.
 
 | Deleted families | Result |
 |---|---|
-| lateral, lateral_all | 22 steps fail (9 for D >= 4, 13 for D = 2); worst class maximum 1.486 |
+| lateral, lateral_all | 22 steps fail (9 for D >= 4, 13 for D = 2); worst class maximum 1.486. The replay still deletes a failed class, so its later lines (D >= 4 LP infeasible from step 215) certify nothing. |
 | g3, g3all | every step still closes |
 
-A small weight in the certificates therefore does not mean a row is dispensable. Muse's weight table reads as if it did.
+A small weight in the certificates therefore does not mean a row is dispensable. Muse's weight table reads as if it did. Whether a different chain could avoid `lateral` is open; the replay tests only the given order.
 
 ## 7. What is not done
 

@@ -1,0 +1,26 @@
+dropped families ['lateral', 'lateral_all'] -> ub rows kept 216
+D>=4 step 55 FAILS without dropped rows: LP max 1.099539204347288
+D>=4 step 56 FAILS without dropped rows: LP max 1.0118383805608488
+D>=4 step 88 FAILS without dropped rows: LP max 1.2024322422286606
+D>=4 step 90 FAILS without dropped rows: LP max 1.038082542809612
+D>=4 step 97 FAILS without dropped rows: LP max 1.4856612606224948
+D>=4 step 129 FAILS without dropped rows: LP max 1.2561418592154516
+D>=4 step 140 FAILS without dropped rows: LP max 1.1228017183514611
+D>=4 step 171 FAILS without dropped rows: LP max 1.3035802136333885
+D>=4 step 187 FAILS without dropped rows: LP max 1.2191809796012114
+D>=4: LP already infeasible at step 215
+D>=4: worst class LP max 1.485661 ; final LP on 4182 alive: infeasible
+D=2 r9 FAILS without dropped rows: LP max 1.2648417653930835
+D=2 kmin5 FAILS without dropped rows: LP max 1.0713681408425588
+D=2 t9 FAILS without dropped rows: LP max 1.1595840438413572
+D=2 sumk31 FAILS without dropped rows: LP max 1.2106740547682322
+D=2 sumk29 FAILS without dropped rows: LP max 1.0800391955539754
+D=2 r5_t5 FAILS without dropped rows: LP max 1.2051873685173797
+D=2 p1_r5_t4 FAILS without dropped rows: LP max 1.0446356478709156
+D=2 kmin7 FAILS without dropped rows: LP max 1.0687415654521244
+D=2 p0_r5_t4 FAILS without dropped rows: LP max 1.410118076778151
+D=2 p0_r7_t4 FAILS without dropped rows: LP max 1.1890109401275306
+D=2 r3_t3 FAILS without dropped rows: LP max 1.0735101246365968
+D=2 p0_q2_t1 FAILS without dropped rows: LP max 1.1544788128017789
+D=2 p0_r7_t2 FAILS without dropped rows: LP max 1.250469010817546
+D=2: worst class LP max 1.410118 ; final LP on 309 alive: infeasible

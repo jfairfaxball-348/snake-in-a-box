@@ -184,7 +184,7 @@ New upper bound: **s(9) <= 239 edges**, audited and computer-assisted, not forma
 - **Independent verification:** all 283 certificates pass a pure-integer checker built from this repository's `verify_s012.py`; step 1 was also re-proved with this session's own exact certificates.
 - **Geometry:** every load-bearing family was re-derived for the same-parity setting, including the three zero-slack allowances (A <= 2, leafmarks <= 4, closure (2,0)) and the closure capacity table, which was re-enumerated.
 - **Correction:** the `ucomp4` justification was wrong (Muse's audit) or missing (S010); it is repaired.
-- **Which families matter:** `lateral`/`lateral_all` are needed despite small weights; `g3`/`g3all` are not.
+- **Which families matter:** the given chain needs `lateral`/`lateral_all` despite their small weights (22 steps fail without them); `g3`/`g3all` can be dropped.
 - **Real snakes:** no violation on 28,944 genuine Q9 snakes. They do not exercise 72 of the 220 rows (50 of them load-bearing), which rest on the derivations alone.
 - **Unchanged:** S009 <= 240, `formal/`, metadata and the Palomar package.
 
