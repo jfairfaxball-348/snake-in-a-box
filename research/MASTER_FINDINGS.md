@@ -22,3 +22,12 @@ S033 (19 Dec 2026): no new bound. This was the first session under the general-t
 - **Augmentation and trace inequalities** reach only order 2^n/n (Hamming cap; CDI combined with Zémor's lemma gives s/(48n)).
 - **Constructions.** Taylor's mechanism is a layered joining lemma whose density cannot exceed that of its base dimension, and five tips are necessary for his scheme. In merge-loss terms, Snevily's conjectured 3/8 and the Q7–Q9 coil records sit at loss 2 per 8-cycle and Taylor at 7/3.
 - **Next.** The concrete open core is rigidity and stability of exact-half 2-regular sets (all 4-cycles or all 8-cycles), which would give (U) for coils. See research/S033_OPERATION_EVERY_DIMENSION.md and research/PRIOR_ART_ASYMPTOTICS.md.
+
+S034 (19–20 Dec 2026): no new bound at s(9); first theorems on the long-cycle route, valid for every n.
+- **Rigidity proved.** For n ≥ 5, a 2-regular induced subgraph of Q_n with exactly 2^(n−1) vertices is a square half or an octagon half (H_n), 2C(n,2) + 24C(n,4) sets in two orbits. There are two ingredients:
+  - degree duality: an exact half with Δ ≤ k and ‖A_S‖² ≤ c has Δ(T) ≤ k once n > (k+1)(c−k);
+  - a purely combinatorial partition theorem for two 2-regular classes, valid for n ≥ 3.
+  n = 5, 6 use the complete enumeration. As stated for n = 4, the conjecture is false.
+- **Quadratic stability.** A set with Δ ≤ 2 and deficit D has all but O(n²(D + p)) of its vertices on 4-cycles and standard octagons. Hence c(n), s(n) + 1 ≤ 2^(n−1)(1 − 1/(22n²) + O(n^(−3))). This is numerically weak: for coils it is below Solov'eva 1987, and for snakes no comparable published bound was found.
+- **Exact barrier.** Bad exterior mass is ≈ 2nD by an identity, and the pointwise spectral weight is (r−2)/n + O(1/n). So pointwise spectral counting cannot beat order n². Linear stability (constant 7, sharp in every dimension via disjoint Q5 14-coil pairs) would give c(n) ≤ (7/16)2^n and (U) for snakes. It reduces to a local spectral-weight conjecture (√n-eigenvectors concentrated near non-standard blocks).
+- **Next.** S035: prove the local weight conjecture, or at least an order-n stability theorem. See research/S034_OPERATION_LONG_CYCLES.md.

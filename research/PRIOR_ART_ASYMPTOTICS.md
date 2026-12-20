@@ -60,4 +60,31 @@ S033 conclusion (Theorem 2 and Corollary 2.3 of the S033 report): the component-
 
 ## Not read / to do
 
-Wojciechowski's survey (math.wvu.edu/~jwojciec/research/05snakes.pdf), and the originals of Snevily 1994, Zémor 1997, Solov'eva 1987, Lukito 1998, Lukito–van Zanten 2001, Abbott–Katchalski 1991 and Evdokimov 2014. These are needed before any manuscript cites the quoted formulas. Also needed: the precise form of BHS C6 and C7, which were not transcribed in S033.
+Wojciechowski's survey (math.wvu.edu/~jwojciec/research/05snakes.pdf), and the originals of Snevily 1994, Zémor 1997, Solov'eva 1987, Lukito 1998, Lukito–van Zanten 2001, Abbott–Katchalski 1991 and Evdokimov 2014. These are needed before any manuscript cites the quoted formulas. Also needed: the precise form of BHS C6 and C7, which were not transcribed in S033 (done in S034; see below).
+
+## S034 additions (20 December 2026)
+
+**BHS constraints, transcribed from arXiv 2610.36461 (HTML v1).** Variables: y_m = number of exterior vertices with exactly m coil neighbours (m = σ here), coil length z, N = 2^(n−1).
+- C1: Σ_m y_m = 2N − z.
+- C2: Σ_m m·y_m = (n−2)z.
+- C3 (their Lemma 1, n ≥ 13): (n−1)y_(n−1) + 4y_(n−2) − y_(n−3) ≤ 2z.
+- C4: qz − Σ_m C(m,2)y_m ≤ C(n,2)N, with q = n² − 3n + 3.
+- C5 (Zémor's lemma, as paraphrased by BHS; coils of length ≥ 9): Σ_{m≤M} m·y_m ≥ z/8, with M = ⌊3n/4⌋.
+- C6a (no C6b): Σ_m p_m y_m + 3a² Σ_{m≤M} y_m ≥ β_a(z − 10), with:
+  - β_a = (a − 8)/3;
+  - p_m = 7m − 8m²/n for m ≤ M;
+  - p_m = 4m(n − m)/n for m > M.
+- C7: y_m ≥ 0.
+- Dual objective: 2Nλ₁ + C(n,2)Nλ₄ + 10β_aλ₆. Asymptotic parameter: a_n = √(R/(3n)), R = n² − 14n + 32, valid for n ≥ 206.
+- The paper states no bound for induced paths. Its reference list was not read.
+
+**This repository, S034** (general n; see research/S034_OPERATION_LONG_CYCLES.md):
+
+| Source | Bound | Range | Object | Method | Status |
+|---|---|---|---|---|---|
+| S034 Corollary 4.7 | deficit ≥ (n−6)N/(22n³ − 351n + 258) (coils); ≥ (n−6)(N − 22n² + 22n − 11)/(22n³ − 351n + 258) (snakes) | n ≥ 7 (snakes nontrivial from n = 13) | coils and snakes | Huang signing, order-2 spectral weight, window lemma, meeting lemma (quadratic stability) | proved; for coils weaker than Solov'eva 1987 by a factor ≈ 44 |
+
+- **Spectral hole constraint (new valid constraint for the BHS LP).** y_(n−1) + 2y_n ≤ 8(n−3)D/(n−6), with D = N − z; for snakes add 2. For n ≳ 400 it is weaker than C3 in BHS's regime. Its effect at moderate n is untested.
+- **Zémor 1997.** The original was not read. Whether Lemma 3.2 holds for interior segments of induced paths is undecided.
+- **Snevily's 3·2^(n−3) + 2.** The object is undetermined, because the original was not read. s(6..8) = 26, 50, 98 attain it exactly; c(6..8) = 26, 48, 96 attain it only at n = 6.
+- **Searches.** Web searches found no prior classification of induced 2-regular half-size subgraphs, or of partitions of Q_n into two induced 2-regular classes, and no stability theorem of the S034 type. That is "not found", not "new"; the partition theorem in particular may be folklore.

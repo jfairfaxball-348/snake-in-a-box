@@ -203,4 +203,17 @@ This is the first session under the owner's general-theory goal: statements for 
 - **Taylor's construction abstracted:** a layered joining lemma, with the limit that layering cannot beat its base dimension. Five tips are necessary for his scheme once m ≥ 8. A merge-loss calibration places Snevily's conjectured 3/8 and the Q7–Q9 coil records at loss 2 per 8-cycle and Taylor at 7/3.
 - **Open:** the rigidity conjecture (an exact-half 2-regular set is all 4-cycles or all 8-cycles; the 4-cycle half of the complement statement is proved) and its stability version, which would give (U) for coils.
 
-Code and logs are in [research/verification/s033](research/verification/s033/). The next session is [S034](NEXT.md).
+Code and logs are in [research/verification/s033](research/verification/s033/). The S034 prompt was in NEXT.md at the S033 close.
+
+## S034 — long cycles (19–20 December 2026, branch `claude/modest-cray-ltsoex`)
+The first theorems on the long-cycle route to (U), all valid for every n. No new bound at s(9); (U) and (L) remain open. [Report](research/S034_OPERATION_LONG_CYCLES.md):
+- **Rigidity is a theorem (n ≥ 5).** A 2-regular induced subgraph of Q_n with exactly 2^(n−1) vertices is a square half or an octagon half H_n. There are 2C(n,2) + 24C(n,4) of them, in two orbits. The proof has two ingredients:
+  - degree duality: an exact half with max degree ≤ k has a complement with max degree ≤ k once n > (k+1)(‖A_S‖² − k);
+  - a purely combinatorial partition theorem: two 2-regular classes always form a square or octagon split.
+  n = 5, 6 use the complete enumeration. The conjecture is false as stated at n = 4.
+- **Quadratic stability.** A set with max degree ≤ 2 and deficit D has all but O(n²(D + p)) vertices on 4-cycles and standard octagons. Hence c(n), s(n) + 1 ≤ 2^(n−1)(1 − 1/(22n²) + O(n^(−3))). Numerically this is weak (for coils it is below Solov'eva 1987).
+- **The barrier is exact.** Bad exterior mass ≈ 2nD is an identity, and the pointwise spectral weight is fixed by the exterior degree up to O(1/n).
+- **Linear stability** is conjectured with constant 7. That constant is sharp in every dimension, via 480 disjoint pairs of 14-coils in Q5. It would give c(n) ≤ (7/16)2^n and (U) for snakes, and it is reduced to a local spectral-weight conjecture.
+- **Prior art:** the Byrnes–Harley–Spinu constraints C1–C7 are transcribed in [PRIOR_ART_ASYMPTOTICS.md](research/PRIOR_ART_ASYMPTOTICS.md).
+
+Code and logs are in [research/verification/s034](research/verification/s034/). The next session is [S035](NEXT.md).

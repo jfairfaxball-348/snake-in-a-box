@@ -131,10 +131,22 @@ Recovered S023 exact CI: arithmetic succeeded; geometry 49646707957 and full cer
 4. Connectivity–size trade-off: Λ_n(2^(n−3)) = 2^(n−1) (S030) and Λ_n(1) = s(n) + 1; is Λ_n(k) <= (1/2 − ε)2^n for k <= δ·2^n?
 5. Dense Huang-square certificates: every snake of Q_n with (1/2 − ε)2^n vertices admits an exterior set of size ε·2^n keeping ρ(D + A_Γ) < n? (Isolated additions appear to give only deficits of order 2^n/n².)
 ## S033 open questions (every dimension)
-1. Rigidity conjecture (S033 Cj2.6): prove that an exact-half 2-regular induced subgraph of Q_n is all 4-cycles or all 8-cycles. The 4-cycle case of the complement statement is proved (C3.4); for 8-cycles ‖A_S‖² = 4 and Corollary 3.2 gives only Δ(T) ≤ 4. Use A_T = −B^(−1)A_S B, the trace identities and B's structure.
+1. [Resolved in S034 for n ≥ 5, Theorem 2.11; false as stated at n = 4.] Rigidity conjecture (S033 Cj2.6): prove that an exact-half 2-regular induced subgraph of Q_n is all 4-cycles or all 8-cycles. The 4-cycle case of the complement statement is proved (C3.4); for 8-cycles ‖A_S‖² = 4 and Corollary 3.2 gives only Δ(T) ≤ 4. Use A_T = −B^(−1)A_S B, the trace identities and B's structure.
 2. Stability: is there L and ε > 0 with b(L) ≤ 1/2 − ε (2-regular, or Δ ≤ 2, induced subgraphs with all components ≥ L)? This gives (U) for coils. First case L = 9 or 10. Equivalently, decide whether p(9) < 1.
 3. Exterior spectral structure: for a snake with D = εN, how many exterior components are of type (b) in C3.3, and how large is their √n-multiplicity? Can S009/BHS-type local lemmas be turned into lower bounds on Σ_C mult(√n) of order 2^n?
 4. Lift Zémor's √n mechanism into the spectral language (w(x), higher-order CDI) and try to push it to a constant; or prove a barrier showing that constant-scale local lemmas give at most N/√n.
 5. Constructions: a rule-defined family with merge loss l < 7/3 per 8-cycle of H_n (beating 17/48); or a layering scheme with a better base dimension; or a proof that Taylor-type schemes are limited.
 6. Existence of lim s(n)/2^n (and of lim c(n)/2^n).
 7. Prior art: read Zémor 1997, Snevily 1994, Solov'eva, Lukito, Abbott–Katchalski, Wojciechowski's survey and McKee–Smyth; transcribe BHS C6/C7; determine which object Snevily's conjecture 3·2^(n−3) + 2 concerns (s(6), s(7), s(8) attain it exactly).
+
+## S034 open questions (long cycles)
+1. Linear stability (S034 Cj5.1): Λ' ≤ C·D + poly(n)·p for an absolute C (C = 7 would be sharp). It gives (U) for coils and snakes. Theorem 4.6 has C ≈ 22n².
+2. Local weight (S034 Cj5.2), which implies Cj5.1 (P5.3): construct √n-eigenvectors of A_T (vectors (√n I + A)g supported in T) that concentrate near each non-standard block, with controlled overlaps. Or find any non-local lower bound on tr(P_K P_U) for windows U.
+3. Intermediate step: lower the D-coefficient of Theorem 4.6 from order n² to order n. This needs either Ω(n) bad mass near every non-standard block, or O(1) average multiplicity of bad vertices.
+4. Hand proof of complement regularity for 2-regular exact halves at n = 5, 6 (Lemma 1.2 leaves r = 3, q = 0). Is Δ ≤ 2 degree duality true at n = 6?
+5. Partitions of V(Q_n) into two induced classes of maximum degree ≤ 2, extending Theorem 2.10 to paths. Path components occur in every n ≥ 6: take a Q5 half of type [4p 4p 4p 4p] (its complement also has maximum degree 2) and form the parity product with its complement. Classify Δ ≤ 2 exact halves for n ≥ 7.
+6. k-regular exact halves: classify them for k = 3, 4. Theorem 1.3 gives complement regularity for n > (k+1)(‖A_S‖² − k).
+7. Q6 data (needs owner approval for the run time): is there a 30-vertex 2-regular set of Q6 with only non-standard long cycles? Such a set would force C ≥ 15 in Cj5.1. What is max Λ/D over 2-regular sets of Q6?
+8. Add the spectral hole constraint y_(n−1) + 2y_n ≤ 8(n−3)D/(n−6) to the BHS LP and recompute the dual at 13 ≤ n ≤ 60 (small LP, exact certificate). Does it improve BHS at moderate n?
+9. Prior art: Zémor 1997 Lemma 3.2 for snakes (interior segments); Snevily's object for 3·2^(n−3) + 2; a focused search for the partition theorem (2.10); snake (induced path) upper bounds beyond Huang.
+10. Carried over from S033: merge-loss constructions with l < 7/3; existence of lim s(n)/2^n; p(9).
