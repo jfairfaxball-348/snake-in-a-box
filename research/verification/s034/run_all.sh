@@ -24,12 +24,14 @@ python3 duality.py "$LISTS"         > logs/duality.log           # Theorem 1.3 (
 python3 rigidity.py "$LISTS"        > logs/rigidity.log          # Section 2 (classification of 2-regular halves)
 python3 stability.py "$LISTS"       > logs/stability.log         # Section 4 (2-regular sets)
 python3 stability_paths.py "$LISTS" > logs/stability_paths.log   # Section 4 (max degree <= 2, snakes)
+python3 barrier_data.py "$LISTS"     > logs/barrier_data.log      # Section 5 (evidence for Conjecture 5.2 only)
 python3 calibration.py              > logs/calibration.log       # Section 6 (exact arithmetic)
 for f in logs/identities.log logs/duality.log logs/rigidity.log logs/stability.log logs/stability_paths.log logs/calibration.log; do
   grep -q "ALL CHECKS PASS" "$f" || { echo "FAIL: $f"; exit 1; }
 done
 grep -q "195 sets" logs/exact_half_q6_2reg.log || { echo "FAIL: exact_half_q6_2reg"; exit 1; }
 grep -q "26237" logs/two_reg_q5.log || { echo "FAIL: two_reg_q5"; exit 1; }
+grep -q "^done" logs/barrier_data.log || { echo "FAIL: barrier_data"; exit 1; }
 sha256sum logs/*.log > logs/SHA256SUMS
 rm -rf __pycache__
 echo done

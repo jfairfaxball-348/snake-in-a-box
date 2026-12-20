@@ -10,7 +10,7 @@ Data, all bounded (AGENTS.md S028/S032 rules):
     in Q7 or Q8.
 
 Checks:
-  (W)  pointwise  delta(x) := r^2 - 4r + gamma_T(x) <= n(n-4) w(x),  w(x) = ||P_K e_x||^2 for the eigenspace K of A_T
+  (W)  pointwise  delta(x) := r^2 - 4r + gamma_T(x) <= n(n-4) w(x) and w(x) <= (delta(x) + 4)/(n-2)^2 (Lemma 4.1),  w(x) = ||P_K e_x||^2 for the eigenspace K of A_T
        with |lambda| > 2, and sum_T w = 2D (numerical, tolerance 1e-7); delta(x) = (r-2)(n-2) - 4 + 2q(x).
   (L)  conditional lemmas, at every position t of every component of length >= 6:
        L4.3a  if N_T(z_t) is good then E(z_t) contains d_(t-1) and d_(t+2)        (P3, S side);
@@ -93,6 +93,8 @@ def analyse(S, n, do_weights=True, do_c1=False):
                 bad("delta identity")
             if delta > n * (n - 4) * w[k] + TOL:
                 bad("weight inequality")
+            if w[k] > (delta + 4) / (n - 2) ** 2 + TOL:
+                bad("upper weight inequality (Lemma 4.1(b))")
     Lam = 0
     for comp in components(c, n, 1):
         if len(comp) < 6:

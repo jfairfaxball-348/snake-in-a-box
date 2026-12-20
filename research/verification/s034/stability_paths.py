@@ -9,7 +9,8 @@ a path p_0..p_(s-1) (or a cycle of length >= 6) and every eligible position t (p
       charging each block of the canonical disjoint family (cycles t = 0, 6, ...; paths t = 3, 9, ..., t <= s-9) to the
       first bad vertex of U_t gives charge(b) <= (n - r(b)) + C(r(b), 2), and the number of blocks is at most
       n sum_{r>=3}(r-2) + (n-1) sum_{r<=1}(2-r) + (n-1) #{r = 2, e > 0}, with #{r = 2, e > 0} <= 2(n-1)p;
-and the weight inequality delta(x) = r^2 - 4r + gamma_T(x) <= n(n-4) w(x), sum w = 2D (n >= 5), and for n >= 7
+and the weight inequalities delta(x) = r^2 - 4r + gamma_T(x) <= n(n-4) w(x), w(x) <= (delta(x) + 4)/(n-2)^2,
+sum w = 2D (n >= 5), and for n >= 7
   sum_{r>=3}(r-2) <= 2n(n-4)D/(n-6),  sum_{r<=1}(2-r) <= 8(n-3)D/(n-6) + 2p,
   Lambda' <= 11[(2n^3 - 32n + 24)D/(n-6) + p(2n^2 - 2n + 1)]   (Theorem 4.6),
 where p = number of path components (isolated vertices included) and Lambda' = vertices on path components plus
@@ -102,6 +103,8 @@ def analyse(S, n, weights=True, c1=False):
             delta = o * o - 4 * o + gam
             if delta != (o - 2) * (n - 2) - 4 + e2 + 2 * q or delta > n * (n - 4) * w[k] + TOL:
                 bad("weight inequality / delta identity")
+            if w[k] > (delta + 4) / (n - 2) ** 2 + TOL:
+                bad("upper weight inequality (Lemma 4.1(b))")
     p = 0
     Lam = 0
     for comp in components(c, n, 1):
