@@ -1,6 +1,8 @@
-# A 240-edge upper bound for snakes in the nine-dimensional hypercube
+# Snakes in the nine-dimensional hypercube: upper bounds 240 (Lean-certified) and 239 (audited)
 
-**Current result (registered 19 December 2026):** `Snake240.snake_9_upper` is an unconditional Lean theorem: every induced path in Q9 has at most **240 edges (241 vertices)**. The maximum is not determined. Leaps in Bounds [listed 191–247](https://leapsinbounds.org/constants/snake-in-the-box-9/) on 15 December 2026; this development improves that listed upper bound by seven edges. This is a comparison with the checked record table, not an independently adjudicated priority claim.
+**New (20 December 2026): s(9) <= 239 edges.** No induced path in Q9 has 240 edges (241 vertices), so the bounds are now **191 <= s(9) <= 239**. The proof imposes integrality on the S012 profile-count relaxation and closes both endpoint cases (endpoint distance 2, and at least 4) with 283 exact integer certificates. The argument and certificates were produced by Meta's Muse agent at the owner's direction. [S031](research/S031_OPERATION_INTEGRALITY_AUDIT.md) checked every certificate with an independent pure-integer checker and re-derived every geometric inequality the certificates use. It found no error, and repaired one incorrect written justification. **Status:** an audited, computer-assisted proof. It is not Lean-formalised and has had no independent human review; the formally certified bound remains 240 (below). Certificates, checkers and logs are in [research/verification/s031](research/verification/s031/).
+
+**Formally certified result (registered 19 December 2026):** `Snake240.snake_9_upper` is an unconditional Lean theorem: every induced path in Q9 has at most **240 edges (241 vertices)**. The maximum is not determined. Leaps in Bounds [listed 191–247](https://leapsinbounds.org/constants/snake-in-the-box-9/) on 15 December 2026; this development improves that listed upper bound by seven edges. This is a comparison with the checked record table, not an independently adjudicated priority claim.
 
 **Registered in Palomar:** [PALOMAR-2026-12-19-000064, version 1](https://palomar-registry.org/entry?id=PALOMAR-2026-12-19-000064&version=1), from commit `c82539f1b4ab08151f05191d321646c2e4a8e94e`.
 
@@ -174,4 +176,15 @@ No new bound: 191 <= s(9) <= 240 (repository). [Report](research/S030_OPERATION_
 - **Q5 and Q6:** Λ5(1..3) <= 14, 14, 15 proved by hand, and s(6) <= 26, c(6) <= 26 via a classification-free Q5-level certificate (5,385 leaves) whose inputs are all human. The Q6 rung is not yet fully human; the Q7 rung was not achieved and its blocker is recorded.
 - **Q9 at 192 edges:** necessary conditions only, plus a new Huang-slack augmentation lemma that does not close.
 
-Code and logs are in [research/verification/s030](research/verification/s030/). The next session is [S031](NEXT.md).
+Code and logs are in [research/verification/s030](research/verification/s030/). The session queued in NEXT.md (Rigid Halves) was not run as S031; see S031 below.
+
+## S031 — integrality audit (20 December 2026, branch `claude/busy-curie-pxoo4e`)
+New upper bound: **s(9) <= 239 edges**, audited and computer-assisted, not formalised. Bounds 191 <= s(9) <= 239. [Report](research/S031_OPERATION_INTEGRALITY_AUDIT.md):
+- **Idea (Meta's Muse agent, at the owner's direction):** the S012 profile counts are integers. The S012 linear relaxation is feasible at 241 vertices, but its integer points are not. Subset-mass certificates delete profile classes of mass below 1, and a Farkas certificate closes each case: 221 certificates for D >= 4 and 62 for D = 2.
+- **Independent verification:** all 283 certificates pass a pure-integer checker built from this repository's `verify_s012.py`; step 1 was also re-proved with this session's own exact certificates.
+- **Geometry:** every load-bearing family was re-derived for the same-parity setting, including the three zero-slack allowances (A <= 2, leafmarks <= 4, closure (2,0)) and the closure capacity table, which was re-enumerated.
+- **Correction:** the `ucomp4` justification was wrong (Muse's audit) or missing (S010); it is repaired.
+- **Which families matter:** `lateral`/`lateral_all` are needed despite small weights; `g3`/`g3all` are not.
+- **Real snakes:** no violation on 28,944 genuine Q9 snakes. They do not exercise 72 of the 220 rows (50 of them load-bearing), which rest on the derivations alone.
+- **Unchanged:** S009 <= 240, `formal/`, metadata and the Palomar package.
+

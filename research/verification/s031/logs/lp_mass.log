@@ -1,0 +1,11 @@
+profiles 57638 eq rows 90 ub rows 220
+case double=0 feasibility (0, -0.0)
+case double=2 feasibility (0, -0.0)
+D>=4: max mass r=6  (note claims <= 0.673360): (0, 0.6107586095161246)
+D>=4: max mass r>=8 (note claims <= 0.774140): (0, 0.6706815946725784)
+D=2 : max mass r=6  (note claims <= 0.538027): (0, 0.5378883024514423)
+D=2 : max mass r=8  (note claims <= 0.659301): (0, 0.6592360938233908)
+D=2 : max mass r=9  (note claims <= 0.856220): (0, 0.8561014142963578)
+alive after step 1: 20965
+case 0 LP feasible on alive set: (0, -0.0)
+case 2 LP feasible on alive set: (0, -0.0)

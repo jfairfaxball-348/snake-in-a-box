@@ -1,0 +1,12 @@
+rebuilt from repo: profiles 57638 eq rows 91 ub rows 220
+D>=4 r6: obj/Q = 67336/100000 = 0.673360 < 1 OK
+D>=4 rge8: obj/Q = 77414/100000 = 0.774140 < 1 OK
+  certs whose subset is not the whole alive key class: 0
+D>=4 sequential: 218 certs OK, eliminated 16852, alive 4113, tightest obj/Q = 0.999716
+D>=4 Farkas on 4113 alive: obj/Q = -143113/10000 = -14.3113 < 0 OK
+D=2 batch0: 3 certs OK, alive now 20965
+D=2 batch1: 58 certs OK, alive now 309
+D=2 tightest mass bound obj/Q = 0.974654
+D=2 Farkas on 309 alive: obj/Q = -199610661/1000000 = -199.6107 < 0 OK
+rows with nonzero weight in some certificate: 238 of 311 (eq 88 of 91 ; ineq 150 of 220 )
+INDEPENDENT CHECK: ALL 283 CERTIFICATES VALID

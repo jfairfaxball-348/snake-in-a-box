@@ -109,3 +109,9 @@ Recovered S023 exact CI: arithmetic succeeded; geometry 49646707957 and full cer
 3. Exact Λ6(k), Λ7(k), Λ8(k) for small k (lower bounds from L2.9 products; snakepit gives Λ6(k)<=26+k, so Λ6(2)=28 and, with Orland's Q7 value, Λ7(4)=56). Is the Q8 snakepit maximum 104 edges?
 4. Huang-slack route (C6.4): does every 193-vertex snake of Q9 admit 64 exterior vertices whose addition keeps max degree <=3 with no cubic component? Couple with S009 exterior profiles.
 5. Endpoint gain: the local saturation calculus differs between snakes and coils by exactly two units of deficit; what global mechanism produces the genuine +2 at Q7/Q8?
+
+## S031 open questions (integrality audit, s(9) <= 239)
+1. Independent human review of S031 §4–5, then Lean formalisation of the <= 239 chain. The obligation is the same-parity S010–S012 geometry (not covered by S009's Lean proof) plus 283 integer certificates; a smaller certificate would cut it.
+2. Minimal certificate: fewest families and fewest subset-mass steps that still close both cases. Does a short human-readable integrality argument exist (e.g. a few class deletions with large margins), rather than 283 LP-discovered steps?
+3. <= 238 means excluding a 240-vertex, opposite-parity snake. Port the S010–S012 cuts to opposite parity and test the integer program. Muse reports the 238 linear system is feasible (not checked here); the 239 margins (0.9997) suggest this method is near its limit.
+4. Why does integrality bite? Identify the structural reason (small classes forced to be empty) that a general-n theory could use.

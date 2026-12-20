@@ -1,0 +1,312 @@
+kind,key,family,n,nDge4,nD2,maxabs,sumabs,load_bearing,never_positive_demand_bank_random,never_nonzero_coeff_bank_random
+eq,"('edge', 1, 2)",edge,280,219,61,14.05237821,552.20873721,True,False,False
+eq,"('edge', 1, 3)",edge,283,221,62,38.109367,420.76101097,True,False,False
+eq,"('edge', 1, 4)",edge,281,219,62,27.887755,358.42755899,True,False,False
+eq,"('edge', 1, 5)",edge,283,221,62,100.954474,444.93818061,True,False,False
+eq,"('edge', 1, 6)",edge,3,0,3,0.29980343,0.57848675,True,False,False
+eq,"('edge', 1, 7)",edge,283,221,62,32.103349,373.10950271,True,False,False
+eq,"('edge', 1, 8)",edge,0,0,0,0.0,0.0,False,False,False
+eq,"('edge', 1, 9)",edge,3,0,3,0.27364127,0.49465975,True,False,False
+eq,"('edge', 2, 1)",edge,282,221,61,29.011774,648.93099889,True,False,False
+eq,"('edge', 2, 2)",edge,283,221,62,15.142334,534.56896006,True,False,False
+eq,"('edge', 2, 3)",edge,283,221,62,14.518315,381.34800687,True,False,False
+eq,"('edge', 2, 4)",edge,283,221,62,44.178964,338.2955643,True,False,False
+eq,"('edge', 2, 5)",edge,283,221,62,58.048404,370.51073198,True,False,False
+eq,"('edge', 2, 6)",edge,282,221,61,10.7524,287.77663798,True,False,False
+eq,"('edge', 2, 7)",edge,283,221,62,19.970958,300.82036272,True,False,False
+eq,"('edge', 2, 8)",edge,282,221,61,9.04674332,264.65631471,True,False,False
+eq,"('edge', 2, 9)",edge,251,190,61,8.94639418,204.12423426,True,False,False
+eq,"('edge', 3, 1)",edge,283,221,62,45.427002,680.23600853,True,False,False
+eq,"('edge', 3, 2)",edge,282,221,61,30.284668,521.41840777,True,False,False
+eq,"('edge', 3, 3)",edge,283,221,62,15.142334,376.79326017,True,False,False
+eq,"('edge', 3, 4)",edge,282,221,61,8.71666933,271.87148824,True,False,False
+eq,"('edge', 3, 5)",edge,283,221,62,15.5504,256.0063101,True,False,False
+eq,"('edge', 3, 6)",edge,282,221,61,12.6995,245.63404466,True,False,False
+eq,"('edge', 3, 7)",edge,283,221,62,37.030874,269.7293662,True,False,False
+eq,"('edge', 3, 8)",edge,281,220,61,5.94462396,252.82298332,True,False,False
+eq,"('edge', 3, 9)",edge,282,221,61,14.9223,284.07420536,True,False,False
+eq,"('edge', 4, 1)",edge,282,221,61,10.40064966,523.26698556,True,False,False
+eq,"('edge', 4, 2)",edge,283,221,62,45.427002,531.8173713,True,False,False
+eq,"('edge', 4, 3)",edge,282,221,61,43.802983,429.73460533,True,False,False
+eq,"('edge', 4, 4)",edge,283,221,62,33.798012,301.38029607,True,False,False
+eq,"('edge', 4, 5)",edge,283,221,62,27.763736,226.9153336,True,False,False
+eq,"('edge', 4, 6)",edge,282,221,61,7.8374,181.13944287,True,False,False
+eq,"('edge', 4, 7)",edge,283,221,62,71.599948,256.03954436,True,False,False
+eq,"('edge', 4, 8)",edge,64,3,61,15.5272,93.50583941,True,False,False
+eq,"('edge', 4, 9)",edge,281,221,60,7.6814,263.9439436,True,False,False
+eq,"('edge', 5, 1)",edge,281,220,61,9.24398648,492.90525744,True,False,False
+eq,"('edge', 5, 2)",edge,283,221,62,60.569335,514.69390191,True,False,False
+eq,"('edge', 5, 3)",edge,283,221,62,73.463632,498.53400965,True,False,False
+eq,"('edge', 5, 4)",edge,282,221,61,72.066719,381.78419038,True,False,False
+eq,"('edge', 5, 5)",edge,283,221,62,70.669806,274.9172826,True,False,False
+eq,"('edge', 5, 6)",edge,256,194,62,112.14652,272.54153138,True,False,False
+eq,"('edge', 5, 7)",edge,283,221,62,96.458399,223.6048477,True,False,False
+eq,"('edge', 5, 8)",edge,261,200,61,4.22420211,113.74244015,True,False,False
+eq,"('edge', 5, 9)",edge,224,163,61,3.5210659,132.22654019,True,False,False
+eq,"('edge', 6, 1)",edge,251,190,61,4.99635648,298.93021382,True,False,False
+eq,"('edge', 6, 2)",edge,282,221,61,9.2863,377.47392591,True,False,False
+eq,"('edge', 6, 3)",edge,282,221,61,5.88595493,397.90749237,True,False,False
+eq,"('edge', 6, 4)",edge,282,221,61,5.37240925,329.21284546,True,False,False
+eq,"('edge', 6, 5)",edge,281,220,61,113.575877,305.54582534,True,False,False
+eq,"('edge', 6, 6)",edge,4,1,3,0.56944496,1.29158667,True,False,False
+eq,"('edge', 6, 7)",edge,160,99,61,3.8941371,74.16882369,True,False,False
+eq,"('edge', 6, 8)",edge,0,0,0,0.0,0.0,False,False,False
+eq,"('edge', 6, 9)",edge,63,2,61,7.16084105,145.65051818,True,False,False
+eq,"('edge', 7, 1)",edge,281,221,60,14.5379,412.63674503,True,False,False
+eq,"('edge', 7, 2)",edge,281,220,61,4.16566276,320.21481377,True,False,False
+eq,"('edge', 7, 3)",edge,283,221,62,70.176871,441.22031334,True,False,False
+eq,"('edge', 7, 4)",edge,283,221,62,105.988749,382.71817038,True,False,False
+eq,"('edge', 7, 5)",edge,283,221,62,288.29147,553.74586076,True,False,False
+eq,"('edge', 7, 6)",edge,203,200,3,4.3742,73.31840683,True,False,False
+eq,"('edge', 7, 7)",edge,283,221,62,110.450026,344.81323668,True,False,False
+eq,"('edge', 7, 8)",edge,101,40,61,1.66666667,51.71426378,True,False,False
+eq,"('edge', 7, 9)",edge,174,113,61,3.62032942,98.23454286,True,False,False
+eq,"('edge', 8, 1)",edge,251,190,61,4.33973,191.09827658,True,False,False
+eq,"('edge', 8, 2)",edge,282,221,61,8.2899,256.5216921,True,False,False
+eq,"('edge', 8, 3)",edge,282,221,61,3.97367,323.52101929,True,False,False
+eq,"('edge', 8, 4)",edge,214,153,61,9.6266,336.27728329,True,False,False
+eq,"('edge', 8, 5)",edge,281,220,61,2.30295,149.37742765,True,False,False
+eq,"('edge', 8, 6)",edge,62,1,61,7.66666667,107.05345416,True,False,False
+eq,"('edge', 8, 7)",edge,211,208,3,6.78901365,79.10779047,True,False,False
+eq,"('edge', 8, 8)",edge,62,1,61,2.45444064,49.6332859,True,False,False
+eq,"('edge', 8, 9)",edge,63,2,61,4.14065402,90.19633538,True,False,False
+eq,"('edge', 9, 1)",edge,61,0,61,4.70862992,61.74231206,True,False,False
+eq,"('edge', 9, 2)",edge,220,220,0,4.88004,176.5204823,True,False,False
+eq,"('edge', 9, 3)",edge,281,220,61,4.91476,289.33627973,True,False,False
+eq,"('edge', 9, 4)",edge,282,221,61,14.6939,298.60792402,True,False,False
+eq,"('edge', 9, 5)",edge,271,210,61,5.16932,221.70565246,True,False,False
+eq,"('edge', 9, 6)",edge,63,2,61,4.22351031,122.38537773,True,False,False
+eq,"('edge', 9, 7)",edge,63,2,61,2.36698,23.96180493,True,False,False
+eq,"('edge', 9, 8)",edge,62,2,60,3.29986531,29.3556894,True,False,False
+eq,"('edge', 9, 9)",edge,63,2,61,4.37929071,56.72356768,True,False,False
+eq,"('v', 0, 0)",v,283,221,62,676.490302,1342.8820821,True,False,False
+eq,"('v', 0, 1)",v,283,221,62,236.44741,647.04060559,True,False,False
+eq,"('v', 0, 2)",v,0,0,0,0.0,0.0,False,False,False
+eq,"('v', 0, 3)",v,283,221,62,87.279435,154.89582188,True,False,False
+eq,"('v', 1, 0)",v,283,221,62,336.017775,2206.5629605,True,False,False
+eq,"('v', 1, 1)",v,281,219,62,90.89168,379.95556349,True,False,False
+eq,"('v', 1, 2)",v,283,221,62,61.974882,222.87571705,True,False,False
+eq,"('v', 1, 3)",v,283,221,62,46.832548,234.82458812,True,False,False
+eq,M,M,283,221,62,17.231816,78.89986783,True,False,False
+eq,double,double,279,221,58,38.85348,110.334289,True,False,False
+eq,t,t,282,221,61,37.139194,152.64958902,True,False,False
+ub,"('Aport', 1)",Aport,0,0,0,0.0,0.0,False,True,True
+ub,"('Aport', 2)",Aport,0,0,0,0.0,0.0,False,True,False
+ub,"('Aport', 3)",Aport,14,11,3,0.14824207,0.58230692,True,True,False
+ub,"('Aport', 4)",Aport,68,68,0,0.90029,19.56703,True,True,False
+ub,"('Aport', 5)",Aport,18,12,6,0.8626291,6.48304311,True,True,True
+ub,"('Aport', 6)",Aport,0,0,0,0.0,0.0,False,True,True
+ub,"('Aport', 7)",Aport,18,17,1,1.10417,5.18114218,True,True,True
+ub,"('Aport', 8)",Aport,0,0,0,0.0,0.0,False,True,True
+ub,"('zmatch', 0)",zmatch,53,52,1,0.4512114,5.1060714,True,True,False
+ub,"('zmatch', 1)",zmatch,44,44,0,0.30419,7.13605,True,True,False
+ub,"('zmatch', 10)",zmatch,23,22,1,0.08558,1.75892414,True,True,False
+ub,"('zmatch', 11)",zmatch,3,0,3,0.17187344,0.23637072,True,True,False
+ub,"('zmatch', 12)",zmatch,3,0,3,0.15555103,0.39597732,True,True,False
+ub,"('zmatch', 13)",zmatch,14,11,3,0.27393065,1.46367244,True,True,False
+ub,"('zmatch', 14)",zmatch,4,3,1,0.07494804,0.16836804,True,True,False
+ub,"('zmatch', 15)",zmatch,4,3,1,0.06871,0.19492934,True,True,False
+ub,"('zmatch', 2)",zmatch,71,66,5,0.46487338,5.30067123,True,True,False
+ub,"('zmatch', 3)",zmatch,52,50,2,0.34632,6.90302411,True,True,False
+ub,"('zmatch', 4)",zmatch,3,0,3,0.49876862,0.81832077,True,True,False
+ub,"('zmatch', 5)",zmatch,9,9,0,0.41596,2.78961,True,True,False
+ub,"('zmatch', 6)",zmatch,3,0,3,0.50477476,0.62936573,True,True,False
+ub,"('zmatch', 7)",zmatch,14,13,1,0.5952,4.18739578,True,True,False
+ub,"('zmatch', 8)",zmatch,3,3,0,0.0563,0.1689,True,True,False
+ub,"('zmatch', 9)",zmatch,21,21,0,0.05674,0.65512,True,True,False
+ub,"(0, '128')",128,178,157,21,10.373,77.96090315,True,True,True
+ub,"(0, 'Btot')",Btot,0,0,0,0.0,0.0,False,False,False
+ub,"(0, 'c2')",c2,77,51,26,13.5416,49.81277533,True,True,True
+ub,"(0, 'c3')",c3,53,48,5,0.52831237,7.92764221,True,False,False
+ub,"(0, 'c4')",c4,0,0,0,0.0,0.0,False,True,False
+ub,"(0, 'cheap_t0')",cheap_t0,0,0,0,0.0,0.0,False,False,False
+ub,"(0, 'closure')",closure,279,221,58,12.575092,33.03519794,True,True,False
+ub,"(0, 'extra2')",extra2,0,0,0,0.0,0.0,False,False,False
+ub,"(0, 'g1')",g1,279,221,58,117.128206,228.46475213,True,False,False
+ub,"(0, 'g2')",g2,0,0,0,0.0,0.0,False,True,True
+ub,"(0, 'g2all')",g2all,0,0,0,0.0,0.0,False,True,False
+ub,"(0, 'g3')",g3,1,0,1,0.0169538,0.0169538,True,False,False
+ub,"(0, 'g3all')",g3all,11,11,0,0.00273,0.02631,True,False,False
+ub,"(0, 'g4')",g4,0,0,0,0.0,0.0,False,False,False
+ub,"(0, 'g4all')",g4all,0,0,0,0.0,0.0,False,False,False
+ub,"(0, 'hh')",hh,266,209,57,5.6238,67.96235141,True,False,False
+ub,"(0, 'hi')",hi,0,0,0,0.0,0.0,False,False,False
+ub,"(0, 'highshare')",highshare,90,67,23,1.116,4.40065157,True,False,False
+ub,"(0, 'jointclosure')",jointclosure,0,0,0,0.0,0.0,False,True,False
+ub,"(0, 'jointport')",jointport,170,151,19,1.7023,4.78568063,True,False,False
+ub,"(0, 'k2')",k2,200,175,25,0.9651298,72.1591854,True,True,False
+ub,"(0, 'k3')",k3,0,0,0,0.0,0.0,False,False,False
+ub,"(0, 'k4')",k4,11,10,1,0.02074,0.17967611,True,True,False
+ub,"(0, 'lateral')",lateral,52,44,8,0.01185,0.43202541,True,False,False
+ub,"(0, 'lateral_all')",lateral_all,167,152,15,0.00887,0.59698678,True,False,False
+ub,"(0, 'leafhigh')",leafhigh,0,0,0,0.0,0.0,False,False,False
+ub,"(0, 'partner')",partner,11,6,5,0.02499231,0.16173464,True,True,False
+ub,"(0, 'pureleaf')",pureleaf,0,0,0,0.0,0.0,False,True,False
+ub,"(0, 'ucomp3')",ucomp3,106,88,18,0.52733896,18.44812321,True,False,False
+ub,"(0, 'ucomp4')",ucomp4,103,73,30,32.908425,49.14180195,True,True,False
+ub,"(0, 'zcomp2')",zcomp2,0,0,0,0.0,0.0,False,True,True
+ub,"(0, 'zcomp3')",zcomp3,1,0,1,0.14956806,0.14956806,True,True,False
+ub,"(0, ('I', 2, 2))",I,79,47,32,4.5371,19.50094005,True,True,True
+ub,"(0, ('I', 2, 3))",I,0,0,0,0.0,0.0,False,False,False
+ub,"(0, ('I', 2, 4))",I,6,6,0,0.0347,0.2082,True,False,False
+ub,"(0, ('I', 2, 5))",I,0,0,0,0.0,0.0,False,False,False
+ub,"(0, ('I', 2, 6))",I,37,2,35,1.10915037,17.5522811,True,False,False
+ub,"(0, ('I', 2, 7))",I,7,7,0,0.01182,0.07813,True,True,True
+ub,"(0, ('I', 2, 8))",I,38,2,36,1.10915037,20.88487738,True,True,True
+ub,"(0, ('I', 2, 9))",I,4,4,0,0.96913,3.87652,True,True,True
+ub,"(0, ('I', 3, 2))",I,277,219,58,10.37729,86.593679,True,False,False
+ub,"(0, ('I', 3, 3))",I,55,51,4,0.14099124,1.32112059,True,False,False
+ub,"(0, ('I', 3, 4))",I,100,77,23,0.2442,4.48803218,True,False,False
+ub,"(0, ('I', 3, 5))",I,0,0,0,0.0,0.0,False,False,False
+ub,"(0, ('I', 3, 6))",I,47,47,0,1.8021,4.923873,True,False,False
+ub,"(0, ('I', 3, 7))",I,0,0,0,0.0,0.0,False,False,False
+ub,"(0, ('I', 3, 8))",I,2,1,1,10.7848,10.79091498,True,False,False
+ub,"(0, ('I', 3, 9))",I,0,0,0,0.0,0.0,False,False,False
+ub,"(0, ('I', 4, 2))",I,0,0,0,0.0,0.0,False,True,False
+ub,"(0, ('I', 4, 3))",I,279,221,58,8.380953,52.96406115,True,False,False
+ub,"(0, ('I', 4, 4))",I,35,21,14,0.9489,4.13191951,True,False,False
+ub,"(0, ('I', 4, 5))",I,62,54,8,0.21460058,3.53302155,True,False,False
+ub,"(0, ('I', 4, 6))",I,2,0,2,0.12603404,0.13827339,True,False,False
+ub,"(0, ('I', 4, 7))",I,0,0,0,0.0,0.0,False,False,False
+ub,"(0, ('I', 4, 8))",I,166,166,0,2.50911201,83.81057402,True,False,False
+ub,"(0, ('I', 4, 9))",I,0,0,0,0.0,0.0,False,False,False
+ub,"(0, ('I', 5, 2))",I,4,0,4,0.05106948,0.10605497,True,True,False
+ub,"(0, ('I', 5, 3))",I,279,221,58,2.9272,58.56754236,True,False,False
+ub,"(0, ('I', 5, 4))",I,2,2,0,0.00039,0.00078,True,False,False
+ub,"(0, ('I', 5, 5))",I,82,66,16,0.24064,8.94442099,True,False,False
+ub,"(0, ('I', 5, 6))",I,3,0,3,0.27147401,0.5232793,True,False,False
+ub,"(0, ('I', 5, 7))",I,3,0,3,0.02067352,0.04743751,True,False,False
+ub,"(0, ('I', 5, 8))",I,5,4,1,0.59279,0.61687598,True,False,False
+ub,"(0, ('I', 5, 9))",I,0,0,0,0.0,0.0,False,False,False
+ub,"(0, ('I', 6, 2))",I,0,0,0,0.0,0.0,False,True,True
+ub,"(0, ('I', 6, 3))",I,60,57,3,0.36807,13.5099128,True,False,False
+ub,"(0, ('I', 6, 4))",I,55,49,6,0.88688283,11.90376846,True,False,False
+ub,"(0, ('I', 6, 5))",I,101,95,6,0.27144,8.29007118,True,False,False
+ub,"(0, ('I', 6, 6))",I,0,0,0,0.0,0.0,False,False,False
+ub,"(0, ('I', 6, 7))",I,32,22,10,0.18311,3.00649478,True,False,False
+ub,"(0, ('I', 6, 8))",I,2,2,0,0.32516,0.5994,True,False,False
+ub,"(0, ('I', 6, 9))",I,0,0,0,0.0,0.0,False,False,False
+ub,"(0, ('I', 7, 2))",I,39,38,1,0.67685143,10.26083143,True,True,False
+ub,"(0, ('I', 7, 3))",I,0,0,0,0.0,0.0,False,False,False
+ub,"(0, ('I', 7, 4))",I,60,46,14,0.55884802,6.25795402,True,False,False
+ub,"(0, ('I', 7, 5))",I,274,215,59,131.809524,235.01544247,True,False,False
+ub,"(0, ('I', 7, 6))",I,16,14,2,0.51735,1.31510947,True,False,False
+ub,"(0, ('I', 7, 7))",I,179,134,45,2.74211579,29.75424613,True,False,False
+ub,"(0, ('I', 7, 8))",I,77,76,1,0.31837332,5.64519332,True,False,False
+ub,"(0, ('I', 7, 9))",I,81,81,0,0.25116,7.62511,True,False,False
+ub,"(0, ('I', 8, 2))",I,0,0,0,0.0,0.0,False,True,False
+ub,"(0, ('I', 8, 3))",I,10,7,3,0.43437,3.24230664,True,False,False
+ub,"(0, ('I', 8, 4))",I,35,19,16,0.88664662,15.78267246,True,False,False
+ub,"(0, ('I', 8, 5))",I,9,3,6,0.62607513,2.86615415,True,False,False
+ub,"(0, ('I', 8, 6))",I,2,1,1,0.11113017,0.16012017,True,False,False
+ub,"(0, ('I', 8, 7))",I,35,31,4,1.25552,3.70101312,True,False,False
+ub,"(0, ('I', 8, 8))",I,1,0,1,0.15554745,0.15554745,True,False,False
+ub,"(0, ('I', 8, 9))",I,0,0,0,0.0,0.0,False,False,False
+ub,"(0, ('I', 9, 2))",I,1,0,1,0.02733398,0.02733398,True,True,True
+ub,"(0, ('I', 9, 3))",I,0,0,0,0.0,0.0,False,False,False
+ub,"(0, ('I', 9, 4))",I,39,36,3,1.4371614,13.07667041,True,False,False
+ub,"(0, ('I', 9, 5))",I,14,5,9,1.19690438,5.65522399,True,False,False
+ub,"(0, ('I', 9, 6))",I,0,0,0,0.0,0.0,False,False,False
+ub,"(0, ('I', 9, 7))",I,13,12,1,0.4008,0.7331126,True,False,False
+ub,"(0, ('I', 9, 8))",I,1,0,1,0.03564683,0.03564683,True,False,False
+ub,"(0, ('I', 9, 9))",I,0,0,0,0.0,0.0,False,False,False
+ub,"(1, '128')",128,204,161,43,7.0617,102.46884426,True,True,True
+ub,"(1, 'Btot')",Btot,0,0,0,0.0,0.0,False,False,False
+ub,"(1, 'c2')",c2,13,10,3,1.3502,4.61642224,True,True,True
+ub,"(1, 'c3')",c3,0,0,0,0.0,0.0,False,False,False
+ub,"(1, 'c4')",c4,0,0,0,0.0,0.0,False,True,False
+ub,"(1, 'cheap_t0')",cheap_t0,0,0,0,0.0,0.0,False,True,False
+ub,"(1, 'closure')",closure,279,221,58,18.915751,68.03304227,True,True,False
+ub,"(1, 'extra2')",extra2,0,0,0,0.0,0.0,False,False,False
+ub,"(1, 'g1')",g1,279,221,58,38.263737,172.07803705,True,False,False
+ub,"(1, 'g2')",g2,71,54,17,4.0846,15.57741573,True,True,True
+ub,"(1, 'g2all')",g2all,0,0,0,0.0,0.0,False,True,False
+ub,"(1, 'g3')",g3,0,0,0,0.0,0.0,False,False,False
+ub,"(1, 'g3all')",g3all,1,0,1,0.00100912,0.00100912,True,False,False
+ub,"(1, 'g4')",g4,0,0,0,0.0,0.0,False,False,False
+ub,"(1, 'g4all')",g4all,0,0,0,0.0,0.0,False,False,False
+ub,"(1, 'hh')",hh,130,71,59,25.78022,55.28452293,True,False,False
+ub,"(1, 'hi')",hi,0,0,0,0.0,0.0,False,False,False
+ub,"(1, 'highshare')",highshare,278,219,59,7.9215,79.55129615,True,False,False
+ub,"(1, 'jointclosure')",jointclosure,0,0,0,0.0,0.0,False,True,False
+ub,"(1, 'jointport')",jointport,1,0,1,0.00517837,0.00517837,True,False,False
+ub,"(1, 'k2')",k2,42,35,7,17.509158,23.96297975,True,True,True
+ub,"(1, 'k3')",k3,0,0,0,0.0,0.0,False,False,False
+ub,"(1, 'k4')",k4,0,0,0,0.0,0.0,False,True,False
+ub,"(1, 'lateral')",lateral,2,1,1,0.00963,0.01889359,True,False,False
+ub,"(1, 'lateral_all')",lateral_all,186,130,56,0.00909399,0.44705852,True,False,False
+ub,"(1, 'leafhigh')",leafhigh,180,131,49,10.875458,16.58664918,True,False,False
+ub,"(1, 'partner')",partner,166,163,3,33.842491,42.09910779,True,True,False
+ub,"(1, 'pureleaf')",pureleaf,0,0,0,0.0,0.0,False,True,False
+ub,"(1, 'ucomp3')",ucomp3,0,0,0,0.0,0.0,False,False,False
+ub,"(1, 'ucomp4')",ucomp4,61,58,3,0.16229337,2.74272711,True,True,False
+ub,"(1, 'zcomp2')",zcomp2,2,0,2,0.19977206,0.27990437,True,True,True
+ub,"(1, 'zcomp3')",zcomp3,0,0,0,0.0,0.0,False,True,False
+ub,"(1, 'zextra')",zextra,6,6,0,0.0297,0.1782,True,True,False
+ub,"(1, ('I', 2, 2))",I,138,131,7,0.4259394,24.97070898,True,True,True
+ub,"(1, ('I', 2, 3))",I,0,0,0,0.0,0.0,False,False,False
+ub,"(1, ('I', 2, 4))",I,74,71,3,0.31582,10.3891148,True,False,False
+ub,"(1, ('I', 2, 5))",I,39,27,12,1.10135,22.23298497,True,False,False
+ub,"(1, ('I', 2, 6))",I,20,16,4,0.89948488,5.6360633,True,True,True
+ub,"(1, ('I', 2, 7))",I,40,34,6,7.5807,46.41720803,True,False,False
+ub,"(1, ('I', 2, 8))",I,36,1,35,1.98141648,27.40254854,True,False,False
+ub,"(1, ('I', 2, 9))",I,0,0,0,0.0,0.0,False,True,True
+ub,"(1, ('I', 3, 2))",I,264,206,58,42.109891,96.69821858,True,False,False
+ub,"(1, ('I', 3, 3))",I,51,3,48,3.3845,10.27690003,True,False,False
+ub,"(1, ('I', 3, 4))",I,2,2,0,0.046023,0.092046,True,False,False
+ub,"(1, ('I', 3, 5))",I,0,0,0,0.0,0.0,False,False,False
+ub,"(1, ('I', 3, 6))",I,127,112,15,2.6735,17.36669,True,False,False
+ub,"(1, ('I', 3, 7))",I,0,0,0,0.0,0.0,False,False,False
+ub,"(1, ('I', 3, 8))",I,1,1,0,0.27631,0.27631,True,False,False
+ub,"(1, ('I', 3, 9))",I,0,0,0,0.0,0.0,False,False,False
+ub,"(1, ('I', 4, 2))",I,127,110,17,0.89831863,27.3130867,True,False,False
+ub,"(1, ('I', 4, 3))",I,102,88,14,5.1865,22.68834043,True,False,False
+ub,"(1, ('I', 4, 4))",I,2,0,2,0.0071502,0.01001978,True,False,False
+ub,"(1, ('I', 4, 5))",I,202,188,14,0.08097324,3.16245431,True,False,False
+ub,"(1, ('I', 4, 6))",I,2,0,2,0.22127856,0.22127857,True,False,False
+ub,"(1, ('I', 4, 7))",I,39,39,0,0.02803,0.96311,True,False,False
+ub,"(1, ('I', 4, 8))",I,70,69,1,0.72704,22.97076514,True,False,False
+ub,"(1, ('I', 4, 9))",I,0,0,0,0.0,0.0,False,False,False
+ub,"(1, ('I', 5, 2))",I,33,25,8,0.9365,14.74762642,True,True,False
+ub,"(1, ('I', 5, 3))",I,135,96,39,5.8726,30.17091962,True,False,False
+ub,"(1, ('I', 5, 4))",I,8,0,8,0.28704562,0.64632147,True,False,False
+ub,"(1, ('I', 5, 5))",I,66,58,8,0.11473182,2.42211384,True,False,False
+ub,"(1, ('I', 5, 6))",I,6,5,1,0.10499,0.21812801,True,False,False
+ub,"(1, ('I', 5, 7))",I,0,0,0,0.0,0.0,False,False,False
+ub,"(1, ('I', 5, 8))",I,1,1,0,35.8281,35.8281,True,False,False
+ub,"(1, ('I', 5, 9))",I,5,5,0,35.4455,35.6209,True,False,False
+ub,"(1, ('I', 6, 2))",I,1,1,0,0.09109,0.09109,True,True,False
+ub,"(1, ('I', 6, 3))",I,9,5,4,0.37711924,2.73424977,True,False,False
+ub,"(1, ('I', 6, 4))",I,70,60,10,1.06928,16.00219605,True,False,False
+ub,"(1, ('I', 6, 5))",I,73,53,20,0.12959635,1.90898901,True,False,False
+ub,"(1, ('I', 6, 6))",I,2,2,0,0.07542,0.08935,True,False,False
+ub,"(1, ('I', 6, 7))",I,31,29,2,1.27769,3.94050949,True,False,False
+ub,"(1, ('I', 6, 8))",I,2,2,0,0.29392,0.41399,True,False,False
+ub,"(1, ('I', 6, 9))",I,0,0,0,0.0,0.0,False,False,False
+ub,"(1, ('I', 7, 2))",I,18,15,3,1.54988533,11.90980924,True,True,True
+ub,"(1, ('I', 7, 3))",I,0,0,0,0.0,0.0,False,False,False
+ub,"(1, ('I', 7, 4))",I,73,66,7,0.11386,3.19483208,True,False,False
+ub,"(1, ('I', 7, 5))",I,160,116,44,28.582418,33.79389248,True,False,False
+ub,"(1, ('I', 7, 6))",I,65,65,0,0.16409,5.97901,True,False,False
+ub,"(1, ('I', 7, 7))",I,95,59,36,0.69564674,13.92516965,True,False,False
+ub,"(1, ('I', 7, 8))",I,27,26,1,0.13259,1.62836201,True,False,False
+ub,"(1, ('I', 7, 9))",I,62,62,0,2.02858465,11.9511893,True,False,False
+ub,"(1, ('I', 8, 2))",I,0,0,0,0.0,0.0,False,True,True
+ub,"(1, ('I', 8, 3))",I,3,1,2,0.08003134,0.14669135,True,False,False
+ub,"(1, ('I', 8, 4))",I,90,67,23,0.3541487,11.8557304,True,False,False
+ub,"(1, ('I', 8, 5))",I,24,20,4,0.18507,1.53336129,True,False,False
+ub,"(1, ('I', 8, 6))",I,0,0,0,0.0,0.0,False,False,False
+ub,"(1, ('I', 8, 7))",I,24,17,7,0.68241237,1.65642475,True,False,False
+ub,"(1, ('I', 8, 8))",I,0,0,0,0.0,0.0,False,False,False
+ub,"(1, ('I', 8, 9))",I,0,0,0,0.0,0.0,False,False,False
+ub,"(1, ('I', 9, 2))",I,0,0,0,0.0,0.0,False,True,True
+ub,"(1, ('I', 9, 3))",I,0,0,0,0.0,0.0,False,False,False
+ub,"(1, ('I', 9, 4))",I,3,1,2,0.04395425,0.06688588,True,False,False
+ub,"(1, ('I', 9, 5))",I,47,43,4,0.03617314,0.1733669,True,False,False
+ub,"(1, ('I', 9, 6))",I,1,0,1,0.08997104,0.08997104,True,False,False
+ub,"(1, ('I', 9, 7))",I,9,3,6,0.60439181,2.52631851,True,False,False
+ub,"(1, ('I', 9, 8))",I,0,0,0,0.0,0.0,False,False,False
+ub,"(1, ('I', 9, 9))",I,0,0,0,0.0,0.0,False,False,False
+ub,A,A,279,221,58,146.600733,591.14809013,True,True,True
+ub,U,U,0,0,0,0.0,0.0,False,False,False
+ub,leafmarks,leafmarks,280,221,59,1.272894,42.72366049,True,True,True

@@ -1,3 +1,5 @@
+> **Status note (20 December 2026, S031).** The session numbered S031 was used for the integrality audit instead ([report](research/S031_OPERATION_INTEGRALITY_AUDIT.md)). It established **s(9) <= 239 edges** as an audited, computer-assisted proof (not Lean-formalised); the Lean/Palomar-certified bound remains 240. At the owner's instruction, S031 wrote no new next-session prompt. The Rigid Halves prompt below was not run and is kept as written: renumber it S032 if it is run, and read its "upper bound 240" as "239 audited, 240 certified".
+
 # S031 — Operation Rigid Halves (next-session prompt, ready to execute)
 
 **Repository:** https://github.com/jfairfaxball-348/snake-in-a-box

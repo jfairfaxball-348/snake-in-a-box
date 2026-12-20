@@ -1,0 +1,6 @@
+profiles 57638 eq rows 90 ub rows 220
+D>=4 r=6: LP max 0.610759; exact integer certificate obj/Q = 12409/20000 = 0.620450 (deficit fixed 36); min slack 0; VALID=True
+D>=4 r>=8: LP max 0.670682; exact integer certificate obj/Q = 168259/250000 = 0.673036 (deficit fixed 8); min slack 0; VALID=True
+D=2 r=6: LP max 0.537888; exact integer certificate obj/Q = 135671/250000 = 0.542684 (deficit fixed 18); min slack 0; VALID=True
+D=2 r=8: LP max 0.659236; exact integer certificate obj/Q = 66333/100000 = 0.663330 (deficit fixed 14); min slack 0; VALID=True
+D=2 r=9: LP max 0.856101; exact integer certificate obj/Q = 430847/500000 = 0.861694 (deficit fixed 21); min slack 0; VALID=True
