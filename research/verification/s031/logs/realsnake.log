@@ -1,0 +1,19 @@
+instances 28944 (minlen 161); with a filter or row failure: 0; equality-formula failures: 0
+distribution (vertices, endpoint distance D): [((161, 2), 248), ((161, 4), 1135), ((161, 6), 1651), ((161, 8), 290), ((163, 2), 217), ((163, 4), 1404)] ... D=2 instances: 2759
+profiles outside the S012 list: none
+inequality rows violated: none
+low-degree structures met (total over all instances): {'A': 0, 'B': 25793, 'pure': 0, 'marked leaf': 0, 'src K137 t1': 0}
+distinct complement profiles met: 8222
+
+inequality rows whose demand side is never positive on any instance: 72 of 220
+of these, carrying weight in some certificate: 50
+   ["('Aport', 3)", "('Aport', 4)", "('Aport', 5)", "('Aport', 7)", "('zmatch', 0)", "('zmatch', 1)", "('zmatch', 10)", "('zmatch', 11)", "('zmatch', 12)", "('zmatch', 13)", "('zmatch', 14)", "('zmatch', 15)", "('zmatch', 2)", "('zmatch', 3)", "('zmatch', 4)", "('zmatch', 5)", "('zmatch', 6)", "('zmatch', 7)", "('zmatch', 8)", "('zmatch', 9)", "(0, '128')", "(0, 'c2')", "(0, 'closure')", "(0, 'k2')", "(0, 'k4')", "(0, 'partner')", "(0, 'ucomp4')", "(0, 'zcomp3')", "(0, ('I', 2, 2))", "(0, ('I', 2, 6))", "(0, ('I', 2, 7))", "(0, ('I', 2, 8))", "(0, ('I', 2, 9))", "(0, ('I', 7, 2))", "(0, ('I', 9, 2))", "(1, '128')", "(1, 'c2')", "(1, 'closure')", "(1, 'g2')", "(1, 'k2')", "(1, 'partner')", "(1, 'ucomp4')", "(1, 'zcomp2')", "(1, 'zextra')", "(1, ('I', 2, 2))", "(1, ('I', 2, 8))", "(1, ('I', 6, 2))", "(1, ('I', 7, 2))", 'A', 'leafmarks']
+
+allowance: smallest increase of the bound that breaks one of the given certificates
+   A                      bound  2: 0.000109 (certificate D>=4 seq95)
+   leafmarks              bound  4: 0.001711 (certificate D>=4 seq95)
+   (0, 'closure')         bound  2: 0.003581 (certificate D>=4 seq95)
+   (1, 'closure')         bound  0: 0.000919 (certificate D>=4 seq95)
+   (1, 'zcomp3')          bound  2: not used
+   (0, 'jointclosure')    bound 24: not used
+   (0, 'pureleaf')        bound  4: not used
