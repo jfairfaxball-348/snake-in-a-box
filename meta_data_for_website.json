@@ -2,12 +2,12 @@
   "schema_version": 1,
   "title": "A 240-edge upper bound for snakes in the nine-dimensional hypercube",
   "slug": "snake-in-the-box-240",
-  "status": "Awaiting arXiv",
-  "headline": "A Lean-verified proof that every snake in the nine-dimensional hypercube has at most 240 edges.",
+  "status": "Palomar verified",
+  "headline": "A Lean-verified proof, listed on Leaps in Bounds, that every snake in the nine-dimensional hypercube has at most 240 edges.",
   "year": 2026,
   "date": "2026-12-19",
   "description": "A snake is an induced path in a hypercube: a path that never passes next to itself. Dimension nine is the smallest where the greatest length $s(9)$ is not known. This project proves $s(9)\\le 240$, counted in edges, improving the bound of 247 listed in the Leaps in Bounds registry on 19 December 2026. With the 191-edge snake found by Orland et al., this gives $191\\le s(9)\\le 240$. The exact value remains open.",
-  "summary": "The proof studies the 270 vertices missed by a hypothetical snake with 241 edges. Two geometric facts limit how tightly those vertices can be arranged, and an exact integer inequality, checked on 31,454 local profiles, shows that these limits contradict the global counts. No search over snakes is involved. The paper has been submitted to arXiv and has not been peer reviewed.",
+  "summary": "The proof studies the 270 vertices missed by a hypothetical snake with 241 edges. Two geometric facts limit how tightly those vertices can be arranged, and an exact integer inequality, checked on 31,454 local profiles, shows that these limits contradict the global counts. No search over snakes is involved. The paper has not been peer reviewed.",
   "topics": [
     "Graph theory",
     "Combinatorics",
@@ -30,7 +30,7 @@
   "featured": false,
   "additional_links": [
     {
-      "label": "Leaps in Bounds listing",
+      "label": "Listed on Leaps in Bounds",
       "url": "https://leapsinbounds.org/constants/snake-in-the-box-9/"
     },
     {
