@@ -188,3 +188,5 @@ New upper bound: **s(9) <= 239 edges**, audited and computer-assisted, not forma
 - **Real snakes:** no violation on 28,944 genuine Q9 snakes. They do not exercise 72 of the 220 rows (50 of them load-bearing), which rest on the derivations alone.
 - **Unchanged:** S009 <= 240, `formal/`, metadata and the Palomar package.
 
+Next: [S032 — Operation Calibration Gaps](NEXT.md). The existing machinery is run on the settled cubes Q5–Q8 to measure, and then attack, the gaps to the known values.
+
