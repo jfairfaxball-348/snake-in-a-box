@@ -1,0 +1,4 @@
+dropped families ['g3', 'g3all'] -> ub rows kept 216
+D>=4: LP already infeasible at step 215
+D>=4: worst class LP max 0.942267 ; final LP on 4182 alive: infeasible
+D=2: worst class LP max 0.974588 ; final LP on 309 alive: infeasible
