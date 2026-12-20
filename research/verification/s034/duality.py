@@ -1,4 +1,4 @@
-"""S034 checks for Theorem A (degree duality) and its ingredients.
+"""S034 checks for Theorem 1.3 (degree duality) and its ingredients.
 
 (a) All exact halves with max degree <= 2 of Q5 (the 1,476 sets through vertex 0, from the S033 enumerator) and all
     2-regular exact halves of Q6 (195 through vertex 0): spec(A_T) = -spec(A_S) (numerical, tolerance 1e-7);
@@ -6,7 +6,7 @@
     derived local inequality (r-2)(n-r) + e(x) + 2q(x) <= r(c - r).  Max complement degree per component type.
 (b) Rule-defined k-regular exact halves (parity products of exact splits of a small cube) for n up to 9:
     k = 1 (Q1 split), 2 (square and octagon halves), 3 (Q3 split of Q4; C x Q1 split of Q5), 4 (Q4 split of Q5):
-    T is k-regular, the spectrum relation holds, and the hypothesis n > (k+1)(c-k) of Theorem A is reported.
+    T is k-regular, the spectrum relation holds, and the hypothesis n > (k+1)(c-k) of Theorem 1.3 is reported.
 Inputs: list files written by ../s033/exact_half (argument: directory holding half5_deg2.txt, half6_2reg.txt).
 """
 import sys
@@ -108,6 +108,6 @@ for name, (m, A, B, k) in splits.items():
         if n in (m, 9) or n == m + 1:
             hyp = n > (k + 1) * (cn - k) and cn < n
             print(f"   {name}, n = {n}: |S| = {len(S)}, deg S = {dS}, deg T = {dT}, ||A_S||^2 = {cn:.4f}, "
-                  f"Theorem A hypothesis n > (k+1)(c-k): {hyp}")
+                  f"Theorem 1.3 hypothesis n > (k+1)(c-k): {hyp}")
 
 print("ALL CHECKS PASS" if fails == 0 else f"FAILURES: {fails}")

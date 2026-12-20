@@ -3,6 +3,7 @@ Q5: all 26237 2-regular induced subgraphs: weight inequality (W) and lemmas chec
    L4.3b: hypothesis met 1920 times (conclusion checked), not met 267840 times
    L4.3c: hypothesis met 1920 times (conclusion checked), not met 267840 times
    C2: hypothesis met 265920 times (conclusion checked), not met 0 times
+   L4.5: hypothesis met 265920 times (conclusion checked), not met 0 times
 Q5 sets with a long non-standard component: 25056
    lift |A| = 6, |B| = 14, n = 7: |S| = 40, D = 24, Lambda = 40, sum_(r>=3)(r-2) = 240, sum_(r<=1)(2-r) = 0
    lift |A| = 6, |B| = 14, n = 8: |S| = 80, D = 48, Lambda = 80, sum_(r>=3)(r-2) = 576, sum_(r<=1)(2-r) = 0
@@ -27,4 +28,7 @@ largest Lambda/D among the lifts: 7.000 (n = 7, |A| = 14, |B| = 14)
    lifts L4.3b: hypothesis met 0 times, not met 1068 times
    lifts L4.3c: hypothesis met 0 times, not met 1068 times
    lifts C2: hypothesis met 1068 times, not met 0 times
+   lifts L4.5: hypothesis met 1068 times, not met 0 times
+Lemma 4.5: 4782432 (block, b) pairs checked; in 1151016 of them the block misses N_S(b), so the P_b part of M_b is needed
+largest charge of a single bad vertex: 5 (n, r(b), bound (n - r) + C(r,2)) = (8, 3, 8)
 ALL CHECKS PASS

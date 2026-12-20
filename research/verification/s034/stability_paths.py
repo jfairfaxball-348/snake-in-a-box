@@ -1,13 +1,17 @@
-"""S034 checks for Theorem 4.6 (stability for sets of maximum degree <= 2, including snakes).
+"""S034 checks for Section 4 in the maximum-degree-2 case (Theorem 4.6, including snakes).
 
 "Good" exterior vertex: r(x) = 2 and e(x) = 0 (no S-neighbour of degree <= 1).  For every component Z of S that is
 a path p_0..p_(s-1) (or a cycle of length >= 6) and every eligible position t (paths: 3 <= t <= s-9), checks
   L4.3a/b/c (as in stability.py, with the new notion of good)  and
   C2: the block {z_t..z_(t+5)} has a bad vertex in U_t = U_{j=t}^{t+5} (N_T(z_j) u {y_j} u N_T(y_j))
       (for path components every eligible block is checked; a path is never a standard octagon);
+  L4.5: the block meets M_b = N_S(b) u P_b for every b in U_t (P_b = S n {b + e_i + e_k : b + e_i, b + e_k in T});
+      charging each block of the canonical disjoint family (cycles t = 0, 6, ...; paths t = 3, 9, ..., t <= s-9) to the
+      first bad vertex of U_t gives charge(b) <= (n - r(b)) + C(r(b), 2), and the number of blocks is at most
+      n sum_{r>=3}(r-2) + (n-1) sum_{r<=1}(2-r) + (n-1) #{r = 2, e > 0}, with #{r = 2, e > 0} <= 2(n-1)p;
 and the weight inequality delta(x) = r^2 - 4r + gamma_T(x) <= n(n-4) w(x), sum w = 2D (n >= 5), and for n >= 7
   sum_{r>=3}(r-2) <= 2n(n-4)D/(n-6),  sum_{r<=1}(2-r) <= 8(n-3)D/(n-6) + 2p,
-  Lambda' <= 11[(8n^3 - 34n^2 + 72)D/(n-6) + p(6n^2 - 14n + 7)],
+  Lambda' <= 11[(2n^3 - 32n + 24)D/(n-6) + p(2n^2 - 2n + 1)]   (Theorem 4.6),
 where p = number of path components (isolated vertices included) and Lambda' = vertices on path components plus
 vertices on cycles of length >= 6 that are not standard octagons.
 Data (bounded): the 15,360 labelled 14-vertex snakes of Q5 (S029 enumerator) and the 1,476 exact halves of Q5 with
@@ -21,7 +25,9 @@ from s034lib import components, cycle_order, is_standard_octagon, local_stats, s
 LISTS = sys.argv[1]
 TOL = 1e-7
 fails = 0
-stats = {"L4.3a": [0, 0], "L4.3b": [0, 0], "L4.3c": [0, 0], "C2": [0, 0]}
+stats = {"L4.3a": [0, 0], "L4.3b": [0, 0], "L4.3c": [0, 0], "C2": [0, 0], "L4.5": [0, 0]}
+need_P = [0, 0]   # (block, b) pairs of Lemma 4.5 where B misses N_S(b), so the P_b part is needed; and all pairs
+max_charge = [0, None]
 
 
 def bad(msg):
@@ -66,6 +72,24 @@ def analyse(S, n, weights=True, c1=False):
 
     def NT(v):
         return [v ^ (1 << i) for i in range(n) if not c[v ^ (1 << i)]]
+
+    Mmask = {}
+    NSmask = {}
+    for b in T:
+        m = 0
+        R = [i for i in range(n) if not c[b ^ (1 << i)]]
+        for i in range(n):
+            if c[b ^ (1 << i)]:
+                m |= 1 << (b ^ (1 << i))
+        for ai, i in enumerate(R):
+            for k in R[ai + 1:]:
+                u = b ^ (1 << i) ^ (1 << k)
+                if c[u]:
+                    m |= 1 << u
+        Mmask[b] = m
+        NSmask[b] = sum(1 << (b ^ (1 << i)) for i in range(n) if c[b ^ (1 << i)])
+    charge = {}
+    nblocks = 0
 
     if weights:
         AT, order = signed_sub(T, n)
@@ -141,18 +165,43 @@ def analyse(S, n, weights=True, c1=False):
                 stats["L4.3c"][1] += 1
             if not std:
                 Ut = set()
+                bmask = 0
                 for j in range(t, t + 6):
                     Ut |= set(NT(get(z, j))) | Yset(j)
+                    bmask |= 1 << get(z, j)
                 stats["C2"][0] += 1
                 if allgood(Ut):
                     bad("C2")
+                    continue
+                stats["L4.5"][0] += 1
+                for b in Ut:
+                    need_P[1] += 1
+                    if not (NSmask[b] & bmask):
+                        need_P[0] += 1
+                    if not (Mmask[b] & bmask):
+                        bad("L4.5: block misses M_b")
+                canon = (t % 6 == 0 and t + 6 <= L) if is_cycle else ((t - 3) % 6 == 0)
+                if canon:
+                    nblocks += 1
+                    b0 = min(x for x in Ut if not good[x])
+                    charge[b0] = charge.get(b0, 0) + 1
     # isolated vertices are path components too
+    for b, ch in charge.items():
+        if ch > (n - r[b]) + r[b] * (r[b] - 1) // 2:
+            bad("L4.5 charge bound")
+        if ch > max_charge[0]:
+            max_charge[0], max_charge[1] = ch, (n, r[b], (n - r[b]) + r[b] * (r[b] - 1) // 2)
+    s3 = sum(r[x] - 2 for x in T if r[x] >= 3)
+    s1 = sum(2 - r[x] for x in T if r[x] <= 1)
+    cC = sum(1 for x in T if r[x] == 2 and ex[x] > 0)
+    if cC > 2 * (n - 1) * p:
+        bad("count of r = 2, e > 0 vertices")
+    if nblocks > n * s3 + (n - 1) * s1 + (n - 1) * cC:
+        bad("L4.5 block total")
     if c1:
-        s3 = sum(r[x] - 2 for x in T if r[x] >= 3)
-        s1 = sum(2 - r[x] for x in T if r[x] <= 1)
         if s3 * (n - 6) > 2 * n * (n - 4) * D or s1 * (n - 6) > 8 * (n - 3) * D + 2 * p * (n - 6):
             bad("C1 bounds")
-        rhs = 11 * ((8 * n ** 3 - 34 * n ** 2 + 72) * D / (n - 6) + p * (6 * n ** 2 - 14 * n + 7))
+        rhs = 11 * ((2 * n ** 3 - 32 * n + 24) * D / (n - 6) + p * (2 * n ** 2 - 2 * n + 1))
         if Lam > rhs:
             bad("Lambda' bound")
         return D, p, Lam, s3, s1, rhs
@@ -188,4 +237,7 @@ for A in snakes[::16]:
 print(f"lifts of {len(snakes[::16])} (snake, 2-regular) pairs to Q7 and Q8 checked; largest Lambda'/D = {mx:.3f}")
 for key, (a, b) in stats.items():
     print(f"   lifts {key}: hypothesis met {a} times, not met {b} times")
+print(f"Lemma 4.5: {need_P[1]} (block, b) pairs checked; in {need_P[0]} of them the block misses N_S(b), so the "
+      f"P_b part of M_b is needed")
+print(f"largest charge of a single bad vertex: {max_charge[0]} (n, r(b), bound (n - r) + C(r,2)) = {max_charge[1]}")
 print("ALL CHECKS PASS" if fails == 0 else f"FAILURES: {fails}")
